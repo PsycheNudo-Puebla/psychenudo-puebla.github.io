@@ -511,7 +511,7 @@ async function submitExam(isAuto) {
   };
 
   currentQuestions.forEach((question, index) => {
-    let studentAnswer = "Sin respuesta"; let isCorrect = false; let correctAnswerText = "";
+    let studentAnswer = "Sin respuesta"; let isCorrect = false; let correctAnswerText = ""; let criteriaText = "";
     let correctCount = 0; let totalPairs = 0; let subdetails = []; let answerDetails = [];
     const questionValue = currentExam.puntos_distribucion[question.tipo] || 0;
     totalPossiblePoints += questionValue;
@@ -560,8 +560,9 @@ async function submitExam(isAuto) {
       const textarea = textareas[0];
       const rawValue = textarea ? (textarea.value.trim() || "Sin respuesta") : "Sin respuesta";
       studentAnswer = escapeHtml(rawValue).replace(/\n/g, "<br>");
-      const expectedAnswer = question.respuesta_correcta || "Sin guía de respuesta cargada.";
+      const expectedAnswer = question.guia_respuesta || question.respuesta_correcta || "Sin guía de respuesta cargada.";
       isCorrect = null; correctAnswerText = expectedAnswer;
+      criteriaText = question.criterios_evaluacion || "";
     } else if (question.tipo === "matematica") {
       const input = document.getElementsByName(`q_${question.id}`)[0];
       const procInput = document.getElementsByName(`q_${question.id}_proc`)[0];
@@ -592,6 +593,7 @@ async function submitExam(isAuto) {
       earnedPoints: earnedQuestionPoints,
       studentAnswer: studentAnswer,
       correctAnswer: correctAnswerText,
+      criteria: question.tipo === "abierta" ? criteriaText : undefined,
       status: badge,
       isCorrect: isCorrect === true ? true : (isCorrect === false ? false : null),
       partial: isPartialRelation,

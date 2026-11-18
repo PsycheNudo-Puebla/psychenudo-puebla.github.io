@@ -259,6 +259,7 @@ async function handleImportedResultsSelection(event) {
     const text = await file.text();
     const parsed = parseResultText(text);
     latestResultPayload = normalizeResultPayload(parsed);
+    restoreMissingOpenAnswerData(latestResultPayload);
     renderImportedResults(latestResultPayload);
     elements.resultsImportStatus.textContent = `Resultados cargados desde ${file.name}.`;
     updateStatus(`Resultados cargados desde ${file.name}.`);

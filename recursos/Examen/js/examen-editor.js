@@ -94,6 +94,10 @@ function renderQuestionsEditor() {
       <label class="field">
         <span>Respuesta esperada / Guía de calificación</span>
         <textarea data-field="respuesta_correcta" data-index="${index}">${escapeAttribute(question.respuesta_correcta || "")}</textarea>
+      </label>
+      <label class="field">
+        <span>Criterios de evaluación / Rúbrica (opcional)</span>
+        <textarea data-field="criterios_evaluacion" data-index="${index}">${escapeAttribute(question.criterios_evaluacion || "")}</textarea>
       </label>`;
   } else if (tipo === "matematica") {
     extra = `
@@ -220,11 +224,13 @@ function handleQuestionEditorInput(event) {
     if (question.tipo === "opcion_multiple") { question.opciones = question.opciones || []; question.respuesta_correcta = question.respuesta_correcta || ""; }
     else if (question.tipo === "vf") { question.respuesta_correcta = question.respuesta_correcta || "Verdadero"; question.opciones = undefined; }
     else if (question.tipo === "relacionar") { question.opciones = question.opciones && typeof question.opciones === "object" && !Array.isArray(question.opciones) ? question.opciones : {}; }
-    else if (question.tipo === "abierta") { delete question.opciones; question.respuesta_correcta = question.respuesta_correcta || ""; }
+    else if (question.tipo === "abierta") { delete question.opciones; question.respuesta_correcta = question.respuesta_correcta || ""; question.criterios_evaluacion = question.criterios_evaluacion || ""; }
     renderQuestionsEditor();
   } else if (field === "respuesta_correcta") {
     if (question.tipo === "matematica") question.respuesta_correcta = Number(target.value);
     else question.respuesta_correcta = target.value;
+  } else if (field === "criterios_evaluacion") {
+    question.criterios_evaluacion = target.value;
   } else if (field === "opciones") {
     question.opciones = target.value.split(/\n+/).map((item) => item.trim()).filter(Boolean);
   } else if (field === "relaciones") {
@@ -272,6 +278,7 @@ function addQuestion(tipo = "opcion_multiple") {
     base.opciones = { "Elemento 1": "Valor 1" }; 
   } else if (tipo === "abierta") {
     base.respuesta_correcta = "";
+    base.criterios_evaluacion = "";
   } else if (tipo === "matematica") { 
     base.respuesta_correcta = 0; 
   }

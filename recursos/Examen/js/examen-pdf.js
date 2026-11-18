@@ -250,6 +250,15 @@ async function exportToPdf(filename) {
               padding: [10, 8],
               margin: [0, 5, 0, 5]
             }] : []),
+            ...(q.type === 'abierta' && q.criteria ? [{
+              fillColor: '#fffbeb',
+              stack: [
+                { text: 'CRITERIOS DE EVALUACIÓN (RÚBRICA):', fontSize: 8, bold: true, color: '#b45309', margin: [0, 0, 0, 2] },
+                { text: cleanHtmlForPdf(q.criteria), fontSize: 10, color: '#92400e' }
+              ],
+              padding: [10, 8],
+              margin: [0, 0, 0, 5]
+            }] : []),
             ...(q.type === 'abierta' && q.feedback ? [{
               fillColor: '#fbf7ff',
               stack: [
@@ -483,6 +492,11 @@ function buildPrintableReport(resultPayload) {
                             }
                         </div>
                     </div>
+                    ${q.type === "abierta" && q.criteria ? `
+                    <div style="margin-bottom: 12px; padding: 10px 10px 15px 10px; background-color: #fffbeb; border-radius: 6px; font-size: 12px; border-left: 3px solid #f59e0b; page-break-inside: avoid; break-inside: avoid; overflow-wrap: anywhere; word-break: break-word; line-height: 1.5;">
+                        <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: #b45309; margin-bottom: 4px; font-weight: bold;">Criterios de evaluación (rúbrica):</div>
+                        <div style="color: #92400e; overflow-wrap: anywhere; word-break: break-word;">${escapeHtml(q.criteria).replace(/\n/g, "<br>")}</div>
+                    </div>` : ""}
                     <div style="text-align: right; margin-top: 5px; page-break-inside: avoid; break-inside: avoid;">
                         <span style="font-size: 12px; font-weight: bold; padding: 4px 12px; border-radius: 20px; display: inline-block; ${q.isCorrect === true ? 'background-color: #dcfce7; color: #166534;' : (q.isCorrect === false ? 'background-color: #fee2e2; color: #991b1b;' : 'background-color: #fef9c3; color: #854d0e;')}">
                             ${q.status}

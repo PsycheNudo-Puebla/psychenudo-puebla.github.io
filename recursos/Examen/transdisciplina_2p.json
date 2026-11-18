@@ -1,0 +1,288 @@
+{
+  "titulo": "Segundo Parcial: Transdisciplina II (Semanas 7-13)",
+  "tiempo_limite_minutos": 60,
+  "maximo_salidas": 2,
+  "clave_recuperacion": "1986",
+  "acceso": {
+    "clave": "gato",
+    "habilitar_desde": "",
+    "habilitar_hasta": "",
+    "requiere_clave": true
+  },
+  "puntos_distribucion": {
+    "opcion_multiple": 2,
+    "vf": 0,
+    "relacionar": 10,
+    "abierta": 5,
+    "matematica": 0
+  },
+  "distribucion": {
+    "opcion_multiple": 5,
+    "vf": 0,
+    "relacionar": 1,
+    "abierta": 2,
+    "matematica": 0
+  },
+  "preguntas": [
+    {
+      "id": "rel_set_1",
+      "tipo": "relacionar",
+      "pregunta": "Set 1: Cuestión Cuántica y Conciencia (Semanas 7-8). Relaciona el concepto con su implicación epistemológica o clínica más precisa.",
+      "opciones": {
+        "Decoherencia cuántica": "Proceso por el cual la interacción con el entorno destruye rápidamente los estados de superposición, cuestionando la viabilidad de explicaciones cuánticas literales de la conducta.",
+        "Compatibilismo": "Postura que sostiene que la libertad es compatible con el determinismo, entendiendo la libertad como la capacidad de actuar según los propios deseos sin coacción externa.",
+        "Observador participante": "Noción de que el terapeuta no es un ente neutral; su presencia y preguntas co-construyen la realidad del paciente, 'colapsando' ciertas narrativas sobre otras.",
+        "Problema duro de la conciencia": "La dificultad de explicar por qué la experiencia subjetiva (qualia) se siente de una manera determinada, más allá de la descripción de procesos físicos.",
+        "Indeterminación cuántica": "Introducción de la probabilidad en los eventos físicos, aunque la aleatoriedad por sí misma no equivale a una elección libre e intencional."
+      }
+    },
+    {
+      "id": "rel_set_2",
+      "tipo": "relacionar",
+      "pregunta": "Set 2: Teorías de la Complejidad y Subjetividad (Semanas 9-11). Relaciona el principio de la complejidad con su aplicación clínica o teórica.",
+      "opciones": {
+        "Principio hologramático": "La parte está en el todo y el todo está en la parte; un síntoma individual refleja la dinámica completa del sistema familiar o social.",
+        "Estructuras disipativas": "Sistemas que mantienen un orden lejos del equilibrio mediante el intercambio continuo de energía e información con el entorno.",
+        "Recursividad": "Los productos y efectos son a la vez causas y productores de aquello que los produce, generando bucles de retroalimentación en la relación terapéutica.",
+        "Bifurcación": "Punto crítico en un sistema dinámico donde pequeñas fluctuaciones pueden llevar a múltiples estados evolutivos posibles, redefiniendo la crisis como oportunidad.",
+        "Principio dialógico": "Unión de dos lógicas opuestas o contradictorias que se complementan sin que la contradicción se resuelva o anule prematuramente."
+      }
+    },
+    {
+      "id": "rel_set_3",
+      "tipo": "relacionar",
+      "pregunta": "Set 3: Teorías de la Forma y Morfología (Semanas 12-13). Relaciona el concepto morfológico o gestáltico con su definición o aplicación.",
+      "opciones": {
+        "Morfología goetheana": "Búsqueda de la ley interna de formación y metamorfosis de las formas vivas, comprendiendo el síntoma como una configuración dentro de una totalidad.",
+        "Isomorfismo psicofísico": "Correspondencia estructural entre la organización de la percepción y la experiencia emocional, donde una forma visual resuena con un estado anímico.",
+        "Autosemejanza fractal": "Propiedad por la cual un patrón se repite a diferentes escalas, observable en micro-interacciones que reflejan macro-patrones relacionales del paciente.",
+        "Teoría objetiva de la forma": "Enfoque que acentúa la legalidad propia y los principios de organización estructural (pregnancia, cierre) independientes de la proyección afectiva.",
+        "Psicología morfológica del carácter": "Estudio de la personalidad como una configuración expresiva dinámica y totalizante, no como una suma atomizada de rasgos."
+      }
+    },
+    {
+      "id": "om_01",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un estudiante sostiene que la indeterminación cuántica valida el libre albedrío porque introduce un espacio no determinado en la toma de decisiones. Según las críticas epistemológicas al 'libertarismo cuántico', ¿cuál es el error fundamental de esta postura?",
+      "opciones": [
+        "La decoherencia cuántica demuestra que el cerebro opera bajo leyes newtonianas estrictas, eliminando cualquier rastro de probabilidad en la conducta macroscópica.",
+        "Confundir la aleatoriedad física (indeterminación) con la intencionalidad y la agencia, asumiendo erróneamente que un evento no determinado es necesariamente una elección libre y razonada.",
+        "Ignorar que la interpretación de Copenhague ya ha sido refutada experimentalmente por la teoría de variables ocultas de Bohm, la cual es estrictamente determinista.",
+        "Asumir que la conciencia es un epifenómeno que no puede interactuar causalmente con los procesos físicos del cerebro, violando el principio de cierre causal."
+      ],
+      "respuesta_correcta": "Confundir la aleatoriedad física (indeterminación) con la intencionalidad y la agencia, asumiendo erróneamente que un evento no determinado es necesariamente una elección libre y razonada."
+    },
+    {
+      "id": "om_02",
+      "tipo": "opcion_multiple",
+      "pregunta": "Desde la perspectiva de las estructuras disipativas de Prigogine, ¿cómo se conceptualiza un 'cambio terapéutico' exitoso en un sistema psíquico?",
+      "opciones": [
+        "Como el retorno del sistema a un estado de homeostasis estable, minimizando el intercambio de energía con el entorno para conservar recursos y evitar el caos.",
+        "Como la capacidad del sistema para mantener un orden nuevo, lejos del equilibrio, mediante un intercambio continuo y dinámico de información y afecto con el entorno.",
+        "Como la eliminación total de las fluctuaciones internas, logrando un estado de entropía cero que garantiza la predictibilidad de la conducta futura.",
+        "Como un proceso lineal y reversible donde la intervención del terapeuta actúa como causa externa que determina exactamente el resultado final del tratamiento."
+      ],
+      "respuesta_correcta": "Como la capacidad del sistema para mantener un orden nuevo, lejos del equilibrio, mediante un intercambio continuo y dinámico de información y afecto con el entorno."
+    },
+    {
+      "id": "om_03",
+      "tipo": "opcion_multiple",
+      "pregunta": "Según el principio dialógico de Morin, ¿cómo debe abordar un terapeuta las contradicciones en el relato de un paciente (ej. 'te amo' y 'te odio' hacia la misma figura)?",
+      "opciones": [
+        "Buscando la síntesis superadora (hegeliana) que anule la contradicción, integrando ambos afectos en una nueva narrativa coherente y unificada.",
+        "Interpretando la ambivalencia como una defensa neurótica contra la ansiedad, priorizando la resolución del conflicto intrapsíquico mediante la insight.",
+        "Sosteniendo la tensión de ambas lógicas como complementarias y antagonistas, sin resolver la contradicción prematuramente, permitiendo que emerjan nuevas posibilidades.",
+        "Jerarquizando las emociones para identificar cuál es la 'verdadera' o predominante, descartando la otra como una reacción secundaria o de transferencia."
+      ],
+      "respuesta_correcta": "Sosteniendo la tensión de ambas lógicas como complementarias y antagonistas, sin resolver la contradicción prematuramente, permitiendo que emerjan nuevas posibilidades."
+    },
+    {
+      "id": "om_04",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al analizar la producción gráfica de un paciente, ¿cuál es el riesgo principal de adoptar exclusivamente la teoría expresiva de la forma, sin el contrapeso de la teoría objetiva?",
+      "opciones": [
+        "Caer en un formalismo rígido que ignore el sufrimiento y la cualidad anímica del paciente, reduciendo el dibujo a meros datos geométricos.",
+        "La proyección subjetiva del terapeuta sin criterios de validación estructural, confundiendo la resonancia personal con la realidad del paciente.",
+        "La incapacidad de percibir la totalidad gestáltica, ya que la teoría expresiva se centra exclusivamente en el análisis de trazos aislados y desconectados.",
+        "La obsesión por medir estadísticamente cada variable del dibujo, perdiendo de vista la dimensión simbólica y metafórica de la producción."
+      ],
+      "respuesta_correcta": "La proyección subjetiva del terapeuta sin criterios de validación estructural, confundiendo la resonancia personal con la realidad del paciente."
+    },
+    {
+      "id": "om_05",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la morfología goetheana, el concepto de 'metamorfosis' aplicado a la psicología sugiere que:",
+      "opciones": [
+        "La personalidad es una estructura estática que debe ser clasificada en categorías diagnósticas fijas e inmutables para garantizar la confiabilidad.",
+        "La conducta y la personalidad son configuraciones que se transforman a lo largo del tiempo, pero mantienen una legalidad interna o 'forma' que las hace reconocibles.",
+        "El cambio psicológico es un proceso completamente aleatorio y caótico, sin ninguna ley de formación subyacente que permita su comprensión.",
+        "Las formas biológicas no tienen ninguna relación con las configuraciones de la experiencia subjetiva, por lo que la morfología solo aplica a las ciencias naturales."
+      ],
+      "respuesta_correcta": "La conducta y la personalidad son configuraciones que se transforman a lo largo del tiempo, pero mantienen una legalidad interna o 'forma' que las hace reconocibles."
+    },
+    {
+      "id": "om_06",
+      "tipo": "opcion_multiple",
+      "pregunta": "La noción de 'autosemejanza fractal' aplicada a la psicología clínica invita al terapeuta a observar:",
+      "opciones": [
+        "Que cada sesión de terapia es un evento único y desconectado de las demás, sin patrones repetitivos que puedan generalizarse.",
+        "Cómo los patrones de interacción que ocurren en un micro-momento de la sesión (ej. una pausa, un cambio de tono) reflejan los patrones macroscópicos de la vida del paciente.",
+        "Que la conducta humana es completamente caótica y carece de cualquier patrón reconocible a ninguna escala de observación.",
+        "Que solo las estructuras geométricas perfectas y euclidianas son relevantes para el análisis psicológico, descartando la irregularidad de la experiencia."
+      ],
+      "respuesta_correcta": "Cómo los patrones de interacción que ocurren en un micro-momento de la sesión (ej. una pausa, un cambio de tono) reflejan los patrones macroscópicos de la vida del paciente."
+    },
+    {
+      "id": "om_07",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Por qué la 'decoherencia' representa un desafío significativo para las teorías que intentan explicar la conciencia humana mediante procesos cuánticos en el cerebro?",
+      "opciones": [
+        "Porque demuestra que el cerebro opera exclusivamente con lógica newtoniana y determinista en todo momento, sin excepciones.",
+        "Porque los procesos cuánticos son extremadamente frágiles y se 'borran' o colapsan casi instantáneamente debido a la interacción con el entorno cálido y húmedo del cerebro.",
+        "Porque la decoherencia prueba que la conciencia es una ilusión generada exclusivamente por el lenguaje y las construcciones sociales.",
+        "Porque la decoherencia solo ocurre en el vacío del espacio exterior, lo que hace imposible cualquier experimento de física cuántica en sistemas biológicos."
+      ],
+      "respuesta_correcta": "Porque los procesos cuánticos son extremadamente frágiles y se 'borran' o colapsan casi instantáneamente debido a la interacción con el entorno cálido y húmedo del cerebro."
+    },
+    {
+      "id": "om_08",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué implica adoptar el principio de 'recursividad' en la práctica clínica, en contraste con la causalidad lineal?",
+      "opciones": [
+        "Que el terapeuta es la causa externa que actúa sobre un paciente pasivo para generar un efecto de cura lineal y predecible.",
+        "Que los patrones de interacción se reproducen a sí mismos; por ejemplo, la ansiedad del terapeuta puede alimentar la resistencia del paciente, que a su vez aumenta la ansiedad del terapeuta.",
+        "Que el pasado determina irrevocablemente el presente, sin posibilidad de bucles de retroalimentación que modifiquen el sistema en el aquí y ahora.",
+        "Que los síntomas deben tratarse de forma aislada para no contaminar el resto del sistema psíquico con intervenciones innecesarias."
+      ],
+      "respuesta_correcta": "Que los patrones de interacción se reproducen a sí mismos; por ejemplo, la ansiedad del terapeuta puede alimentar la resistencia del paciente, que a su vez aumenta la ansiedad del terapeuta."
+    },
+    {
+      "id": "om_09",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente en crisis aguda llega a consulta. Desde la perspectiva de los sistemas dinámicos no lineales, el terapeuta identifica este momento como una 'bifurcación'. ¿Cuál es la intervención más coherente?",
+      "opciones": [
+        "Aplicar un protocolo estandarizado para suprimir inmediatamente la crisis y devolver al paciente a su estado anterior de equilibrio homeostático.",
+        "Reconocer la crisis como un punto crítico de inestabilidad donde pequeñas intervenciones pueden facilitar la autoorganización hacia un nuevo patrón más adaptativo.",
+        "Asumir que el sistema es impredecible y, por lo tanto, cualquier intervención terapéutica es inútil hasta que pase la tormenta de forma natural.",
+        "Buscar la causa lineal única que provocó la crisis para eliminarla y garantizar que el sistema no vuelva a experimentar fluctuaciones."
+      ],
+      "respuesta_correcta": "Reconocer la crisis como un punto crítico de inestabilidad donde pequeñas intervenciones pueden facilitar la autoorganización hacia un nuevo patrón más adaptativo."
+    },
+    {
+      "id": "om_10",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un psicólogo educativo aborda el fracaso escolar considerando simultáneamente las políticas educativas, las narrativas culturales, la dinámica familiar y las habilidades cognitivas, generando un nuevo marco de intervención integrado. Este abordaje ejemplifica:",
+      "opciones": [
+        "Un enfoque multidisciplinario, donde cada profesional aporta su visión por separado sin modificar su propio marco teórico.",
+        "El pensamiento simplificador, que aísla variables para controlarlas experimentalmente y encontrar la causa raíz.",
+        "Una intervención transdisciplinaria y compleja que reconoce la multidimensionalidad y la interacción de los niveles del sistema, trascendiendo las fronteras disciplinares.",
+        "Un eclecticismo teórico sin rigor que mezcla conceptos al azar sin una coherencia epistemológica subyacente."
+      ],
+      "respuesta_correcta": "Una intervención transdisciplinaria y compleja que reconoce la multidimensionalidad y la interacción de los niveles del sistema, trascendiendo las fronteras disciplinares."
+    },
+    {
+      "id": "om_11",
+      "tipo": "opcion_multiple",
+      "pregunta": "La psicología morfológica del carácter (ej. Klages) se distingue de la psicometría de rasgos porque:",
+      "opciones": [
+        "Estudia la personalidad como una suma atomizada de rasgos medibles mediante tests estandarizados y comparaciones normativas.",
+        "Estudia la personalidad como una configuración expresiva dinámica y totalizante, no como una suma de rasgos aislados.",
+        "Ignora la expresión corporal y el gesto para centrarse exclusivamente en el contenido verbal y semántico del relato.",
+        "Postula que el carácter es inmutable desde el nacimiento y no está sujeto a ningún proceso de metamorfosis o cambio."
+      ],
+      "respuesta_correcta": "Estudia la personalidad como una configuración expresiva dinámica y totalizante, no como una suma de rasgos aislados."
+    },
+    {
+      "id": "om_12",
+      "tipo": "opcion_multiple",
+      "pregunta": "El 'isomorfismo psicofísico' en la teoría expresiva de la Gestalt fundamenta clínicamente que:",
+      "opciones": [
+        "La mente y el cuerpo son sustancias completamente separadas que no interactúan, validando el dualismo cartesiano en la práctica clínica.",
+        "Las estructuras perceptuales y las estructuras emocionales comparten una misma lógica formal, permitiendo una comprensión inmediata y pre-reflexiva del otro.",
+        "Solo se puede acceder a la emoción del paciente a través de un razonamiento lógico deductivo prolongado y consciente, descartando la intuición.",
+        "La expresión corporal es siempre un engaño que debe ser ignorado en favor del contenido verbal explícito del paciente."
+      ],
+      "respuesta_correcta": "Las estructuras perceptuales y las estructuras emocionales comparten una misma lógica formal, permitiendo una comprensión inmediata y pre-reflexiva del otro."
+    },
+    {
+      "id": "om_13",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el debate sobre el libre albedrío, el 'compatibilismo' se distingue del libertarismo metafísico y del determinismo estricto porque:",
+      "opciones": [
+        "Sostiene que la libertad es una ilusión necesaria para la cohesión social, aunque todos los eventos estén causalmente determinados.",
+        "Propone que la libertad es compatible con el determinismo, entendiendo la libertad como la capacidad de actuar según los propios deseos sin coacción externa.",
+        "Afirma que los eventos cuánticos en el cerebro permiten que la conciencia intervenga directamente en la materia, rompiendo las leyes de la física.",
+        "Niega la existencia de la mente, reduciendo todas las decisiones humanas a procesos neuroquímicos predecibles."
+      ],
+      "respuesta_correcta": "Propone que la libertad es compatible con el determinismo, entendiendo la libertad como la capacidad de actuar según los propios deseos sin coacción externa."
+    },
+    {
+      "id": "om_14",
+      "tipo": "opcion_multiple",
+      "pregunta": "El 'problema duro' de la conciencia, formulado por David Chalmers, se diferencia de los 'problemas fáciles' porque:",
+      "opciones": [
+        "Se refiere a la dificultad técnica de medir la actividad cerebral con resolución temporal suficiente para capturar los qualia.",
+        "Cuestiona por qué la experiencia subjetiva se siente de una manera determinada, un aspecto que no se resuelve explicando únicamente los procesos físicos o computacionales.",
+        "Plantea que la conciencia es un epifenómeno que no tiene ninguna influencia causal sobre el comportamiento humano.",
+        "Sostiene que la conciencia solo puede ser explicada mediante la física cuántica, descartando cualquier enfoque neurobiológico clásico."
+      ],
+      "respuesta_correcta": "Cuestiona por qué la experiencia subjetiva se siente de una manera determinada, un aspecto que no se resuelve explicando únicamente los procesos físicos o computacionales."
+    },
+    {
+      "id": "om_15",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el debate sobre el 'observador participante' y la física cuántica aplicada a la psicología, ¿cuál es el riesgo epistemológico principal de llevar la metáfora del 'colapso de la función de onda' a la práctica clínica sin matices?",
+      "opciones": [
+        "Creer que el terapeuta puede acceder a una verdad objetiva del paciente si logra neutralizar completamente su propia subjetividad durante la entrevista.",
+        "Asumir que la realidad del paciente es totalmente maleable y que el terapeuta tiene un control absoluto sobre la dirección del 'colapso', ignorando la resistencia y la autonomía del sistema del paciente.",
+        "Concluir que, dado que el observador modifica lo observado, cualquier intervención es igualmente válida y el diagnóstico carece de todo criterio de validación intersubjetiva.",
+        "Reducir la complejidad de la conciencia a un fenómeno puramente lingüístico, descartando la influencia de los sustratos neurobiológicos en la experiencia subjetiva."
+      ],
+      "respuesta_correcta": "Asumir que la realidad del paciente es totalmente maleable y que el terapeuta tiene un control absoluto sobre la dirección del 'colapso', ignorando la resistencia y la autonomía del sistema del paciente."
+    },
+    {
+      "id": "ab_01",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 1 (Complejidad y Clínica): Una paciente de 28 años presenta episodios cíclicos de 'congelamiento' emocional seguidos de estallidos de ira, lo que ha llevado a diagnósticos contradictorios.\n\nINSTRUCCIÓN: Utilizando los conceptos de 'atractor', 'bifurcación' y 'recursividad' de los sistemas dinámicos no lineales, analiza este caso. ¿Cómo cambiaría tu objetivo terapéutico si dejas de buscar la 'causa única' del trauma y pasas a intervenir en los patrones de autoorganización del sistema? (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Identificación correcta de los 3 conceptos aplicados al caso. 2) Explicación de cómo la recursividad mantiene el ciclo (ej. la reacción del entorno alimenta el congelamiento). 3) Cambio de objetivo terapéutico: de 'eliminar causa raíz' a 'modificar condiciones del sistema' para facilitar una transición de fase.",
+      "guia_respuesta": "El alumno debe identificar el 'atractor' como el patrón cíclico recurrente (congelamiento-ira). La 'bifurcación' debe reconocerse no como algo a evitar, sino como el punto crítico donde el sistema puede reorganizarse. La 'recursividad' explica cómo la reacción del entorno a los estallidos alimenta el congelamiento, y viceversa. El objetivo terapéutico cambia de buscar una causa lineal a modificar las condiciones del sistema para facilitar una autoorganización hacia un patrón más flexible."
+    },
+    {
+      "id": "ab_02",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 2 (El Observador y la Forma): Un paciente trae un dibujo espontáneo hecho en sesión. El dibujo es caótico, con líneas superpuestas y sin figura de fondo clara.\n\nINSTRUCCIÓN: Articula un análisis de este material utilizando simultáneamente la 'teoría objetiva' (principios gestálticos) y la 'teoría expresiva' (cualidad anímica, isomorfismo). Explica por qué es clínicamente necesario sostener ambas miradas sin reducir una a la otra. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Aplicación de teoría objetiva (falta de figura-fondo, baja pregnancia, ausencia de cierre). 2) Aplicación de teoría expresiva (cualidad anímica de confusión/desborde, isomorfismo). 3) Justificación de la necesidad de ambas: evitar proyección subjetiva desvalidada (solo expresiva) o formalismo frío que ignore el sufrimiento (solo objetiva).",
+      "guia_respuesta": "La respuesta debe aplicar la teoría objetiva describiendo la falta de diferenciación figura-fondo y la baja pregnancia como datos estructurales observables. Simultáneamente, la teoría expresiva debe captar la cualidad anímica de confusión o desborde que esa estructura transmite pre-reflexivamente (isomorfismo). Es necesario sostener ambas para evitar el riesgo de una proyección subjetiva sin validación o un formalismo frío que ignore el tono emocional del paciente."
+    },
+    {
+      "id": "ab_03",
+      "tipo": "abierta",
+      "pregunta": "DEBATE TEÓRICO (Límites de la Metáfora Cuántica): Un colega afirma: 'Hablar de superposición cuántica o colapso de la función de onda en psicología es pura pseudociencia, porque el cerebro es un sistema clásico sujeto a decoherencia'.\n\nINSTRUCCIÓN: Sin defender la literalidad física de estas teorías en el cerebro, argumenta desde la transdisciplinariedad cuál es el valor heurístico o metafórico de estos conceptos para repensar la identidad, el diagnóstico y el rol del terapeuta como 'observador participante'. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Concesión de la validez de la crítica física (decoherencia). 2) Defensa del valor heurístico: 'superposición' como multiplicidad/no-fijeza de la identidad. 3) 'Colapso por el observador' como ilustración ética de cómo el terapeuta co-construye la realidad. 4) Conclusión sobre la transdisciplina como diálogo conceptual, no fusión física.",
+      "guia_respuesta": "La respuesta debe conceder la validez de la crítica física (decoherencia), pero defender el valor heurístico de la metáfora. La 'superposición' sirve para pensar la multiplicidad y la no-fijeza de la identidad. El 'colapso por el observador' ilustra éticamente cómo la mirada y las preguntas del terapeuta 'fijan' o reducen la experiencia del paciente, co-construyendo su realidad. La transdisciplinariedad no exige fusión física, sino diálogo conceptual enriquecedor."
+    },
+    {
+      "id": "ab_04",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 3 (Ética y Principio Hologramático): Un adolescente es derivado por 'conducta disruptiva' en la escuela. La escuela exige que el psicólogo 'arregle' al alumno.\n\nINSTRUCCIÓN: Diseña una respuesta institucional y clínica basada en el 'principio hologramático' de Morin y la 'subjetividad como sistema complejo'. ¿Cómo explicas a la escuela que intervenir solo en el 'síntoma' del alumno es insuficiente, y qué propuesta transdisciplinaria harías? (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Uso del principio hologramático para explicar que el síntoma contiene/refleja la dinámica del todo. 2) Crítica a la mirada individualista/aislada. 3) Propuesta transdisciplinaria que incluya observación del aula, diálogo con docentes (recursividad) y contexto familiar.",
+      "guia_respuesta": "La respuesta debe utilizar el principio hologramático para argumentar que el 'síntoma' del alumno no es un fallo aislado, sino que contiene y refleja la dinámica del todo (sistema escolar, familiar, social). La propuesta transdisciplinaria debe incluir no solo al alumno, sino también la observación del aula, el diálogo con docentes sobre sus prácticas (recursividad) y el contexto familiar, trascendiendo la mirada individualista."
+    },
+    {
+      "id": "ab_05",
+      "tipo": "abierta",
+      "pregunta": "CONCEPTO APLICADO (Autosemejanza Fractal): Describe un escenario clínico breve donde se manifieste la 'autosemejanza fractal'. Explica cómo una micro-interacción específica dentro de la sesión de terapia puede ser isomorfa o autosemejante a los patrones macroscópicos de relación del paciente en su vida cotidiana, y cómo aprovecharías ese 'aquí y ahora' para la intervención. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Ejemplo claro de micro-interacción que replica un macro-patrón. 2) Explicación de cómo el 'todo' está presente en la 'parte'. 3) Intervención en el 'aquí y ahora' de la relación terapéutica para ofrecer una experiencia correctiva o bifurcación.",
+      "guia_respuesta": "La respuesta debe presentar un ejemplo claro (ej. el paciente se disculpa constantemente por ocupar tiempo, replicando su patrón de sumisión en relaciones laborales). Debe explicar que la autosemejanza permite que el 'todo' esté presente en la 'parte'. La intervención consistiría en señalar este patrón en el 'aquí y ahora' de la relación terapéutica, ofreciendo una experiencia correctiva o una bifurcación en tiempo real."
+    },
+    {
+      "id": "ab_06",
+      "tipo": "abierta",
+      "pregunta": "SÍNTESIS EPISTEMOLÓGICA: Compara cómo el 'pensamiento simplificador' y el 'pensamiento complejo' (Morin) abordarían el concepto de 'resiliencia' en un paciente que ha sobrevivido a un trauma severo. ¿Qué peligros epistemológicos y clínicos conlleva definir la resiliencia como un 'rasgo de personalidad' fijo e individual? (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Contraste claro: pensamiento simplificador (rasgo interno fijo) vs. complejo (proceso emergente, dialógico y recursivo). 2) Identificación de peligros: descontextualización, culpabilización de la víctima e ignorancia de determinantes sociales/sistémicos.",
+      "guia_respuesta": "La respuesta debe contrastar el enfoque simplificador (que aísla la resiliencia como un 'rasgo' que el paciente tiene o no tiene, culpabilizándolo si no 'se recupera') con el pensamiento complejo. Este último entiende la resiliencia como un proceso emergente y recursivo, que depende de la interacción entre el individuo, sus redes de apoyo y el contexto. El peligro de la visión fija es la descontextualización y la culpabilización de la víctima."
+    }
+  ],
+  "tareas": [],
+  "reglas_asignacion": []
+}

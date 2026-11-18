@@ -60,7 +60,17 @@ function normalizeQuestion(question, index) {
     return { id: base.id || `q${index + 1}`, tipo, pregunta: base.pregunta || "", opciones: Array.isArray(base.opciones) ? base.opciones : [], respuesta_correcta: base.respuesta_correcta || "" };
   }
   if (tipo === "abierta") {
-    return { id: base.id || `q${index + 1}`, tipo, pregunta: base.pregunta || "", respuesta_correcta: base.respuesta_correcta || "" };
+    // Los exámenes escritos a mano pueden traer la guía en "guia_respuesta"
+    // en lugar de "respuesta_correcta". Unificamos ambos campos para que la
+    // guía llegue al editor, a los resultados y al PDF.
+    const question = {
+      id: base.id || `q${index + 1}`,
+      tipo,
+      pregunta: base.pregunta || "",
+      respuesta_correcta: base.respuesta_correcta || base.guia_respuesta || ""
+    };
+    if (base.criterios_evaluacion) question.criterios_evaluacion = base.criterios_evaluacion;
+    return question;
   }
   if (tipo === "matematica") {
     return { id: base.id || `q${index + 1}`, tipo, pregunta: base.pregunta || "", respuesta_correcta: Number(base.respuesta_correcta || 0) };

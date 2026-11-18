@@ -81,7 +81,12 @@ function renderImportedResults(resultPayload) {
         ${q.type !== "relacionar" ? `
         <div class="result-q-correct">
           <label>Respuesta correcta / Guía:</label>
-          <div>${escapeHtml(String(q.correctAnswer || ""))}</div>
+          <div>${escapeHtml(String(q.correctAnswer || "")).replace(/\n/g, "<br>")}</div>
+        </div>` : ""}
+        ${q.type === "abierta" && q.criteria ? `
+        <div class="result-q-criteria">
+          <label>Criterios de evaluación (rúbrica):</label>
+          <div>${escapeHtml(String(q.criteria)).replace(/\n/g, "<br>")}</div>
         </div>` : ""}
         <div class="result-q-grade">
           <label>Puntos obtenidos:</label>
@@ -149,6 +154,39 @@ function renderImportedResults(resultPayload) {
   elements.applyView.classList.add("hidden");
   elements.editView.classList.add("hidden");
   elements.resultsView.classList.remove("hidden");
+}
+
+/**
+ * Los resultados generados antes de corregir la lectura de "guia_respuesta"
+ * guardaron el texto "Sin guía de respuesta cargada." en las preguntas abiertas
+ * y no guardaron los criterios de evaluación. Si el examen está cargado en la
+ * app, recuperamos ambos datos emparejando el texto exacto de la pregunta.
+ */
+function restoreMissingOpenAnswerData(resultPayload) {
+  if (!resultPayload || !Array.isArray(resultPayload.questions)) return resultPayload;
+  if (!currentExam || !Array.isArray(currentExam.preguntas)) return resultPayload;
+  const dataByQuestion = new Map();
+  currentExam.preguntas
+    .filter(q => q.tipo === "abierta")
+    .forEach(q => {
+      const guide = q.respuesta_correcta || q.guia_respuesta || "";
+      const criteria = q.criterios_evaluacion || "";
+      if (q.pregunta && (guide || criteria)) {
+        dataByQuestion.set(String(q.pregunta).trim(), { guide, criteria });
+      }
+    });
+  if (!dataByQuestion.size) return resultPayload;
+  resultPayload.questions.forEach(q => {
+    if (q.type !== "abierta") return;
+    const examData = dataByQuestion.get(String(q.question || "").trim());
+    if (!examData) return;
+    const current = String(q.correctAnswer || "").trim();
+    if (!current || /^Sin gu[ií]a de respuesta cargada\.?$/i.test(current)) {
+      if (examData.guide) q.correctAnswer = examData.guide;
+    }
+    if (!q.criteria && examData.criteria) q.criteria = examData.criteria;
+  });
+  return resultPayload;
 }
 
 function updateQuestionGrade(index, newPoints) {
