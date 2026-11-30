@@ -68,6 +68,53 @@ button.danger:hover { background: #b91c1c; }
 .question-card .q-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
 .question-card .q-top strong { flex: 1 1 100%; min-width: 0; }
 .inline-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Toolbar del modo crear/editar */
+.edit-toolbar { display: flex; flex-direction: column; gap: 14px; margin-bottom: 6px; }
+.edit-actions-row { gap: 10px; align-items: center; }
+.export-pdf-btn { background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; }
+.export-pdf-btn:hover { background: #dbeafe; }
+.load-exam-panel {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  padding: 14px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.load-exam-panel .field { flex: 1 1 320px; }
+.load-exam-panel button { flex: 0 0 auto; }
+
+/* Modal de exportación */
+.export-pdf-summary {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  font-size: 0.85rem;
+  color: #334155;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+.export-pdf-summary strong { color: var(--text); }
+.export-pdf-summary .export-warning { color: var(--danger); font-weight: 700; }
+.export-pdf-option {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.export-pdf-option:last-child { margin-bottom: 0; }
+.export-pdf-option input { width: 18px; height: 18px; margin-top: 2px; flex: 0 0 auto; }
+.export-pdf-option span { display: flex; flex-direction: column; gap: 3px; }
+.export-pdf-option small { color: var(--muted); font-size: 0.78rem; font-weight: 400; line-height: 1.4; }
 .list-item { border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; background: var(--surface); display: flex; justify-content: space-between; gap: 10px; align-items: center; }
 .hidden { display: none !important; }
 .exam-header { display: flex; justify-content: space-between; gap: 16px; align-items: end; flex-wrap: wrap; margin-bottom: 16px; }
@@ -510,6 +557,14 @@ body.theme-dark .instructions-card {
 }
 body.theme-dark .editor-guide {
   background: #1a263d;
+}
+body.theme-dark .load-exam-panel,
+body.theme-dark .export-pdf-option {
+  background: #1a263d;
+}
+body.theme-dark .export-pdf-summary {
+  background: #1a263d;
+  color: var(--muted);
 }
 body.theme-dark .pill {
   background: rgba(79, 70, 229, 0.2);

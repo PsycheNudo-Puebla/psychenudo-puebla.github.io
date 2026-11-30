@@ -53,6 +53,13 @@ function init() {
   document.getElementById("download-current-btn").addEventListener("click", downloadCurrentExam);
   document.getElementById("preview-exam-btn").addEventListener("click", previewExam);
 
+  // === Exportar examen a PDF (en blanco / con respuestas) ===
+  document.getElementById("export-exam-pdf-btn").addEventListener("click", openExportPdfModal);
+  document.getElementById("export-pdf-cancel-btn").addEventListener("click", closeExportPdfModal);
+  document.getElementById("export-pdf-generate-btn").addEventListener("click", handleExportExamPdf);
+  document.getElementById("export-pdf-all-questions").addEventListener("change", updateExportPdfSummary);
+  document.getElementById("export-pdf-answers").addEventListener("change", updateExportPdfSummary);
+
   // === Flujo de aplicación de examen ===
   document.getElementById("continue-to-exam-btn").addEventListener("click", prepareExam);
   document.getElementById("confirm-start-btn").addEventListener("click", startExam);

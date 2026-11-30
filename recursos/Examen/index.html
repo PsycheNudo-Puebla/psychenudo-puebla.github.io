@@ -140,19 +140,22 @@
     <section id="edit-view" class="card no-print hidden">
       <div class="section-heading">
         <h2>Modo crear o editar examen</h2>
-        <div class="inline-actions">
-          <button id="load-for-edit-btn" class="secondary">Cargar examen para editar</button>
-          <button id="back-home-from-edit" class="secondary">Volver al inicio</button>
-        </div>
+        <button id="back-home-from-edit" class="secondary">Volver al inicio</button>
       </div>
-      <div class="actions">
-        <label class="field">
-          <span>Archivo JSON local para editar</span>
-          <input type="file" id="edit-file-input" accept="application/json" />
-        </label>
-        <button id="download-template-btn" class="secondary">Descargar plantilla</button>
-        <button id="download-current-btn" class="secondary">Guardar examen actual</button>
-        <button id="preview-exam-btn" class="secondary" style="background: #f0fdf4; border-color: #86efac; color: #16a34a;">👁️ Vista previa</button>
+      <div class="edit-toolbar">
+        <div class="inline-actions edit-actions-row">
+          <button id="download-template-btn" class="secondary">Descargar plantilla</button>
+          <button id="export-exam-pdf-btn" class="secondary export-pdf-btn">📄 Exportar PDF</button>
+          <button id="download-current-btn" class="secondary">Guardar examen actual</button>
+          <button id="preview-exam-btn" class="secondary" style="background: #f0fdf4; border-color: #86efac; color: #16a34a;">👁️ Vista previa</button>
+        </div>
+        <div class="load-exam-panel">
+          <label class="field">
+            <span>Seleccionar archivo JSON para editar</span>
+            <input type="file" id="edit-file-input" accept="application/json" />
+          </label>
+          <button id="load-for-edit-btn" class="secondary">Cargar examen para editar</button>
+        </div>
       </div>
       <p id="edit-status" class="status">Puedes crear uno nuevo desde cero o cargar un examen existente para modificarlo.</p>
       <div class="form-grid" style="margin-top: 12px;">
@@ -313,6 +316,39 @@
       <div class="modal-footer" id="modal-footer">
         <button id="modal-confirm-btn" class="btn-primary" onclick="closeModal(true)">Aceptar</button>
         <button id="modal-cancel-btn" class="btn-secondary ghost hidden" onclick="closeModal(false)">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL EXPORTAR EXAMEN A PDF ===== -->
+  <div id="export-pdf-modal" class="modal-overlay hidden" onclick="closeExportPdfModalOnBackdrop(event)">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="export-pdf-title">
+      <div class="modal-header">
+        <span class="modal-icon">📄</span>
+        <h3 id="export-pdf-title">Exportar examen a PDF</h3>
+        <button class="modal-close-btn" onclick="closeExportPdfModal()" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted" style="margin-bottom: 14px;">Genera el formato del examen para entregar al coordinador. La versión en blanco es para aplicar; la versión con respuestas incluye la clave y los criterios de evaluación.</p>
+        <div id="export-pdf-summary" class="export-pdf-summary"></div>
+        <label class="export-pdf-option">
+          <input type="checkbox" id="export-pdf-all-questions" />
+          <span>
+            <strong>Incluir todo el banco de preguntas</strong>
+            <small>Si lo dejas desmarcado se exportan solo los reactivos que integran el examen según la distribución configurada.</small>
+          </span>
+        </label>
+        <label class="export-pdf-option">
+          <input type="checkbox" id="export-pdf-answers" />
+          <span>
+            <strong>Incluir respuestas correctas</strong>
+            <small>Agrega la clave de respuestas y los criterios de evaluación de las preguntas abiertas.</small>
+          </span>
+        </label>
+      </div>
+      <div class="modal-footer">
+        <button id="export-pdf-cancel-btn" class="secondary" type="button">Cancelar</button>
+        <button id="export-pdf-generate-btn" type="button">Generar PDF</button>
       </div>
     </div>
   </div>

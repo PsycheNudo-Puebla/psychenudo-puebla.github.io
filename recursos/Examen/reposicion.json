@@ -1,0 +1,288 @@
+{
+  "titulo": "Segundo Parcial (Reposición): Transdisciplina II (Semanas 7-13)",
+  "tiempo_limite_minutos": 60,
+  "maximo_salidas": 2,
+  "clave_recuperacion": "1986",
+  "acceso": {
+    "clave": "gato",
+    "habilitar_desde": "",
+    "habilitar_hasta": "",
+    "requiere_clave": true
+  },
+  "puntos_distribucion": {
+    "opcion_multiple": 2,
+    "vf": 0,
+    "relacionar": 10,
+    "abierta": 5,
+    "matematica": 0
+  },
+  "distribucion": {
+    "opcion_multiple": 5,
+    "vf": 0,
+    "relacionar": 1,
+    "abierta": 2,
+    "matematica": 0
+  },
+  "preguntas": [
+    {
+      "id": "rel_set_A",
+      "tipo": "relacionar",
+      "pregunta": "Set A: Dinámica de Sistemas y Complejidad (Semanas 9-11). Relaciona el concepto con su implicación clínica más precisa.",
+      "opciones": {
+        "Atractor extraño": "Patrón hacia el cual evoluciona un sistema caótico, mostrando una estructura subyacente dentro de la aparente aleatoriedad de un trastorno de personalidad.",
+        "Autopoiesis": "Capacidad de un sistema vivo para producir y mantener sus propios componentes, implicando que el cambio terapéutico solo puede ser generado desde dentro del paciente.",
+        "Flecha del tiempo": "Irreversibilidad de los procesos termodinámicos, sugiriendo que la terapia no puede 'revertir' al paciente a un estado pasado, sino solo facilitar una nueva organización futura.",
+        "Emergencia": "Propiedades nuevas del sistema (ej. la conciencia o un síntoma) que no pueden predecirse ni explicarse sumando las propiedades de sus componentes individuales.",
+        "Retroacción (Retroalimentación)": "Mecanismo por el cual el efecto de un proceso modifica la causa original, creando bucles que pueden ser amplificadores o estabilizadores."
+      }
+    },
+    {
+      "id": "rel_set_B",
+      "tipo": "relacionar",
+      "pregunta": "Set B: Morfología y Teoría de la Forma (Semanas 12-13). Relaciona el concepto con su definición o aplicación clínica.",
+      "opciones": {
+        "Fenómeno originario (Urphänomen)": "Forma primaria o ley de formación subyacente que se manifiesta en diversas metamorfosis, útil para buscar el patrón central en la biografía del paciente.",
+        "Pregnancia (Buena forma)": "Tendencia perceptual a organizar los estímulos de la manera más simple, estable y equilibrada posible, incluso ante información incompleta.",
+        "Isomorfismo": "Correspondencia estructural que permite que una configuración espacial (ej. un trazo tenso) sea experimentada directamente como una cualidad anímica (ej. ansiedad).",
+        "Autosemejanza": "Propiedad fractal donde un patrón de interacción microscópico (ej. una interrupción en la sesión) replica la estructura del patrón macroscópico (ej. la historia vital).",
+        "Forma del carácter": "Comprensión de la personalidad no como un conjunto de rasgos medibles, sino como una configuración expresiva total y dinámica que se manifiesta en el gesto y la conducta."
+      }
+    },
+    {
+      "id": "rel_set_C",
+      "tipo": "relacionar",
+      "pregunta": "Set C: Matices y Críticas de la Analogía Cuántica (Semanas 7-8). Relaciona el concepto con su límite o aplicación metafórica válida.",
+      "opciones": {
+        "Entrelazamiento (como metáfora)": "Ilustra la interconexión no local en sistemas familiares o terapéuticos, donde un cambio en una parte afecta al todo sin necesidad de comunicación lineal directa.",
+        "Problema de la medición": "El conflicto entre la evolución determinista de la función de onda y su colapso probabilístico, análogo a cómo la evaluación clínica 'fija' una narrativa del paciente.",
+        "Superposición identitaria": "Metáfora clínica para la coexistencia de múltiples estados o facetas del self que se manifiestan diferencialmente según el contexto de observación.",
+        "Decoherencia": "Fenómeno físico que explica por qué los efectos cuánticos no son observables a escala macroscópica, limitando las explicaciones literales de la mente cuántica.",
+        "Interpretación de Von Neumann-Wigner": "Postura que otorga a la conciencia del observador un papel constitutivo y necesario en el colapso de la función de onda."
+      }
+    },
+    {
+      "id": "om_01",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un terapeuta interpreta que un síntoma de ansiedad en un paciente es el resultado de la interacción simultánea de su genética, su historia familiar, su contexto laboral y sus creencias culturales, donde cada nivel contiene y es contenido por los demás. Este razonamiento ejemplifica específicamente:",
+      "opciones": [
+        "El principio de multicausalidad lineal, que suma factores independientes para explicar un efecto.",
+        "El principio hologramático de Morin, donde la parte está en el todo y el todo está en la parte.",
+        "El reduccionismo sistémico, que prioriza el contexto social sobre la biología individual.",
+        "El principio de retroacción, donde el efecto modifica exclusivamente a la causa inmediata."
+      ],
+      "respuesta_correcta": "El principio hologramático de Morin, donde la parte está en el todo y el todo está en la parte."
+    },
+    {
+      "id": "om_02",
+      "tipo": "opcion_multiple",
+      "pregunta": "Según la teoría de las estructuras disipativas de Prigogine, ¿por qué es epistemológicamente incorrecto que un terapeuta busque 'revertir' a un paciente a su estado psicológico previo a un trauma?",
+      "opciones": [
+        "Porque el trauma siempre genera un daño neurológico irreversible que impide cualquier tipo de homeostasis.",
+        "Porque los sistemas complejos están gobernados por la 'flecha del tiempo', un proceso irreversible donde el cambio solo puede ocurrir hacia nuevas formas de autoorganización, nunca hacia atrás.",
+        "Porque la reversibilidad es un concepto válido solo en la mecánica cuántica, no en la psicología clínica.",
+        "Porque el objetivo de la terapia es eliminar la entropía del sistema, lo cual solo se logra volviendo al estado original de equilibrio."
+      ],
+      "respuesta_correcta": "Porque los sistemas complejos están gobernados por la 'flecha del tiempo', un proceso irreversible donde el cambio solo puede ocurrir hacia nuevas formas de autoorganización, nunca hacia atrás."
+    },
+    {
+      "id": "om_03",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al evaluar un dibujo de un paciente con TOC, el terapeuta observa una búsqueda obsesiva de simetría y cierre. Desde la teoría de la Gestalt, ¿cómo se diferencia esta rigidez patológica del principio natural de 'pregnancia'?",
+      "opciones": [
+        "La pregnancia es una tendencia natural a la simplicidad y el equilibrio, mientras que la rigidez obsesiva es una imposición forzada que empobrece la riqueza expresiva y la flexibilidad de la forma.",
+        "No hay diferencia; el TOC es simplemente una exageración saludable del principio de pregnancia.",
+        "La pregnancia aplica solo a la percepción visual, mientras que el cierre obsesivo es un fenómeno exclusivamente verbal y cognitivo.",
+        "La teoría de la Gestalt considera que el cierre obsesivo es una muestra de 'buena forma' superior, ya que demuestra un alto control cognitivo."
+      ],
+      "respuesta_correcta": "La pregnancia es una tendencia natural a la simplicidad y el equilibrio, mientras que la rigidez obsesiva es una imposición forzada que empobrece la riqueza expresiva y la flexibilidad de la forma."
+    },
+    {
+      "id": "om_04",
+      "tipo": "opcion_multiple",
+      "pregunta": "Maturana y Varela describen a los seres vivos como sistemas 'autopoiéticos'. ¿Cuál es la implicación clínica más directa de este concepto para la práctica psicoterapéutica?",
+      "opciones": [
+        "El terapeuta puede y debe 'reparar' al paciente desde fuera, tal como un mecánico repara un motor, aplicando técnicas estandarizadas.",
+        "El cambio terapéutico genuino solo puede ser generado desde la organización interna del paciente; el terapeuta solo puede 'desencadenar' o facilitar condiciones para esa autoorganización.",
+        "La autopoiesis demuestra que el entorno social no tiene ningún impacto en la estructura psicológica del individuo.",
+        "El paciente es un sistema 'alopoiético', lo que significa que su función principal es producir algo distinto a sí mismo, como la adaptación social."
+      ],
+      "respuesta_correcta": "El cambio terapéutico genuino solo puede ser generado desde la organización interna del paciente; el terapeuta solo puede 'desencadenar' o facilitar condiciones para esa autoorganización."
+    },
+    {
+      "id": "om_05",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la morfología goetheana, el 'fenómeno originario' (Urphänomen) se utiliza en la formulación de un caso clínico para:",
+      "opciones": [
+        "Acumular la mayor cantidad posible de datos empíricos y conductas observables del paciente.",
+        "Identificar la ley de formación o el patrón dinámico subyacente que se metamorfosea a lo largo de las diferentes manifestaciones del síntoma.",
+        "Reducir la complejidad de la biografía del paciente a una sola causa traumática infantil.",
+        "Clasificar al paciente en una categoría diagnóstica estática del DSM-5-TR."
+      ],
+      "respuesta_correcta": "Identificar la ley de formación o el patrón dinámico subyacente que se metamorfosea a lo largo de las diferentes manifestaciones del síntoma."
+    },
+    {
+      "id": "om_06",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente con trastorno límite de la personalidad presenta cambios bruscos e impredecibles en su estado de ánimo. Desde la dinámica de sistemas no lineales, este patrón caótico pero acotado se conceptualiza mejor como:",
+      "opciones": [
+        "Un 'atractor extraño', que muestra una estructura subyacente y patrones recurrentes dentro de la aparente aleatoriedad del comportamiento.",
+        "Un sistema lineal en equilibrio homeostático que ha perdido su capacidad de regulación.",
+        "Una falla exclusiva en la neurotransmisión de serotonina, sin patrones sistémicos observables.",
+        "Un estado de 'entropía cero', donde el sistema ha alcanzado su máxima organización y predictibilidad."
+      ],
+      "respuesta_correcta": "Un 'atractor extraño', que muestra una estructura subyacente y patrones recurrentes dentro de la aparente aleatoriedad del comportamiento."
+    },
+    {
+      "id": "om_07",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la distinción clave entre la 'retroacción' (retroalimentación) en sistemas complejos y la causalidad lineal simple?",
+      "opciones": [
+        "La retroacción implica que el efecto de un proceso circula de vuelta y modifica la causa original, creando un bucle, mientras que la causalidad lineal es unidireccional (A causa B).",
+        "La retroacción solo ocurre en sistemas mecánicos, mientras que la causalidad lineal es exclusiva de los sistemas biológicos.",
+        "La causalidad lineal permite predecir el futuro con certeza, mientras que la retroacción lo hace completamente imposible de observar.",
+        "No hay distinción real; son términos sinónimos utilizados por diferentes disciplinas."
+      ],
+      "respuesta_correcta": "La retroacción implica que el efecto de un proceso circula de vuelta y modifica la causa original, creando un bucle, mientras que la causalidad lineal es unidireccional (A causa B)."
+    },
+    {
+      "id": "om_08",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al utilizar el 'entrelazamiento cuántico' como metáfora en terapia familiar, el terapeuta debe tener cuidado de NO interpretarlo como:",
+      "opciones": [
+        "Una ilustración de cómo un cambio en un miembro del sistema puede resonar y afectar al todo, incluso sin comunicación verbal directa.",
+        "Una validación científica literal de la telepatía o la transmisión mágica de pensamientos entre los miembros de la familia.",
+        "Una forma de comprender la interdependencia no local de las relaciones humanas.",
+        "Un recordatorio de que el observador (terapeuta) también está entrelazado en el sistema que observa."
+      ],
+      "respuesta_correcta": "Una validación científica literal de la telepatía o la transmisión mágica de pensamientos entre los miembros de la familia."
+    },
+    {
+      "id": "om_09",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el contexto del trauma, la teoría de la Gestalt explica la dificultad del paciente para superar el evento a través de la alteración de la dinámica 'figura-fondo'. Esto significa que:",
+      "opciones": [
+        "El evento traumático se convierte en una 'figura' rígida y dominante que no puede receder al 'fondo' para dar paso a nuevas necesidades o experiencias.",
+        "El paciente pierde la capacidad de percibir cualquier forma visual, un síntoma neurológico directo del trauma.",
+        "El terapeuta debe forzar al paciente a ignorar la figura traumática y centrarse exclusivamente en el fondo.",
+        "La figura y el fondo se fusionan en una 'buena forma' (pregnancia) que resuelve el trauma de manera automática."
+      ],
+      "respuesta_correcta": "El evento traumático se convierte en una 'figura' rígida y dominante que no puede receder al 'fondo' para dar paso a nuevas necesidades o experiencias."
+    },
+    {
+      "id": "om_10",
+      "tipo": "opcion_multiple",
+      "pregunta": "La crítica de la 'decoherencia' a las teorías de la mente cuántica (como la de Penrose-Hameroff) se basa en que:",
+      "opciones": [
+        "El cerebro es un entorno demasiado cálido, húmedo y ruidoso para mantener estados de superposición cuántica coherentes el tiempo suficiente como para influir en la cognición.",
+        "La mecánica cuántica ha sido completamente refutada por la psicología conductual.",
+        "Los microtúbulos neuronales no existen, por lo que la teoría carece de sustrato biológico.",
+        "La conciencia es un fenómeno puramente social y no tiene ninguna base biológica o física."
+      ],
+      "respuesta_correcta": "El cerebro es un entorno demasiado cálido, húmedo y ruidoso para mantener estados de superposición cuántica coherentes el tiempo suficiente como para influir en la cognición."
+    },
+    {
+      "id": "om_11",
+      "tipo": "opcion_multiple",
+      "pregunta": "Según la psicología morfológica del carácter (ej. Klages), ¿cuál es el error fundamental de la psicometría de rasgos tradicional?",
+      "opciones": [
+        "Que utiliza demasiadas variables estadísticas, complicando innecesariamente el análisis.",
+        "Que atomiza la personalidad en rasgos aislados y medibles, perdiendo la configuración expresiva total y dinámica del individuo.",
+        "Que no utiliza suficientes pruebas proyectivas para evaluar la personalidad.",
+        "Que se centra demasiado en la expresión corporal y ignora el contenido verbal del paciente."
+      ],
+      "respuesta_correcta": "Que atomiza la personalidad en rasgos aislados y medibles, perdiendo la configuración expresiva total y dinámica del individuo."
+    },
+    {
+      "id": "om_12",
+      "tipo": "opcion_multiple",
+      "pregunta": "David Chalmers distingue el 'problema duro' de la conciencia de los 'problemas fáciles'. En una evaluación clínica de depresión, un ejemplo de 'problema fácil' sería:",
+      "opciones": [
+        "Comprender por qué la desesperanza se 'siente' de una manera cualitativa específica e intransferible (el qualia).",
+        "Medir la latencia de respuesta, los puntajes en un inventario de depresión (ej. BDI) o la frecuencia de reportes de insomnio.",
+        "Explicar por qué la experiencia subjetiva no puede ser reducida a procesos computacionales.",
+        "Argumentar que la conciencia es un fenómeno fundamental del universo no explicable por la física clásica."
+      ],
+      "respuesta_correcta": "Medir la latencia de respuesta, los puntajes en un inventario de depresión (ej. BDI) o la frecuencia de reportes de insomnio."
+    },
+    {
+      "id": "om_13",
+      "tipo": "opcion_multiple",
+      "pregunta": "La interpretación de Von Neumann y Wigner sobre la mecánica cuántica se distingue de otras interpretaciones porque:",
+      "opciones": [
+        "Postula que el colapso de la función de onda ocurre de manera completamente aleatoria, sin intervención de ningún observador.",
+        "Sugiere que la conciencia del observador es un ingrediente necesario o constitutivo para que ocurra el colapso de la función de onda.",
+        "Afirma que existen múltiples universos paralelos que se crean en cada medición (interpretación de muchos mundos).",
+        "Niega que la mecánica cuántica tenga alguna relevancia para la filosofía de la mente o la psicología."
+      ],
+      "respuesta_correcta": "Sugiere que la conciencia del observador es un ingrediente necesario o constitutivo para que ocurra el colapso de la función de onda."
+    },
+    {
+      "id": "om_14",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la teoría de la Gestalt, el principio de 'cierre' se manifiesta clínicamente cuando un paciente:",
+      "opciones": [
+        "Completa inconscientemente una narrativa o una forma perceptual incompleta para darle sentido y estabilidad a su experiencia.",
+        "Rechaza cualquier intento del terapeuta de cerrar la sesión en el tiempo estipulado.",
+        "Mantiene todos sus conflictos emocionales 'cerrados' sin permitir ninguna expresión externa.",
+        "Ignora las partes faltantes de una historia, prefiriendo el caos a la organización."
+      ],
+      "respuesta_correcta": "Completa inconscientemente una narrativa o una forma perceptual incompleta para darle sentido y estabilidad a su experiencia."
+    },
+    {
+      "id": "om_15",
+      "tipo": "opcion_multiple",
+      "pregunta": "Aplicar la 'autosemejanza fractal' al análisis de la relación terapéutica implica que el terapeuta debe prestar atención a:",
+      "opciones": [
+        "La idea de que cada sesión es un evento completamente único, sin relación con las anteriores ni con la vida fuera de la consulta.",
+        "Cómo las micro-interacciones, pausas o rupturas en el 'aquí y ahora' de la sesión replican los patrones macroscópicos de relación del paciente.",
+        "La búsqueda de una simetría geométrica perfecta en el comportamiento del paciente.",
+        "La suposición de que el pasado del paciente determina linealmente el presente sin posibilidad de variación."
+      ],
+      "respuesta_correcta": "Cómo las micro-interacciones, pausas o rupturas en el 'aquí y ahora' de la sesión replican los patrones macroscópicos de relación del paciente."
+    },
+    {
+      "id": "ab_01",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 1 (Gestalt y Complejidad): Un paciente con TEPT (Trastorno de Estrés Postraumático) describe que el recuerdo del evento traumático 'lo invade constantemente, como si estuviera pasando ahora mismo, y no le permite concentrarse en su trabajo ni disfrutar con su familia'.\n\nINSTRUCCIÓN: Analiza este caso integrando el concepto gestáltico de 'figura-fondo' y el concepto de sistemas dinámicos de 'atractor'. Explica por qué la intervención no debe buscar 'borrar' el recuerdo, sino facilitar una reorganización de la relación figura-fondo. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Explicación correcta de figura-fondo: el trauma se ha convertido en una figura rígida que no recede al fondo. 2) Uso del concepto de atractor: el sistema psíquico del paciente está atrapado en un patrón recurrente de hipervigilancia. 3) La intervención no busca 'borrar' (imposible por la flecha del tiempo), sino debilitar la rigidez del atractor para que el recuerdo pueda integrarse como parte del fondo, permitiendo que emerjan nuevas figuras (necesidades actuales).",
+      "guia_respuesta": "El alumno debe explicar que en el TEPT, el recuerdo traumático se convierte en una 'figura' dominante y rígida que no permite que otras necesidades o experiencias emergan como nuevas figuras, ya que no puede receder al 'fondo'. Desde los sistemas dinámicos, este estado es un 'atractor' que captura la atención y la respuesta emocional del sistema. La intervención terapéutica no debe plantearse 'borrar' el recuerdo (lo cual viola la irreversibilidad y es clínicamente ingenuo), sino facilitar condiciones (seguridad, procesamiento) para que el recuerdo pierda su urgencia de figura, se integre en el fondo de la biografía y permita que el sistema se autoorganice hacia patrones más flexibles y adaptativos."
+    },
+    {
+      "id": "ab_02",
+      "tipo": "abierta",
+      "pregunta": "DEBATE TEÓRICO (Autopoiesis y Cambio Terapéutico): Un colega afirma: 'Mi trabajo como terapeuta es reparar al paciente, identificar qué está roto en su estructura y aplicar la técnica correcta para arreglarlo, tal como un médico repara un órgano'.\n\nINSTRUCCIÓN: Refuta esta afirmación utilizando los conceptos de 'autopoiesis' (Maturana/Varela) y 'autoorganización' (Prigogine). Explica cuál debería ser el rol real del terapeuta bajo esta perspectiva. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Definición de autopoiesis: los sistemas vivos se producen a sí mismos y son operacionalmente cerrados. 2) Crítica al modelo 'alopoiético' o mecanicista de 'reparación'. 3) Rol del terapeuta: no es un reparador externo, sino un elemento del entorno que 'desencadena' cambios en la estructura del sistema, creando condiciones para que el paciente se autoorganice.",
+      "guia_respuesta": "La respuesta debe refutar el modelo mecanicista ('reparar') basándose en que los seres humanos son sistemas 'autopoiéticos' (Maturana/Varela), lo que significa que se producen y mantienen a sí mismos; su organización no puede ser impuesta o 'reparada' desde fuera como un objeto 'alopoiético'. Desde Prigogine, el cambio es un proceso de 'autoorganización'. Por lo tanto, el rol del terapeuta no es arreglar, sino actuar como un elemento del entorno que, a través de la interacción y el diálogo, 'desencadena' o perturba el sistema del paciente, creando las condiciones para que este genere su propio cambio estructural y nuevas formas de orden."
+    },
+    {
+      "id": "ab_03",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 2 (Morfología Goetheana): En lugar de simplemente listar los síntomas de un paciente (insomnio, irritabilidad, aislamiento) para encajarlo en un diagnóstico del DSM, un terapeuta decide buscar el 'fenómeno originario' (Urphänomen) de su caso.\n\nINSTRUCCIÓN: Explica en qué consiste este método de formulación de casos según la morfología goetheana. ¿Cómo se diferencia de la lógica aditiva o atomista de la psicometría de rasgos? Proporciona un ejemplo breve de cómo se vería esta formulación. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Definición de Urphänomen: buscar la ley de formación o el patrón dinámico subyacente, no solo acumular datos. 2) Contraste con la psicometría: la morfología busca la configuración total y la metamorfosis, no la suma de rasgos aislados. 3) Ejemplo coherente: identificar un patrón central (ej. 'la lucha por el control ante la percepción de abandono') que se manifiesta de distintas formas (metamorfosis) en el insomnio, la irritabilidad y el aislamiento.",
+      "guia_respuesta": "El método goetheano no busca acumular datos o síntomas de forma aditiva (lógica atomista), sino observar pacientemente para identificar el 'fenómeno originario' o la 'ley de formación' subyacente: un patrón dinámico central que se metamorfosea en las diferentes manifestaciones del paciente. A diferencia de la psicometría de rasgos, que aísla y mide variables, la morfología busca la 'forma' total. Un ejemplo sería identificar un patrón central de 'fragilidad ante la pérdida de control', que se metamorfosea como insomnio (control del cuerpo), irritabilidad (control del entorno) y aislamiento (control de las relaciones), comprendiendo la totalidad expresiva en lugar de sumar síntomas."
+    },
+    {
+      "id": "ab_04",
+      "tipo": "abierta",
+      "pregunta": "APLICACIÓN METAFÓRICA (Entrelazamiento y Sistemas): Utiliza el concepto cuántico de 'entrelazamiento' estrictamente como metáfora heurística para explicar un fenómeno en terapia de pareja o familiar. \n\nINSTRUCCIÓN: Describe cómo un cambio en un miembro del sistema puede afectar al todo. Luego, establece claramente el LÍMITE de esta metáfora para evitar caer en el misticismo o la pseudociencia, tal como advierte el material del curso. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Uso correcto de la metáfora: ilustrar la interconexión no local y la resonancia sistémica (un cambio en uno afecta al todo sin comunicación lineal directa). 2) Establecimiento claro del límite: reconocer que no es telepatía literal ni transmisión mágica, sino que se basa en la historia compartida, los patrones de comunicación implícitos y la co-regulación emocional del sistema.",
+      "guia_respuesta": "Como metáfora, el 'entrelazamiento' ilustra cómo en un sistema familiar o de pareja, un cambio interno o una nueva postura de un miembro puede resonar y alterar la dinámica del todo, incluso sin una comunicación verbal directa o lineal, debido a la profunda interconexión e historia compartida. El límite crucial de esta metáfora, para evitar el misticismo, es aclarar que no se trata de telepatía literal ni de fuerzas físicas cuánticas operando en el cerebro, sino de patrones relacionales complejos, co-regulación emocional y estructuras de comunicación implícitas que se han establecido a lo largo del tiempo."
+    },
+    {
+      "id": "ab_05",
+      "tipo": "abierta",
+      "pregunta": "CONCEPTO APLICADO (Flecha del Tiempo y Resistencia): Un paciente exige al terapeuta: 'Quiero que me ayude a volver a ser exactamente como era antes de que ocurriera ese evento, quiero borrar lo que pasó y revertir el proceso'.\n\nINSTRUCCIÓN: Utilizando el concepto de la 'flecha del tiempo' y las 'estructuras disipativas' de Prigogine, explica por qué esta expectativa es termodinámicamente y psicológicamente inviable. ¿Cómo reencuadrarías esta 'resistencia' como una oportunidad para la autoorganización? (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Explicación de la flecha del tiempo: los procesos complejos son irreversibles; no se puede volver a un estado anterior idéntico. 2) Las estructuras disipativas generan nuevo orden a partir del desequilibrio, no regresan al equilibrio previo. 3) Reencuadre: la imposibilidad de 'volver atrás' no es una falla, sino la condición necesaria para que el sistema se autoorganice hacia una nueva configuración más compleja y adaptativa (crecimiento postraumático).",
+      "guia_respuesta": "Desde la perspectiva de Prigogine, los sistemas complejos están gobernados por la 'flecha del tiempo', lo que significa que los procesos son irreversibles. Psicológica y termodinámicamente, es imposible 'revertir' el sistema a un estado anterior idéntico, ya que la energía y la información del evento ya han transformado la estructura del sistema. Las 'estructuras disipativas' muestran que el orden surge lejos del equilibrio, hacia adelante. El terapeuta debe reencuadrar esta expectativa: la imposibilidad de 'volver atrás' no es un fracaso terapéutico, sino la condición fundamental que obliga al sistema a autoorganizarse hacia una nueva configuración, más compleja e integrada, que incluya la experiencia vivida."
+    },
+    {
+      "id": "ab_06",
+      "tipo": "abierta",
+      "pregunta": "ANÁLISIS DE PRODUCCIÓN (Pregnancia y Cierre): Analiza la producción gráfica de un paciente que dibuja círculos perfectos y repetitivos, rellenando cada milímetro del papel con un color sólido, sin dejar espacios en blanco.\n\nINSTRUCCIÓN: Diferencia cómo interpretaría esta producción un enfoque que solo busca la 'pregnancia' (buena forma) de manera superficial, versus un análisis morfológico profundo que considere la rigidez del 'cierre' como un indicador de la dinámica emocional del paciente. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Interpretación superficial de pregnancia: verlo solo como una búsqueda de simplicidad, orden y equilibrio (buena forma). 2) Análisis morfológico profundo: reconocer que el 'cierre' extremo y la repetición compulsiva no son una buena forma saludable, sino una defensa rígida contra la ansiedad, una necesidad patológica de control que empobrece la flexibilidad y la expresión anímica.",
+      "guia_respuesta": "Un análisis superficial podría interpretar los círculos perfectos y el relleno total simplemente como una manifestación del principio de 'pregnancia' o 'buena forma' (búsqueda de orden, simplicidad y cierre). Sin embargo, un análisis morfológico profundo distingue que esta aplicación extrema y rígida del 'cierre' no es una organización saludable, sino una defensa compulsiva. La falta total de espacios en blanco (respiración de la forma) y la repetición mecánica indican una necesidad patológica de control y contención de la ansiedad, donde la rigidez de la forma empobrece la riqueza expresiva y la flexibilidad emocional del paciente."
+    }
+  ],
+  "tareas": [],
+  "reglas_asignacion": []
+}
