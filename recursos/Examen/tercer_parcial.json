@@ -1,0 +1,288 @@
+{
+  "titulo": "Tercer Parcial: Trastornos Psicológicos del Adulto Mayor (Semanas 11-14)",
+  "tiempo_limite_minutos": 60,
+  "maximo_salidas": 2,
+  "clave_recuperacion": "1986",
+  "acceso": {
+    "clave": "gato",
+    "habilitar_desde": "",
+    "habilitar_hasta": "",
+    "requiere_clave": true
+  },
+  "puntos_distribucion": {
+    "opcion_multiple": 2,
+    "vf": 0,
+    "relacionar": 10,
+    "abierta": 5,
+    "matematica": 0
+  },
+  "distribucion": {
+    "opcion_multiple": 5,
+    "vf": 0,
+    "relacionar": 1,
+    "abierta": 2,
+    "matematica": 0
+  },
+  "preguntas": [
+    {
+      "id": "rel_set_1",
+      "tipo": "relacionar",
+      "pregunta": "Set 1: Matices Diagnósticos y Criterios Diferenciales (Semanas 11-12). Relaciona el matiz clínico o criterio diferencial con el concepto o trastorno correspondiente.",
+      "opciones": {
+        "Trastorno de adaptación (6B43)": "Reacción desproporcionada a un estresor psicosocial con inicio en el primer mes, donde la autoestima se conserva pero existe deterioro funcional, a menudo canalizado a través de molestias físicas.",
+        "Insomnio crónico (7A00)": "Dificultad persistente (≥3 meses) que, para ser diagnóstica, exige obligatoriamente la presencia de deterioro diurno (ej. fatiga, irritabilidad), no solo la queja nocturna.",
+        "Disfunción de deseo sexual hipoactivo (HA00)": "Ausencia o reducción marcada de la motivación que, según la CIE-11, solo se patologiza si conlleva un malestar clínicamente significativo para el individuo, no por el mero cambio fisiológico.",
+        "Duelo prolongado (6B42)": "Anhelo intenso e incapacitante por el fallecido que persiste más allá de los 12 meses, distinguiéndose de la depresión mayor porque la valoración de la propia vida se mantiene positiva.",
+        "Síndrome de retiro": "Cuadro de vacío, inutilidad y desorientación tras la pérdida del rol laboral, que actúa como un estresor de transición que puede derivar en patología si no se planificó la nueva estructura diaria."
+      }
+    },
+    {
+      "id": "rel_set_2",
+      "tipo": "relacionar",
+      "pregunta": "Set 2: Dimensiones de la Soledad y el Envejecimiento (Semanas 13-14). Relaciona el concepto psicosocial con su definición o implicación clínica.",
+      "opciones": {
+        "Soledad": "Experiencia subjetiva y dolorosa de desconexión, que puede ocurrir incluso cuando la persona tiene numerosos contactos sociales objetivos.",
+        "Aislamiento social": "Condición objetiva caracterizada por una insuficiencia de relaciones sociales o interacciones limitadas con otras personas.",
+        "Edadismo internalizado": "Interiorización de estereotipos negativos sobre la propia vejez (ej. 'soy una carga'), lo que lleva a rechazar el apoyo disponible y a la autoexclusión.",
+        "Teoría de la Encarnación de Estereotipos": "Marco que explica cómo las creencias negativas sobre la vejez, internalizadas desde etapas tempranas, se convierten en profecías autocumplidas a nivel psicológico, conductual y fisiológico.",
+        "Calidad de la red de apoyo": "Dimensión evaluativa que se centra en la satisfacción, la confianza y la reciprocidad percibida en las relaciones, más que en el número absoluto de contactos."
+      }
+    },
+    {
+      "id": "rel_set_3",
+      "tipo": "relacionar",
+      "pregunta": "Set 3: Fundamentos de Evaluación e Intervención Clínica (Semanas 11-14). Relaciona la estrategia de evaluación o intervención con su fundamento clínico o aplicación práctica correcta.",
+      "opciones": {
+        "Restricción del tiempo en cama (TCC-I)": "Limitar el horario de descanso al tiempo real de dormición reportado para aumentar la presión homeostática y consolidar la arquitectura del mismo, evitando la asociación cama-vigilia.",
+        "Exploración de la 'calidad percibida' de la red": "Evaluar la satisfacción, la confianza y la reciprocidad en los vínculos, ya que una estructura amplia de contactos no protege contra la experiencia subjetiva de desconexión.",
+        "Abordaje de quejas físicas en la adaptación": "Vincular las molestias corporales (ej. dolor, fatiga) con el estresor reciente, reconociendo que el malestar emocional en la vejez a menudo se expresa a través del cuerpo.",
+        "Preguntas de apertura normalizadoras": "Utilizar frases como 'Muchas personas con cambios de salud notan también cambios en su interés...', evitando interrogatorios técnicos que generen vergüenza o defensa.",
+        "Intervenciones grupales y presenciales": "Estrategia con mayor evidencia de eficacia para reconstruir el tejido social y el sentido de pertenencia, superando a las intervenciones puramente tecnológicas o aisladas."
+      }
+    },
+    {
+      "id": "om_01",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 72 años acude por 'nervios y dolores de estómago' que comenzaron hace 3 semanas, justo después de que su hijo decidiera mudarse a otra ciudad. El paciente refiere preocupación constante por cómo le irá a su hijo, pero mantiene una valoración positiva de sí mismo y de su vida en general. Según la CIE-11, ¿cuál es el diagnóstico diferencial más preciso?",
+      "opciones": [
+        "Depresión mayor, ya que cualquier deterioro funcional en el adulto mayor debe priorizar este diagnóstico.",
+        "Trastorno de adaptación, porque hay un estresor identificable, síntomas de preocupación y la autoestima se conserva.",
+        "Trastorno de ansiedad generalizada, dado que la preocupación por el estresor es el síntoma central.",
+        "Duelo prolongado, porque la separación del hijo equivale a una pérdida que supera el umbral de un mes."
+      ],
+      "respuesta_correcta": "Trastorno de adaptación, porque hay un estresor identificable, síntomas de preocupación y la autoestima se conserva."
+    },
+    {
+      "id": "om_02",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al evaluar a un adulto mayor con quejas de insomnio, ¿qué elemento es absolutamente indispensable según los criterios de la CIE-11 para diagnosticar un Trastorno de Insomnio Crónico (7A00), diferenciándolo de los cambios normales del envejecimiento?",
+      "opciones": [
+        "La presencia de despertares nocturnos frecuentes, independientemente de cómo se sienta el paciente durante el día.",
+        "Que el insomnio haya comenzado después de los 65 años, lo que lo clasifica automáticamente como primario.",
+        "La presencia de deterioro diurno atribuible a la alteración del sueño (ej. fatiga, irritabilidad, deterioro cognitivo subjetivo).",
+        "Que el paciente no esté tomando ningún tipo de medicación, ya que la polifarmacia excluye el diagnóstico de insomnio."
+      ],
+      "respuesta_correcta": "La presencia de deterioro diurno atribuible a la alteración del sueño (ej. fatiga, irritabilidad, deterioro cognitivo subjetivo)."
+    },
+    {
+      "id": "om_03",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 78 años con hipertensión y depresión en tratamiento con ISRS refiere pérdida de interés en la actividad sexual. La CIE-11 ha trasladado las disfunciones sexuales del capítulo de trastornos mentales al de 'salud sexual'. ¿Cuál es la implicación clínica principal de este cambio nosológico?",
+      "opciones": [
+        "Que las disfunciones sexuales en el adulto mayor ya no requieren evaluación psicológica, sino solo urológica o ginecológica.",
+        "Que se reconoce la respuesta sexual como una interacción compleja biopsicosocial, donde el malestar clínicamente significativo es un criterio central, no solo el fallo fisiológico.",
+        "Que cualquier cambio en la función sexual debido a la edad o a los ISRS debe diagnosticarse automáticamente como un trastorno mental comórbido.",
+        "Que el diagnóstico depende exclusivamente de la frecuencia de los fallos, sin importar si el paciente o su pareja experimentan angustia por ello."
+      ],
+      "respuesta_correcta": "Que se reconoce la respuesta sexual como una interacción compleja biopsicosocial, donde el malestar clínicamente significativo es un criterio central, no solo el fallo fisiológico."
+    },
+    {
+      "id": "om_04",
+      "tipo": "opcion_multiple",
+      "pregunta": "Durante la evaluación, un adulto mayor menciona que asiste a tres grupos comunitarios diferentes y tiene contacto diario con cinco familiares, pero expresa: 'Siento que nadie me entiende realmente y que estoy completamente solo en esto'. Desde la perspectiva del curso, esta presentación ilustra mejor:",
+      "opciones": [
+        "Aislamiento social severo, que requiere una intervención inmediata para aumentar el número de contactos.",
+        "Soledad subjetiva, donde la calidad percibida de los vínculos es deficiente a pesar de una estructura de red aparentemente robusta.",
+        "Síndrome de retiro, ya que la insatisfacción con las relaciones es el síntoma cardinal de la pérdida del rol laboral.",
+        "Edadismo internalizado, porque el paciente está rechazando activamente a las personas que intentan acercársele."
+      ],
+      "respuesta_correcta": "Soledad subjetiva, donde la calidad percibida de los vínculos es deficiente a pesar de una estructura de red aparentemente robusta."
+    },
+    {
+      "id": "om_05",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la estrategia de apertura más adecuada y ética al iniciar la exploración de la función sexual con un paciente adulto mayor en la consulta psicológica?",
+      "opciones": [
+        "Preguntar directamente: '¿Tiene problemas de erección o lubricación desde que tomó sus nuevos medicamentos?'.",
+        "Evitar el tema a menos que el paciente lo mencione primero, para no invadir su privacidad o reforzar estereotipos sobre la vejez.",
+        "Utilizar una pregunta normalizadora y abierta, como: 'Muchas personas con cambios de ánimo o de salud notan también cambios en su interés o función sexual, ¿le ha pasado algo similar?'.",
+        "Solicitar de inmediato que el paciente complete un inventario detallado de su vida sexual antes de continuar la entrevista clínica."
+      ],
+      "respuesta_correcta": "Utilizar una pregunta normalizadora y abierta, como: 'Muchas personas con cambios de ánimo o de salud notan también cambios en su interés o función sexual, ¿le ha pasado algo similar?'."
+    },
+    {
+      "id": "om_06",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 70 años, recientemente jubilado de forma involuntaria, refiere sentirse inútil, con vacío y sin un propósito claro para sus días, aunque no presenta anhedonia generalizada ni alteraciones neurovegetativas severas. Este cuadro se conceptualiza mejor como:",
+      "opciones": [
+        "Un episodio depresivo mayor, ya que cualquier sentimiento de inutilidad en la vejez cumple los criterios de depresión.",
+        "Síndrome de retiro, una reacción a la pérdida del rol laboral y la estructura diaria que puede derivar en un trastorno de adaptación si no se interviene.",
+        "Deterioro cognitivo leve, porque la falta de planificación de actividades es un signo temprano de falla ejecutiva.",
+        "Un rasgo de personalidad dependiente exacerbado por la vejez, que requiere terapia de larga duración."
+      ],
+      "respuesta_correcta": "Síndrome de retiro, una reacción a la pérdida del rol laboral y la estructura diaria que puede derivar en un trastorno de adaptación si no se interviene."
+    },
+    {
+      "id": "om_07",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el contexto del insomnio en el adulto mayor, el 'despertar precoz' (despertar horas antes de lo deseado sin poder volver a dormir) se asocia clínicamente con mayor frecuencia a:",
+      "opciones": [
+        "Trastornos de ansiedad, debido a la hiperactivación cognitiva al final de la noche.",
+        "Trastornos depresivos, siendo un marcador clásico de alteración del estado de ánimo en esta población.",
+        "El consumo excesivo de cafeína durante la tarde, que es la causa primaria en la mayoría de los casos geriátricos.",
+        "La apnea obstructiva del sueño, que siempre se manifiesta exclusivamente con este patrón de interrupción."
+      ],
+      "respuesta_correcta": "Trastornos depresivos, siendo un marcador clásico de alteración del estado de ánimo en esta población."
+    },
+    {
+      "id": "om_08",
+      "tipo": "opcion_multiple",
+      "pregunta": "La 'Teoría de la Encarnación de Estereotipos' explica el impacto del edadismo internalizado en la salud del adulto mayor a través de tres vías. ¿Cuál de las siguientes descripciones representa con precisión la vía conductual de esta teoría?",
+      "opciones": [
+        "La creencia consciente de que los médicos no escuchan a los pacientes mayores.",
+        "La activación fisiológica de estrés crónico que incrementa la presión arterial ante situaciones de evaluación.",
+        "La decisión de evitar buscar ayuda médica o rechazar el apoyo familiar por creer que 'a mi edad ya no vale la pena' o 'soy una carga'.",
+        "La exposición histórica a mensajes mediáticos que asocian la vejez con la decadencia y la dependencia."
+      ],
+      "respuesta_correcta": "La decisión de evitar buscar ayuda médica o rechazar el apoyo familiar por creer que 'a mi edad ya no vale la pena' o 'soy una carga'."
+    },
+    {
+      "id": "om_09",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al diseñar una intervención de Terapia Cognitivo-Conductual para el Insomnio (TCC-I) en un adulto mayor, se aplica la 'restricción del sueño'. ¿Cuál es el fundamento clínico correcto de esta técnica?",
+      "opciones": [
+        "Castigar al paciente por pasar demasiado tiempo en la cama despierto, forzándolo a levantarse a una hora fija.",
+        "Aumentar la presión homeostática del sueño y consolidar su arquitectura, limitando el tiempo en la cama al tiempo real de sueño reportado.",
+        "Garantizar que el paciente duerma exactamente 8 horas ininterrumpidas, independientemente de su eficiencia de sueño real.",
+        "Sustituir la necesidad de revisión farmacológica, ya que esta técnica por sí sola elimina la dependencia a las benzodiacepinas en una semana."
+      ],
+      "respuesta_correcta": "Aumentar la presión homeostática del sueño y consolidar su arquitectura, limitando el tiempo en la cama al tiempo real de sueño reportado."
+    },
+    {
+      "id": "om_10",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un adulto mayor presenta un cuadro de angustia tras un diagnóstico médico reciente. En lugar de verbalizar tristeza, se queja persistentemente de fatiga, molestias gastrointestinales y dolores musculares difusos sin hallazgos orgánicos nuevos. Este fenómeno se explica mejor porque:",
+      "opciones": [
+        "El adulto mayor ha perdido la capacidad cognitiva para identificar y etiquetar sus emociones (alexitimia adquirida por la edad).",
+        "En la vejez, la angustia psicológica frecuentemente se somatiza, y las quejas físicas son una expresión legítima y común del malestar emocional ante estresores.",
+        "El paciente está simulando síntomas físicos para obtener atención médica y evitar enfrentar la realidad de su diagnóstico.",
+        "Los trastornos de adaptación en la CIE-11 exigen obligatoriamente la presencia de síntomas somáticos para su diagnóstico en mayores de 65 años."
+      ],
+      "respuesta_correcta": "En la vejez, la angustia psicológica frecuentemente se somatiza, y las quejas físicas son una expresión legítima y común del malestar emocional ante estresores."
+    },
+    {
+      "id": "om_11",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al evaluar las redes de apoyo social de un paciente, el psicólogo pregunta: '¿Siente que puede confiar en alguien cuando tiene un problema?' y '¿Está satisfecho con la ayuda que recibe?'. Estas preguntas exploran específicamente:",
+      "opciones": [
+        "La estructura de la red de apoyo (tamaño y frecuencia de contacto).",
+        "La calidad percibida del apoyo (satisfacción, confianza y reciprocidad).",
+        "La participación social comunitaria (asistencia a grupos o actividades).",
+        "El nivel de aislamiento social objetivo del paciente."
+      ],
+      "respuesta_correcta": "La calidad percibida del apoyo (satisfacción, confianza y reciprocidad)."
+    },
+    {
+      "id": "om_12",
+      "tipo": "opcion_multiple",
+      "pregunta": "Respecto a las intervenciones para combatir la soledad crónica y el aislamiento social en el adulto mayor, la evidencia revisada sugiere que:",
+      "opciones": [
+        "Las intervenciones puramente tecnológicas (ej. videollamadas) son superiores a las presenciales porque eliminan las barreras de movilidad.",
+        "Las intervenciones comunitarias y grupales presenciales tienden a ser más efectivas, aunque la combinación con herramientas tecnológicas puede ser un complemento prometedor.",
+        "El tamaño de la red de apoyo es el único predictor de la reducción de la soledad, por lo que las intervenciones deben enfocarse solo en aumentar el número de contactos.",
+        "La soledad es un rasgo de personalidad estable en la vejez, por lo que las intervenciones psicosociales tienen una eficacia marginal y no se recomiendan."
+      ],
+      "respuesta_correcta": "Las intervenciones comunitarias y grupales presenciales tienden a ser más efectivas, aunque la combinación con herramientas tecnológicas puede ser un complemento prometedor."
+    },
+    {
+      "id": "om_13",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la evaluación de una disfunción eréctil de nuevo inicio en un hombre de 75 años, ¿cuál es la consideración biopsicosocial prioritaria antes de atribuir el síntoma exclusivamente a factores psicológicos o a la edad?",
+      "opciones": [
+        "Asumir que es una consecuencia normal e irreversible del envejecimiento y no requiere mayor investigación.",
+        "Revisar exhaustivamente la polifarmacia (ej. antihipertensivos, ISRS) y descartar condiciones médicas subyacentes (ej. disfunción endotelial, diabetes), ya que son causas frecuentes y tratables.",
+        "Derivar inmediatamente a terapia de pareja, asumiendo que el conflicto relacional es la causa primaria en todos los casos de disfunción eréctil tardía.",
+        "Evaluar exclusivamente la presencia de un trastorno depresivo mayor, ya que la disfunción eréctil es un criterio diagnóstico obligatorio para la depresión en la vejez."
+      ],
+      "respuesta_correcta": "Revisar exhaustivamente la polifarmacia (ej. antihipertensivos, ISRS) y descartar condiciones médicas subyacentes (ej. disfunción endotelial, diabetes), ya que son causas frecuentes y tratables."
+    },
+    {
+      "id": "om_14",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 68 años fue despedido de su trabajo hace 2 meses. Desde entonces, evita salir de casa, ha dejado de contestar llamadas de antiguos colegas y refiere: 'Ya no sirvo para nada, mejor me dejo de molestar'. Esta actitud ejemplifica mejor:",
+      "opciones": [
+        "Una estrategia de afrontamiento adaptativa para procesar el duelo por la pérdida del empleo.",
+        "Edadismo internalizado, donde el paciente ha absorbido el estereotipo de improductividad y lo utiliza para justificar su autoexclusión y rechazo de ayuda.",
+        "Aislamiento social objetivo, sin ningún componente subjetivo o emocional asociado.",
+        "Un síntoma psicótico de autorreferencia negativa, que requiere derivación psiquiátrica inmediata."
+      ],
+      "respuesta_correcta": "Edadismo internalizado, donde el paciente ha absorbido el estereotipo de improductividad y lo utiliza para justificar su autoexclusión y rechazo de ayuda."
+    },
+    {
+      "id": "om_15",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la distinción fundamental entre el Trastorno de Adaptación y el Trastorno de Duelo Prolongado según la CIE-11, en el contexto de una pérdida?",
+      "opciones": [
+        "En el trastorno de adaptación, la autoestima está severamente disminuida, mientras que en el duelo prolongado se conserva intacta.",
+        "El trastorno de adaptación puede surgir por cualquier estresor psicosocial identificable (no solo pérdidas), y sus síntomas suelen resolverse en un plazo de 6 meses tras cesar el estresor.",
+        "El duelo prolongado se diagnostica a partir del primer mes tras la pérdida, mientras que el trastorno de adaptación requiere al menos 12 meses de síntomas.",
+        "No existe distinción clínica, ya que la CIE-11 ha fusionado ambos diagnósticos en una sola categoría para el adulto mayor."
+      ],
+      "respuesta_correcta": "El trastorno de adaptación puede surgir por cualquier estresor psicosocial identificable (no solo pérdidas), y sus síntomas suelen resolverse en un plazo de 6 meses tras cesar el estresor."
+    },
+    {
+      "id": "ab_01",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 1 (Diagnóstico Diferencial: Adaptación vs. Depresión vs. Duelo): Una mujer de 74 años, viuda desde hace 8 meses, es llevada por su hija porque 'ya no es la misma'. La paciente refiere que a veces 'siente' a su esposo en la casa y llora al recordar momentos específicos, pero asegura que su vida tuvo mucho valor. Sin embargo, desde que su hija anunció que se muda a otro país (hace 3 semanas), la paciente presenta insomnio de conciliación, quejas constantes de dolor de cabeza y ha dejado de ir a su grupo de bordado, diciendo que 'no tiene sentido'. No refiere sentimientos de inutilidad global ni ideas de muerte.\n\nINSTRUCCIÓN: Realice un diagnóstico diferencial estructurado (mencione al menos dos hipótesis plausibles basadas en la CIE-11). Justifique por qué descarta o matiza cada una con datos del caso. Proponga un enfoque de intervención de primera línea. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Identificación de Trastorno de Adaptación (estresor reciente de la mudanza, quejas somáticas, deterioro funcional) y Duelo Normal (alucinaciones transitorias, autoestima conservada, 8 meses de evolución). 2) Descarte fundamentado de Depresión Mayor (ausencia de anhedonia global, autoestima conservada, sin ideación suicida). 3) Propuesta de intervención: TCC enfocada en el estresor, activación conductual y psicoeducación sobre el duelo normal.",
+      "guia_respuesta": "El alumno debe señalar que los fenómenos perceptivos breves y el llanto selectivo a los 8 meses son compatibles con un duelo normal (autoestima conservada). Sin embargo, el deterioro funcional reciente (abandono de actividades, insomnio, cefaleas) está temporalmente ligado al nuevo estresor (mudanza de la hija), lo que apunta a un Trastorno de Adaptación superpuesto. Se descarta depresión mayor por la preservación de la autoestima y la ausencia de anhedonia generalizada. La intervención debe ser TCC para el trastorno de adaptación, fortalecimiento de redes de apoyo alternativas y validación del proceso de duelo."
+    },
+    {
+      "id": "ab_02",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 2 (Insomnio y Riesgo Iatrogénico): Un paciente de 80 años consulta por 'insomnio de años'. Refiere que se acuesta a las 9:00 PM, se despierta varias veces en la noche y se levanta definitivamente a las 4:00 AM. Durante el día se siente fatigado y ha tenido dos caídas en el último mes. Su historial médico revela que toma clonazepam todas las noches desde hace 3 años para 'dormir mejor'.\n\nINSTRUCCIÓN: Analice este caso a la luz de los criterios de Insomnio Crónico (7A00) y los riesgos específicos de la farmacología en el adulto mayor. Diseñe dos estrategias concretas de TCC-I que podrían aplicarse de forma gradual en este paciente. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Reconocimiento del insomnio crónico con deterioro diurno (caídas, fatiga). 2) Identificación del riesgo iatrogénico del clonazepam (caídas, sedación diurna, tolerancia) en adultos mayores. 3) Propuesta de dos estrategias de TCC-I (ej. Control de estímulos, Restricción del sueño, Higiene del sueño adaptada) y la necesidad de coordinación médica para el retiro gradual del fármaco.",
+      "guia_respuesta": "El paciente cumple criterios de insomnio crónico con deterioro diurno significativo (caídas). El uso crónico de clonazepam es un factor de riesgo mayor para caídas y deterioro cognitivo en esta población, y puede estar perpetuando la fragmentación del sueño. Las estrategias de TCC-I deben incluir: 1) Control de estímulos (usar la cama solo para dormir, levantarse si no se duerme), y 2) Restricción del sueño (ajustar el tiempo en cama a las horas reales de sueño para aumentar la eficiencia). Es imperativo coordinar con el médico un esquema de reducción gradual (tapering) de la benzodiacepina."
+    },
+    {
+      "id": "ab_03",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO 3 (Disfunción Sexual y Mitos): Una pareja de 72 y 75 años acude a consulta. El hombre refiere dificultades para mantener la erección. La mujer interviene diciendo: 'Doctor, ya no nos hagamos problema, a nuestra edad eso es normal, ya no somos jóvenes y el cuerpo ya no responde, mejor nos conformamos con abrazarnos'. El hombre asiente con resignación, pero en privado admite que esto le genera mucha frustración y sensación de 'ya no ser un hombre'.\n\nINSTRUCCIÓN: Identifique el obstáculo principal en la narrativa de la pareja. Describa cómo abordaría la evaluación de esta disfunción desde el modelo biopsicosocial de la CIE-11, y qué objetivo terapéutico priorizaría en la primera fase. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Identificación del edadismo internalizado y mitos sobre la sexualidad en la vejez como obstáculo. 2) Evaluación biopsicosocial: revisión de medicación/enfermedades (biológico), impacto en la autoestima masculina (psicológico), y comunicación de pareja (social). 3) Objetivo terapéutico: psicoeducación, desmitificación y validación del malestar, normalizando la búsqueda de ayuda.",
+      "guia_respuesta": "El obstáculo principal es la normalización de la disfunción basada en mitos edadistas ('ya no somos jóvenes'), lo que invalida el malestar subjetivo del hombre. La evaluación debe explorar: factores biológicos (enfermedades cardiovasculares, polifarmacia), psicológicos (ansiedad de ejecución, pérdida de autoestima) y sociales (comunicación en la pareja). El objetivo inicial no es 'curar' la erección de inmediato, sino desmitificar la sexualidad en la vejez, validar que el malestar es legítimo y abrir un espacio de diálogo en la pareja que no reduzca la intimidad a la mera penetración."
+    },
+    {
+      "id": "ab_04",
+      "tipo": "abierta",
+      "pregunta": "DEBATE TEÓRICO (Soledad vs. Aislamiento Social): Diferencie conceptualmente 'soledad' de 'aislamiento social'. Explique por qué una intervención que se limite exclusivamente a 'aumentar el número de actividades sociales' (ej. inscribir al paciente en tres talleres nuevos) podría fracasar estrepitosamente en un paciente que sufre de soledad crónica con edadismo internalizado. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Definición clara: aislamiento = condición objetiva (falta de contactos); soledad = experiencia subjetiva (desconexión percibida). 2) Explicación del fracaso de la intervención: si la soledad es subjetiva y hay edadismo internalizado ('no valgo la pena', 'nadie me entenderá'), aumentar contactos objetivos no mejora la calidad percibida del vínculo y puede generar rechazo o ansiedad. 3) Mención de la necesidad de trabajar las creencias y la calidad del vínculo, no solo la cantidad.",
+      "guia_respuesta": "El aislamiento social es una condición objetiva de escasez de relaciones, mientras que la soledad es la experiencia subjetiva y dolorosa de que los vínculos existentes no son significativos. Una intervención que solo aumenta la cantidad de actividades (estructura) fracasará si no se aborda la dimensión subjetiva, especialmente si existe edadismo internalizado. El paciente puede interpretar los nuevos entornos como amenazantes o sentir que 'no encaja', reforzando su creencia de ser una carga. La intervención debe incluir la reestructuración de estas creencias y el fomento de vínculos de calidad, no solo de cantidad."
+    },
+    {
+      "id": "ab_05",
+      "tipo": "abierta",
+      "pregunta": "CONCEPTO APLICADO (Evaluación de Redes de Apoyo): Usted está evaluando a un paciente de 68 años recién jubilado. Describa cómo exploraría las tres dimensiones clave de la red de apoyo social (Estructura, Calidad percibida y Participación social) mediante preguntas de entrevista específicas. ¿Qué hallazgo en la dimensión de 'Calidad' lo alertaría sobre un riesgo mayor de depresión, incluso si la 'Estructura' parece adecuada? (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Pregunta para Estructura (¿con quién vive/a quién llama?). 2) Pregunta para Calidad (¿se siente satisfecho/confía?). 3) Pregunta para Participación (¿asiste a actividades?). 4) Identificación del riesgo: una estructura grande (muchos hijos/amigos) pero con calidad percibida nula (desconfianza, conflictos, sensación de no ser comprendido) es un predictor fuerte de depresión y soledad subjetiva.",
+      "guia_respuesta": "Estructura: '¿A quién podría llamar si tuviera una emergencia a medianoche?'. Calidad: '¿Se siente realmente escuchado y apoyado por esas personas, o siente que debe ocultarles cómo se siente?'. Participación: '¿Ha mantenido o iniciado alguna actividad grupal desde que se jubiló?'. El hallazgo de alerta es una discrepancia: tener una estructura amplia (ej. 4 hijos) pero reportar una calidad muy baja (ej. 'ninguno me entiende, solo me ven como un problema'), lo que indica soledad subjetiva severa y alto riesgo depresivo a pesar de la apariencia de 'buen soporte'."
+    },
+    {
+      "id": "ab_06",
+      "tipo": "abierta",
+      "pregunta": "SÍNTESIS DE INTERVENCIÓN (Síndrome de Retiro y Edadismo): Diseñe un plan de intervención breve (3 componentes) para un paciente de 65 años que presenta 'síndrome de retiro' tras una jubilación involuntaria, y que además manifiesta creencias de que 'a su edad ya no puede aprender nada nuevo'. Vincule cada componente con los conceptos del curso. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Componente cognitivo: reestructuración del edadismo internalizado y de la identidad ligada exclusivamente al trabajo. 2) Componente conductual: activación conductual y planificación de nuevas rutinas con sentido. 3) Componente social: derivación o fomento de la participación en redes comunitarias o grupos de apoyo para reconstruir la estructura y calidad del soporte social.",
+      "guia_respuesta": "El plan debe incluir: 1) Reestructuración cognitiva: trabajar las creencias de 'ya no puedo aprender' (edadismo internalizado) y ayudar a reconstruir una identidad que no dependa exclusivamente del rol laboral perdido. 2) Activación conductual: co-diseñar una nueva rutina diaria que incluya actividades placenteras y de dominio, sustituyendo la estructura que proveía el trabajo. 3) Fortalecimiento de redes: facilitar la conexión con grupos comunitarios, de voluntariado o de pares recién jubilados, para combatir el aislamiento y generar nuevos vínculos de calidad que validen su experiencia."
+    }
+  ],
+  "tareas": [],
+  "reglas_asignacion": []
+}
