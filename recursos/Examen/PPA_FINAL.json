@@ -1,0 +1,274 @@
+{
+  "titulo": "Tercer Parcial: Trastornos Psicológicos del Adulto Mayor (Semanas 11-14)",
+  "tiempo_limite_minutos": 60,
+  "maximo_salidas": 2,
+  "clave_recuperacion": "1986",
+  "acceso": {
+    "clave": "gato",
+    "habilitar_desde": "",
+    "habilitar_hasta": "",
+    "requiere_clave": true
+  },
+  "puntos_distribucion": {
+    "opcion_multiple": 2,
+    "vf": 0,
+    "relacionar": 10,
+    "abierta": 5,
+    "matematica": 0
+  },
+  "distribucion": {
+    "opcion_multiple": 5,
+    "vf": 0,
+    "relacionar": 1,
+    "abierta": 2,
+    "matematica": 0
+  },
+  "preguntas": [
+    {
+      "id": "rel_set_1",
+      "tipo": "relacionar",
+      "pregunta": "Set 1: Matices Diagnósticos y Criterios Diferenciales (Semanas 11-12). Relaciona el matiz clínico o criterio diferencial con el concepto o trastorno correspondiente.",
+      "opciones": {
+        "Trastorno de adaptación (6B43)": "Reacción desproporcionada a un estresor psicosocial con inicio en el primer mes, donde la autoestima se conserva pero existe deterioro funcional, a menudo canalizado a través de molestias físicas.",
+        "Insomnio crónico (7A00)": "Dificultad persistente (≥3 meses) que, para ser diagnóstica, exige obligatoriamente la presencia de deterioro diurno (ej. fatiga, irritabilidad), no solo la queja nocturna.",
+        "Disfunción de deseo sexual hipoactivo (HA00)": "Ausencia o reducción marcada de la motivación que, según la CIE-11, solo se patologiza si conlleva un malestar clínicamente significativo para el individuo, no por el mero cambio fisiológico.",
+        "Duelo prolongado (6B42)": "Anhelo intenso e incapacitante por el fallecido que persiste más allá de los 12 meses, distinguiéndose de la depresión mayor porque la valoración de la propia vida se mantiene positiva.",
+        "Síndrome de retiro": "Cuadro de vacío, inutilidad y desorientación tras la pérdida del rol laboral, que actúa como un estresor de transición que puede derivar en patología si no se planificó la nueva estructura diaria."
+      }
+    },
+    {
+      "id": "rel_set_2",
+      "tipo": "relacionar",
+      "pregunta": "Set 2: Dimensiones de la Soledad y el Envejecimiento (Semanas 13-14). Relaciona el concepto psicosocial con su definición o implicación clínica.",
+      "opciones": {
+        "Soledad": "Experiencia subjetiva y dolorosa de desconexión, que puede ocurrir incluso cuando la persona tiene numerosos contactos sociales objetivos.",
+        "Aislamiento social": "Condición objetiva caracterizada por una insuficiencia de relaciones sociales o interacciones limitadas con otras personas.",
+        "Edadismo internalizado": "Interiorización de estereotipos negativos sobre la propia vejez (ej. 'soy una carga'), lo que lleva a rechazar el apoyo disponible y a la autoexclusión.",
+        "Teoría de la Encarnación de Estereotipos": "Marco que explica cómo las creencias negativas sobre la vejez, internalizadas desde etapas tempranas, se convierten en profecías autocumplidas a nivel psicológico, conductual y fisiológico.",
+        "Calidad de la red de apoyo": "Dimensión evaluativa que se centra en la satisfacción, la confianza y la reciprocidad percibida en las relaciones, más que en el número absoluto de contactos."
+      }
+    },
+    {
+      "id": "rel_set_3",
+      "tipo": "relacionar",
+      "pregunta": "Set 3: Fundamentos de Evaluación e Intervención Clínica (Semanas 11-14). Relaciona la estrategia de evaluación o intervención con su fundamento clínico o aplicación práctica correcta.",
+      "opciones": {
+        "Restricción del tiempo en cama (TCC-I)": "Limitar el horario de descanso al tiempo real de dormición reportado para aumentar la presión homeostática y consolidar la arquitectura del mismo, evitando la asociación cama-vigilia.",
+        "Exploración de la 'calidad percibida' de la red": "Evaluar la satisfacción, la confianza y la reciprocidad en los vínculos, ya que una estructura amplia de contactos no protege contra la experiencia subjetiva de desconexión.",
+        "Abordaje de quejas físicas en la adaptación": "Vincular las molestias corporales (ej. dolor, fatiga) con el estresor reciente, reconociendo que el malestar emocional en la vejez a menudo se expresa a través del cuerpo.",
+        "Preguntas de apertura normalizadoras": "Utilizar frases como 'Muchas personas con cambios de salud notan también cambios en su interés...', evitando interrogatorios técnicos que generen vergüenza o defensa.",
+        "Intervenciones grupales y presenciales": "Estrategia con mayor evidencia de eficacia para reconstruir el tejido social y el sentido de pertenencia, superando a las intervenciones puramente tecnológicas o aisladas."
+      }
+    },
+    {
+      "id": "om_01",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 72 años acude por 'nervios y dolores de estómago' que comenzaron hace 3 semanas, justo después de que su hijo decidiera mudarse a otra ciudad. El paciente refiere preocupación constante por cómo le irá a su hijo, pero mantiene una valoración positiva de sí mismo y de su vida en general. Según la CIE-11, ¿cuál es el diagnóstico diferencial más preciso?",
+      "opciones": [
+        "Depresión mayor, ya que cualquier deterioro funcional en el adulto mayor debe priorizar este diagnóstico.",
+        "Trastorno de adaptación, porque hay un estresor identificable, síntomas de preocupación y la autoestima se conserva.",
+        "Trastorno de ansiedad generalizada, dado que la preocupación por el estresor es el síntoma central.",
+        "Duelo prolongado, porque la separación del hijo equivale a una pérdida que supera el umbral de un mes."
+      ],
+      "respuesta_correcta": "Trastorno de adaptación, porque hay un estresor identificable, síntomas de preocupación y la autoestima se conserva."
+    },
+    {
+      "id": "om_02",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al evaluar a un adulto mayor con quejas de insomnio, ¿qué elemento es absolutamente indispensable según los criterios de la CIE-11 para diagnosticar un Trastorno de Insomnio Crónico (7A00), diferenciándolo de los cambios normales del envejecimiento?",
+      "opciones": [
+        "La presencia de despertares nocturnos frecuentes, independientemente de cómo se sienta el paciente durante el día.",
+        "Que el insomnio haya comenzado después de los 65 años, lo que lo clasifica automáticamente como primario.",
+        "La presencia de deterioro diurno atribuible a la alteración del sueño (ej. fatiga, irritabilidad, deterioro cognitivo subjetivo).",
+        "Que el paciente no esté tomando ningún tipo de medicación, ya que la polifarmacia excluye el diagnóstico de insomnio."
+      ],
+      "respuesta_correcta": "La presencia de deterioro diurno atribuible a la alteración del sueño (ej. fatiga, irritabilidad, deterioro cognitivo subjetivo)."
+    },
+    {
+      "id": "om_03",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 78 años con hipertensión y depresión en tratamiento con ISRS refiere pérdida de interés en la actividad sexual. La CIE-11 ha trasladado las disfunciones sexuales del capítulo de trastornos mentales al de 'salud sexual'. ¿Cuál es la implicación clínica principal de este cambio nosológico?",
+      "opciones": [
+        "Que las disfunciones sexuales en el adulto mayor ya no requieren evaluación psicológica, sino solo urológica o ginecológica.",
+        "Que se reconoce la respuesta sexual como una interacción compleja biopsicosocial, donde el malestar clínicamente significativo es un criterio central, no solo el fallo fisiológico.",
+        "Que cualquier cambio en la función sexual debido a la edad o a los ISRS debe diagnosticarse automáticamente como un trastorno mental comórbido.",
+        "Que el diagnóstico depende exclusivamente de la frecuencia de los fallos, sin importar si el paciente o su pareja experimentan angustia por ello."
+      ],
+      "respuesta_correcta": "Que se reconoce la respuesta sexual como una interacción compleja biopsicosocial, donde el malestar clínicamente significativo es un criterio central, no solo el fallo fisiológico."
+    },
+    {
+      "id": "om_04",
+      "tipo": "opcion_multiple",
+      "pregunta": "Durante la evaluación, un adulto mayor menciona que asiste a tres grupos comunitarios diferentes y tiene contacto diario con cinco familiares, pero expresa: 'Siento que nadie me entiende realmente y que estoy completamente solo en esto'. Desde la perspectiva del curso, esta presentación ilustra mejor:",
+      "opciones": [
+        "Aislamiento social severo, que requiere una intervención inmediata para aumentar el número de contactos.",
+        "Soledad subjetiva, donde la calidad percibida de los vínculos es deficiente a pesar de una estructura de red aparentemente robusta.",
+        "Síndrome de retiro, ya que la insatisfacción con las relaciones es el síntoma cardinal de la pérdida del rol laboral.",
+        "Edadismo internalizado, porque el paciente está rechazando activamente a las personas que intentan acercársele."
+      ],
+      "respuesta_correcta": "Soledad subjetiva, donde la calidad percibida de los vínculos es deficiente a pesar de una estructura de red aparentemente robusta."
+    },
+    {
+      "id": "om_05",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la estrategia de apertura más adecuada y ética al iniciar la exploración de la función sexual con un paciente adulto mayor en la consulta psicológica?",
+      "opciones": [
+        "Preguntar directamente: '¿Tiene problemas de erección o lubricación desde que tomó sus nuevos medicamentos?'.",
+        "Evitar el tema a menos que el paciente lo mencione primero, para no invadir su privacidad o reforzar estereotipos sobre la vejez.",
+        "Utilizar una pregunta normalizadora y abierta, como: 'Muchas personas con cambios de ánimo o de salud notan también cambios en su interés o función sexual, ¿le ha pasado algo similar?'.",
+        "Solicitar de inmediato que el paciente complete un inventario detallado de su vida sexual antes de continuar la entrevista clínica."
+      ],
+      "respuesta_correcta": "Utilizar una pregunta normalizadora y abierta, como: 'Muchas personas con cambios de ánimo o de salud notan también cambios en su interés o función sexual, ¿le ha pasado algo similar?'."
+    },
+    {
+      "id": "om_06",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 70 años, recientemente jubilado de forma involuntaria, refiere sentirse inútil, con vacío y sin un propósito claro para sus días, aunque no presenta anhedonia generalizada ni alteraciones neurovegetativas severas. Este cuadro se conceptualiza mejor como:",
+      "opciones": [
+        "Un episodio depresivo mayor, ya que cualquier sentimiento de inutilidad en la vejez cumple los criterios de depresión.",
+        "Síndrome de retiro, una reacción a la pérdida del rol laboral y la estructura diaria que puede derivar en un trastorno de adaptación si no se interviene.",
+        "Deterioro cognitivo leve, porque la falta de planificación de actividades es un signo temprano de falla ejecutiva.",
+        "Un rasgo de personalidad dependiente exacerbado por la vejez, que requiere terapia de larga duración."
+      ],
+      "respuesta_correcta": "Síndrome de retiro, una reacción a la pérdida del rol laboral y la estructura diaria que puede derivar en un trastorno de adaptación si no se interviene."
+    },
+    {
+      "id": "om_07",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el contexto del insomnio en el adulto mayor, el 'despertar precoz' (despertar horas antes de lo deseado sin poder volver a dormir) se asocia clínicamente con mayor frecuencia a:",
+      "opciones": [
+        "Trastornos de ansiedad, debido a la hiperactivación cognitiva al final de la noche.",
+        "Trastornos depresivos, siendo un marcador clásico de alteración del estado de ánimo en esta población.",
+        "El consumo excesivo de cafeína durante la tarde, que es la causa primaria en la mayoría de los casos geriátricos.",
+        "La apnea obstructiva del sueño, que siempre se manifiesta exclusivamente con este patrón de interrupción."
+      ],
+      "respuesta_correcta": "Trastornos depresivos, siendo un marcador clásico de alteración del estado de ánimo en esta población."
+    },
+    {
+      "id": "om_08",
+      "tipo": "opcion_multiple",
+      "pregunta": "La 'Teoría de la Encarnación de Estereotipos' explica el impacto del edadismo internalizado en la salud del adulto mayor a través de tres vías. ¿Cuál de las siguientes descripciones representa con precisión la vía conductual de esta teoría?",
+      "opciones": [
+        "La creencia consciente de que los médicos no escuchan a los pacientes mayores.",
+        "La activación fisiológica de estrés crónico que incrementa la presión arterial ante situaciones de evaluación.",
+        "La decisión de evitar buscar ayuda médica o rechazar el apoyo familiar por creer que 'a mi edad ya no vale la pena' o 'soy una carga'.",
+        "La exposición histórica a mensajes mediáticos que asocian la vejez con la decadencia y la dependencia."
+      ],
+      "respuesta_correcta": "La decisión de evitar buscar ayuda médica o rechazar el apoyo familiar por creer que 'a mi edad ya no vale la pena' o 'soy una carga'."
+    },
+    {
+      "id": "om_09",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al diseñar una intervención de Terapia Cognitivo-Conductual para el Insomnio (TCC-I) en un adulto mayor, se aplica la 'restricción del sueño'. ¿Cuál es el fundamento clínico correcto de esta técnica?",
+      "opciones": [
+        "Castigar al paciente por pasar demasiado tiempo en la cama despierto, forzándolo a levantarse a una hora fija.",
+        "Aumentar la presión homeostática del sueño y consolidar su arquitectura, limitando el tiempo en la cama al tiempo real de sueño reportado.",
+        "Garantizar que el paciente duerma exactamente 8 horas ininterrumpidas, independientemente de su eficiencia de sueño real.",
+        "Sustituir la necesidad de revisión farmacológica, ya que esta técnica por sí sola elimina la dependencia a las benzodiacepinas en una semana."
+      ],
+      "respuesta_correcta": "Aumentar la presión homeostática del sueño y consolidar su arquitectura, limitando el tiempo en la cama al tiempo real de sueño reportado."
+    },
+    {
+      "id": "om_10",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un adulto mayor presenta un cuadro de angustia tras un diagnóstico médico reciente. En lugar de verbalizar tristeza, se queja persistentemente de fatiga, molestias gastrointestinales y dolores musculares difusos sin hallazgos orgánicos nuevos. Este fenómeno se explica mejor porque:",
+      "opciones": [
+        "El adulto mayor ha perdido la capacidad cognitiva para identificar y etiquetar sus emociones (alexitimia adquirida por la edad).",
+        "En la vejez, la angustia psicológica frecuentemente se somatiza, y las quejas físicas son una expresión legítima y común del malestar emocional ante estresores.",
+        "El paciente está simulando síntomas físicos para obtener atención médica y evitar enfrentar la realidad de su diagnóstico.",
+        "Los trastornos de adaptación en la CIE-11 exigen obligatoriamente la presencia de síntomas somáticos para su diagnóstico en mayores de 65 años."
+      ],
+      "respuesta_correcta": "En la vejez, la angustia psicológica frecuentemente se somatiza, y las quejas físicas son una expresión legítima y común del malestar emocional ante estresores."
+    },
+    {
+      "id": "om_11",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al evaluar las redes de apoyo social de un paciente, el psicólogo pregunta: '¿Siente que puede confiar en alguien cuando tiene un problema?' y '¿Está satisfecho con la ayuda que recibe?'. Estas preguntas exploran específicamente:",
+      "opciones": [
+        "La estructura de la red de apoyo (tamaño y frecuencia de contacto).",
+        "La calidad percibida del apoyo (satisfacción, confianza y reciprocidad).",
+        "La participación social comunitaria (asistencia a grupos o actividades).",
+        "El nivel de aislamiento social objetivo del paciente."
+      ],
+      "respuesta_correcta": "La calidad percibida del apoyo (satisfacción, confianza y reciprocidad)."
+    },
+    {
+      "id": "om_12",
+      "tipo": "opcion_multiple",
+      "pregunta": "Respecto a las intervenciones para combatir la soledad crónica y el aislamiento social en el adulto mayor, la evidencia revisada sugiere que:",
+      "opciones": [
+        "Las intervenciones puramente tecnológicas (ej. videollamadas) son superiores a las presenciales porque eliminan las barreras de movilidad.",
+        "Las intervenciones comunitarias y grupales presenciales tienden a ser más efectivas, aunque la combinación con herramientas tecnológicas puede ser un complemento prometedor.",
+        "El tamaño de la red de apoyo es el único predictor de la reducción de la soledad, por lo que las intervenciones deben enfocarse solo en aumentar el número de contactos.",
+        "La soledad es un rasgo de personalidad estable en la vejez, por lo que las intervenciones psicosociales tienen una eficacia marginal y no se recomiendan."
+      ],
+      "respuesta_correcta": "Las intervenciones comunitarias y grupales presenciales tienden a ser más efectivas, aunque la combinación con herramientas tecnológicas puede ser un complemento prometedor."
+    },
+    {
+      "id": "om_13",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la evaluación de una disfunción eréctil de nuevo inicio en un hombre de 75 años, ¿cuál es la consideración biopsicosocial prioritaria antes de atribuir el síntoma exclusivamente a factores psicológicos o a la edad?",
+      "opciones": [
+        "Asumir que es una consecuencia normal e irreversible del envejecimiento y no requiere mayor investigación.",
+        "Revisar exhaustivamente la polifarmacia (ej. antihipertensivos, ISRS) y descartar condiciones médicas subyacentes (ej. disfunción endotelial, diabetes), ya que son causas frecuentes y tratables.",
+        "Derivar inmediatamente a terapia de pareja, asumiendo que el conflicto relacional es la causa primaria en todos los casos de disfunción eréctil tardía.",
+        "Evaluar exclusivamente la presencia de un trastorno depresivo mayor, ya que la disfunción eréctil es un criterio diagnóstico obligatorio para la depresión en la vejez."
+      ],
+      "respuesta_correcta": "Revisar exhaustivamente la polifarmacia (ej. antihipertensivos, ISRS) y descartar condiciones médicas subyacentes (ej. disfunción endotelial, diabetes), ya que son causas frecuentes y tratables."
+    },
+    {
+      "id": "om_14",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente de 68 años fue despedido de su trabajo hace 2 meses. Desde entonces, evita salir de casa, ha dejado de contestar llamadas de antiguos colegas y refiere: 'Ya no sirvo para nada, mejor me dejo de molestar'. Esta actitud ejemplifica mejor:",
+      "opciones": [
+        "Una estrategia de afrontamiento adaptativa para procesar el duelo por la pérdida del empleo.",
+        "Edadismo internalizado, donde el paciente ha absorbido el estereotipo de improductividad y lo utiliza para justificar su autoexclusión y rechazo de ayuda.",
+        "Aislamiento social objetivo, sin ningún componente subjetivo o emocional asociado.",
+        "Un síntoma psicótico de autorreferencia negativa, que requiere derivación psiquiátrica inmediata."
+      ],
+      "respuesta_correcta": "Edadismo internalizado, donde el paciente ha absorbido el estereotipo de improductividad y lo utiliza para justificar su autoexclusión y rechazo de ayuda."
+    },
+    {
+      "id": "om_15",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la distinción fundamental entre el Trastorno de Adaptación y el Trastorno de Duelo Prolongado según la CIE-11, en el contexto de una pérdida?",
+      "opciones": [
+        "En el trastorno de adaptación, la autoestima está severamente disminuida, mientras que en el duelo prolongado se conserva intacta.",
+        "El trastorno de adaptación puede surgir por cualquier estresor psicosocial identificable (no solo pérdidas), y sus síntomas suelen resolverse en un plazo de 6 meses tras cesar el estresor.",
+        "El duelo prolongado se diagnostica a partir del primer mes tras la pérdida, mientras que el trastorno de adaptación requiere al menos 12 meses de síntomas.",
+        "No existe distinción clínica, ya que la CIE-11 ha fusionado ambos diagnósticos en una sola categoría para el adulto mayor."
+      ],
+      "respuesta_correcta": "El trastorno de adaptación puede surgir por cualquier estresor psicosocial identificable (no solo pérdidas), y sus síntomas suelen resolverse en un plazo de 6 meses tras cesar el estresor."
+    },
+    {
+      "id": "ab_01",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO INTEGRADOR (Parte 1): Don Ernesto (70 años), exoperador de maquinaria industrial jubilado hace 10 meses, acude acompañado por su hija tras el fallecimiento de su esposa hace 14 meses. Desde el fallecimiento y la posterior salida del trabajo, Ernesto muestra episodios frecuentes de llanto intenso, anhelo persistente por su esposa, dificultad para aceptar la pérdida y sensación de que su vida 'perdió sentido y rumbo'. Conserva la orientación, no presenta deterioro cognitivo severo ni síntomas psicóticos, y en ocasiones muestra disposición cuando su hija lo invita a caminar, aunque luego vuelve a encerrarse. Vive solo, sus amistades se han distanciado tras la jubilación y desconoce servicios comunitarios.\n\nINSTRUCCIÓN: Analice los síntomas y determine si el cuadro se acerca más a un duelo normativo o a un Trastorno por Duelo Prolongado (CIE-11). Elabore un cuadro comparativo de al menos 4 criterios que distingan claramente el duelo normal del patológico (duración/intensidad, curso temporal, relación con la autoestima/funcionamiento, y bloqueos en la adaptación). Finalmente, explique cómo la jubilación reciente interactúa con el duelo y agrava su vulnerabilidad emocional.",
+      "criterios_evaluacion": "1) Identificación correcta de Duelo Prolongado (6B42) por superar los 12 meses con anhelo persistente y deterioro funcional, diferenciándolo del duelo normal. 2) Cuadro comparativo claro con al menos 4 criterios (ej. en duelo normal la autoestima se conserva y el dolor viene en oleadas; en el prolongado hay bloqueo en la adaptación y deterioro persistente). 3) Explicación de la interacción: la jubilación (pérdida de rol, estructura y vínculos laborales) actúa como un estresor acumulativo que profundiza el aislamiento y la sensación de que la vida 'perdió sentido', creando una vulnerabilidad compuesta.",
+      "guia_respuesta": "El alumno debe señalar que, aunque hay momentos de disposición, el anhelo persistente, la dificultad para aceptar la pérdida y el deterioro funcional a los 14 meses apuntan a un Trastorno por Duelo Prolongado (6B42) según la CIE-11, más que a un duelo normal (donde el dolor viene en oleadas y la adaptación es gradual). El cuadro comparativo debe destacar: 1) Duración (>12 meses vs. 6-12 meses), 2) Autoestima (conservada en ambos, pero en duelo prolongado hay desesperanza sobre el futuro), 3) Funcionamiento (deterioro persistente vs. recuperación gradual), 4) Adaptación (bloqueada vs. flexible). Respecto a la jubilación, esta actúa como un 'doble duelo': la pérdida del rol laboral y de la red de compañeros elimina la estructura diaria y el soporte social, agravando el aislamiento y la sensación de inutilidad, lo que dificulta la elaboración del duelo por la viudez."
+    },
+    {
+      "id": "ab_02",
+      "tipo": "abierta",
+      "pregunta": "CASO CLÍNICO INTEGRADOR (Parte 2): Don Ernesto (70 años), jubilado hace 10 meses y viudo hace 14 meses, vive solo, sus amistades se han distanciado y desconoce los servicios comunitarios o psicológicos disponibles en su localidad. Muestra episodios de llanto intenso y sensación de que su vida 'perdió sentido', aunque conserva la orientación y no tiene deterioro cognitivo severo.\n\nINSTRUCCIÓN: Elabore un Directorio de Redes de Apoyo aplicable a este caso que contemple al menos 5 recursos distribuidos en distintos niveles: 1) Red familiar y cercana, 2) Red comunitaria y recreativa, 3) Red de atención psicológica y salud mental, 4) Red social o institucional de acompañamiento. Para CADA recurso, indique: Tipo/categoría del recurso, Función específica que cumple para reducir el aislamiento o favorecer la elaboración del duelo, y Estrategia de vinculación (cómo facilitar que acceda y sostenga la participación sin sentirse infantilizado ni forzado).",
+      "criterios_evaluacion": "1) Inclusión de al menos 5 recursos distribuidos en los 4 niveles solicitados. 2) Descripción clara de la función específica de cada recurso para este caso (ej. grupo de duelo, centro de día). 3) Estrategias de vinculación que respeten la autonomía del adulto mayor, evitando el lenguaje paternalista o la imposición, promoviendo la invitación colaborativa y el reconocimiento de su experiencia previa (ej. exoperador).",
+      "guia_respuesta": "El directorio debe incluir ejemplos como: 1) Red familiar: La hija (Función: acompañamiento emocional y puente de conexión. Estrategia: Invitarlo a caminar como 'compañero de ruta', no como 'paciente a cuidar'). 2) Red comunitaria: Centro de día o taller de oficios/memoria histórica (Función: recuperar sentido de utilidad y estructura. Estrategia: Enmarcarlo como 'consultor' o participante activo, no como receptor pasivo de ayuda). 3) Red psicológica: Grupo de apoyo para viudos o duelo en centro de salud (Función: validación de emociones y normalización del proceso. Estrategia: Presentarlo como un espacio de 'intercambio de experiencias entre pares', no como 'terapia para enfermos'). 4) Red institucional: Programa de visitas domiciliarias o voluntariado de adultos mayores (Función: reconexión social progresiva. Estrategia: Ofrecer la información como una 'opción a explorar' cuando él se sienta listo, respetando sus tiempos."
+    },
+    {
+      "id": "ab_03",
+      "tipo": "abierta",
+      "pregunta": "ANÁLISIS DE CASO (Duelo y Jubilación): Un paciente de 70 años, viudo desde hace 14 meses y jubilado hace 10 meses, presenta llanto intenso, anhelo persistente y sensación de que su vida 'perdió sentido'. Vive solo y sus amistades laborales se han distanciado. No presenta deterioro cognitivo severo.\n\nINSTRUCCIÓN: Fundamente por qué este cuadro se alinea con los criterios de la CIE-11 para el Trastorno por Duelo Prolongado (6B42) y no con un duelo normal o una depresión mayor. Además, explique cómo la pérdida del rol laboral (jubilación) actúa como un factor de riesgo que complica la elaboración del duelo por la viudez.",
+      "criterios_evaluacion": "1) Uso de criterios CIE-11 para Duelo Prolongado: >12 meses, anhelo persistente, deterioro funcional. 2) Descarte de depresión mayor: se menciona que conserva la orientación, no hay deterioro cognitivo severo ni se menciona anhedonia global o autoestima disminuida de forma primaria. 3) Análisis de la jubilación como factor de riesgo: pérdida de estructura, rol social y red de apoyo, lo que exacerba el aislamiento y la sensación de falta de propósito.",
+      "guia_respuesta": "El cuadro se alinea con el Duelo Prolongado (6B42) porque supera el umbral de 12 meses con un anhelo persistente y una dificultad marcada para aceptar la pérdida, generando un deterioro funcional (encerrarse, aislamiento). Se diferencia de la depresión mayor porque el foco está en la pérdida de la esposa y no se reportan síntomas nucleares de depresión como culpa excesiva, ideación suicida o anhedonia total (aún acepta caminar con su hija). La jubilación complica el duelo porque elimina la estructura diaria, el sentido de utilidad y la red de compañeros, dejando al paciente solo con su dolor sin los amortiguadores sociales que antes tenía, profundizando la sensación de que la vida 'perdió sentido'."
+    },
+    {
+      "id": "ab_04",
+      "tipo": "abierta",
+      "pregunta": "DISEÑO DE INTERVENCIÓN (Redes de Apoyo): Basándose en el caso de un adulto mayor de 70 años, viudo, jubilado, que vive solo y cuyas amistades se han distanciado, diseñe un plan de fortalecimiento de redes de apoyo.\n\nINSTRUCCIÓN: Proponga 5 recursos concretos (familiares, comunitarios, psicológicos e institucionales). Para cada uno, detalle: a) Tipo de recurso, b) Función específica para reducir el aislamiento o favorecer el duelo, y c) Estrategia de vinculación que evite la infantilización y fomente la autonomía del paciente.",
+      "criterios_evaluacion": "1) Propuesta de 5 recursos en los niveles solicitados. 2) Función clara y aplicada al caso (no genérica). 3) Estrategias de vinculación que utilicen un lenguaje de empoderamiento, invitación y respeto a la historia de vida del paciente, evitando el paternalismo.",
+      "guia_respuesta": "Ejemplo de respuesta: 1) Familiar: La hija. Función: Vínculo de seguridad base. Estrategia: Acordar horarios de visita donde él tenga algo que aportar (ej. cocinar juntos), no solo ser 'cuidado'. 2) Comunitaria: Grupo de caminata o taller de oficios. Función: Reactivación conductual y socialización. Estrategia: Presentarlo como una oportunidad para 'compartir su experiencia', no para 'que lo entretengan'. 3) Psicológica: Grupo de apoyo para viudez en el centro de salud. Función: Normalización del duelo. Estrategia: Invitarlo a 'conocer el grupo' sin compromiso de hablar, respetando su ritmo. 4) Institucional: Programa de acompañamiento telefónico o visitas de pares. Función: Reducir la soledad objetiva. Estrategia: Enmarcarlo como un 'programa de vecinos', no como 'ayuda para ancianos'. 5) Médica: Médico de cabecera. Función: Monitoreo de salud física y derivación. Estrategia: Involucrarlo en las decisiones sobre su salud, preguntando '¿qué le parece este plan?'."
+    }
+  ],
+  "tareas": [],
+  "reglas_asignacion": []
+}
