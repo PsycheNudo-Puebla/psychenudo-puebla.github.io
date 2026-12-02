@@ -83,7 +83,16 @@ async function discoverKnownJsonFiles() {
     const res = await fetch("examenes.json", { cache: "no-store" });
     if (res.ok) {
       const list = await res.json();
-      if (Array.isArray(list) && list.length) knownNames = [...new Set(list)];
+      if (Array.isArray(list) && list.length) {
+        // Tolera entradas sin extensión (p. ej. "tercer_parcial") para que
+        // el examen aparezca aunque falte el ".json" en examenes.json.
+        const normalized = list
+          .filter((name) => typeof name === "string")
+          .map((name) => name.trim())
+          .filter(Boolean)
+          .map((name) => (/\.json$/i.test(name) ? name : `${name}.json`));
+        knownNames = [...new Set(normalized)];
+      }
     }
   } catch (e) {
     console.warn("No se encontró examenes.json, usando lista mínima.");
