@@ -3,7 +3,7 @@ layout: perfil
 nombre: "Javier Bermúdez Bermúdez"
 especialidad: "Psicología Clínica y Salud Mental"
 invitado_por: "Mtro. Adrián González"
-external_url: "https://www.linkedin.com/in/javier-bermudez-bermudez-608253162"
+external_url: "https://www.linkedin.com/in/javier-bermudez-a46a22454?utm_source=share_via&utm_content=profile&utm_medium=member_android"
 cedula: "12537323"
 ---
 
