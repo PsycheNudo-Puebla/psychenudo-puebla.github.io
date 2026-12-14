@@ -1,0 +1,485 @@
+{
+  "titulo": "Examen Ordinario: Transdisciplina II (Semanas 1-14)",
+  "tiempo_limite_minutos": 90,
+  "maximo_salidas": 1,
+  "clave_recuperacion": "1986",
+  "acceso": {
+    "clave": "sombrero",
+    "habilitar_desde": "",
+    "habilitar_hasta": "",
+    "requiere_clave": true
+  },
+  "puntos_distribucion": {
+    "opcion_multiple": 1,
+    "vf": 0,
+    "relacionar": 10,
+    "abierta": 5,
+    "matematica": 0,
+    "caso_clinico": 0
+  },
+  "distribucion": {
+    "opcion_multiple": 10,
+    "vf": 0,
+    "relacionar": 1,
+    "abierta": 2,
+    "matematica": 0,
+    "caso_clinico": 0
+  },
+  "preguntas": [
+    {
+      "id": "rel_set_1",
+      "tipo": "relacionar",
+      "pregunta": "Set 1: Niveles de Integración y Giro Lingüístico (Semanas 1-4). Relaciona el concepto con su definición o característica central.",
+      "opciones": {
+        "Multidisciplinariedad": "Suma de conocimientos de diferentes disciplinas sin integración genuina de métodos o marcos teóricos.",
+        "Interdisciplinariedad": "Diálogo y cooperación entre disciplinas con intercambio de métodos, manteniendo su identidad disciplinaria.",
+        "Transdisciplinariedad": "Integración que trasciende las fronteras disciplinares para generar nuevos marcos conceptuales y abordar problemas complejos.",
+        "Desdisciplinarización": "Proceso histórico y epistemológico de disolución de las fronteras disciplinarias en el conocimiento contemporáneo.",
+        "Juegos del lenguaje": "Actividades sociales que involucran lenguaje y acción con reglas contextuales, no universales.",
+        "Parecidos de familia": "Conceptos que no tienen una esencia única, sino un entramado de similitudes y manifestaciones diversas.",
+        "Fin de los grandes relatos": "Pérdida de credibilidad de las narrativas totalizantes que pretendían legitimar el conocimiento universal.",
+        "Neopragmatismo": "La verdad es una propiedad de las oraciones que funciona como instrumento para lograr ciertos fines, no un reflejo de la realidad.",
+        "Terapia narrativa": "Externalización del problema y re-escritura de la historia para separar a la persona de la narrativa opresiva.",
+        "Ironía y solidaridad": "Guía ética pragmática: ser consciente de que las propias narrativas son contingentes, pero actuar para reducir el sufrimiento."
+      }
+    },
+    {
+      "id": "rel_set_2",
+      "tipo": "relacionar",
+      "pregunta": "Set 2: Cuestión Cuántica y Complejidad (Semanas 5-11). Relaciona el principio o teoría con su descripción o implicación psicológica.",
+      "opciones": {
+        "Dualidad onda-partícula": "La realidad no es fija; depende de cómo se observe, comportándose como onda o como partícula según el contexto de medición.",
+        "Superposición cuántica": "Una partícula puede existir en múltiples estados simultáneamente antes de ser medida, analogía de la multiplicidad identitaria.",
+        "Colapso de la función de onda": "Al medir, la superposición se reduce a un estado definido; el observador participa en la constitución de lo observado.",
+        "Entrelazamiento cuántico": "Partículas correlacionadas instantáneamente sin importar la distancia, sugiriendo interconexión no local en sistemas.",
+        "Problema duro de la conciencia": "¿Por qué la experiencia subjetiva se siente de una manera determinada (qualia), sin reducirse a procesos físicos?",
+        "Principio hologramático": "La parte está en el todo y el todo está en la parte; un síntoma individual refleja la dinámica del sistema completo.",
+        "Estructuras disipativas": "Sistemas que se mantienen lejos del equilibrio y generan nuevas formas de orden mediante el intercambio con el entorno.",
+        "Recursividad": "Los productos y efectos son a la vez causas y productores de aquello que los produce, generando bucles de retroalimentación.",
+        "Bifurcación": "Punto crítico en un sistema dinámico donde pequeñas fluctuaciones pueden llevar a múltiples estados evolutivos posibles.",
+        "Atractor": "Patrón de comportamiento o estado hacia el que tiende un sistema dinámico de manera recurrente."
+      }
+    },
+    {
+      "id": "rel_set_3",
+      "tipo": "relacionar",
+      "pregunta": "Set 3: Teorías de la Forma y Morfología (Semanas 12-14). Relaciona el concepto morfológico o gestáltico con su definición o aplicación.",
+      "opciones": {
+        "Morfología goetheana": "Ciencia de las formas vivas que busca la ley de formación interna y la metamorfosis, no la mera clasificación.",
+        "Fenómeno originario (Urphänomen)": "Forma primaria o patrón dinámico subyacente a partir del cual se comprenden las manifestaciones particulares.",
+        "Pregnancia": "Tendencia perceptual a organizar los estímulos de la manera más simple, estable y equilibrada posible (buena forma).",
+        "Figura y fondo": "Organización de la percepción que separa un objeto o experiencia dominante de su contexto o entorno.",
+        "Forma del carácter": "Configuración expresiva dinámica y totalizante de la personalidad, no una suma de rasgos aislados.",
+        "Autosemejanza": "Propiedad fractal por la cual un patrón de interacción se repite a diferentes escalas temporales o espaciales.",
+        "Teoría expresiva": "Sostiene que las formas poseen cualidades anímicas que se captan de manera inmediata, con el cuerpo como mediador.",
+        "Teoría objetiva": "Enfatiza la legalidad propia de las formas y su organización estructural, independiente de la proyección afectiva.",
+        "Isomorfismo psicofísico": "Correspondencia formal entre estructuras perceptuales y estructuras emocionales, permitiendo una comprensión pre-reflexiva.",
+        "Análisis formal": "Procedimiento que describe la organización de una producción con criterios estructurales, sin reducirla a la biografía del autor."
+      }
+    },
+    {
+      "id": "om_01",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un equipo de investigación aborda el burnout laboral integrando a un psicólogo, un sociólogo y un médico. Cada uno aplica sus propios métodos por separado y luego compilan los resultados en un informe final sin crear un marco teórico nuevo. Según las definiciones del curso, este enfoque es:",
+      "opciones": [
+        "Transdisciplinario, porque aborda un problema complejo desde múltiples ángulos.",
+        "Interdisciplinario, porque existe cooperación y transferencia de métodos entre las áreas.",
+        "Multidisciplinario, porque hay una suma de conocimientos sin integración genuina de métodos.",
+        "Desdisciplinario, porque se disuelven las fronteras del saber para crear un nuevo paradigma."
+      ],
+      "respuesta_correcta": "Multidisciplinario, porque hay una suma de conocimientos sin integración genuina de métodos."
+    },
+    {
+      "id": "om_02",
+      "tipo": "opcion_multiple",
+      "pregunta": "Según el segundo Wittgenstein, el significado de un concepto psicológico como 'ansiedad' se determina por:",
+      "opciones": [
+        "Su correspondencia exacta con una entidad biológica o neural específica en el cerebro.",
+        "Su uso en contextos sociales específicos dentro de diversos 'juegos del lenguaje'.",
+        "Una definición universal y esencialista que aplica a todas las culturas y momentos históricos por igual.",
+        "La introspección privada e inefable del individuo que la experimenta, independiente del entorno."
+      ],
+      "respuesta_correcta": "Su uso en contextos sociales específicos dentro de diversos 'juegos del lenguaje'."
+    },
+    {
+      "id": "om_03",
+      "tipo": "opcion_multiple",
+      "pregunta": "Richard Rorty, desde el neopragmatismo, propone que la psicología debe abandonar la pretensión de ser una ciencia que descubre verdades objetivas y, en su lugar, entenderse como:",
+      "opciones": [
+        "Una conversación que ayuda a las personas a reinterpretar su experiencia y reducir el sufrimiento.",
+        "Una rama de la física aplicada que busca leyes universales y predictivas de la conducta.",
+        "Un sistema de clasificación taxonómica rígida e incuestionable basado en criterios biomédicos.",
+        "La búsqueda de fundamentos últimos y verdades 'allí fuera' que legitimen la práctica clínica."
+      ],
+      "respuesta_correcta": "Una conversación que ayuda a las personas a reinterpretar su experiencia y reducir el sufrimiento."
+    },
+    {
+      "id": "om_04",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la terapia narrativa, la 'externalización del problema' tiene como objetivo principal:",
+      "opciones": [
+        "Culpar al entorno familiar o social por todos los síntomas presentados por el paciente.",
+        "Separar a la persona de las narrativas que la oprimen, entendiendo que 'la persona no es el problema, el problema es el problema'.",
+        "Identificar la causa biológica exacta del trastorno para derivar a un tratamiento farmacológico inmediato.",
+        "Imponer la narrativa del terapeuta sobre la experiencia del paciente para garantizar el cambio."
+      ],
+      "respuesta_correcta": "Separar a la persona de las narrativas que la oprimen, entendiendo que 'la persona no es el problema, el problema es el problema'."
+    },
+    {
+      "id": "om_05",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un desafío ético del giro lingüístico es el 'relativismo'. La posición pragmática de Rorty para enfrentar este desafío es:",
+      "opciones": [
+        "Afirmar que todo es válido y el terapeuta no debe intervenir para no imponer su verdad.",
+        "Buscar fundamentos últimos en la neurobiología para justificar objetivamente la intervención.",
+        "Guiarse por la solidaridad y la reducción del sufrimiento, manteniendo una actitud irónica sobre la contingencia de las propias narrativas.",
+        "Imponer los grandes relatos de la ciencia moderna como la única verdad legítima en la consulta."
+      ],
+      "respuesta_correcta": "Guiarse por la solidaridad y la reducción del sufrimiento, manteniendo una actitud irónica sobre la contingencia de las propias narrativas."
+    },
+    {
+      "id": "om_06",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la física cuántica, el 'principio de incertidumbre' de Heisenberg establece que:",
+      "opciones": [
+        "Es posible conocer con precisión absoluta la posición y el momento de una partícula simultáneamente si se mejora la tecnología.",
+        "No se pueden conocer simultáneamente la posición y el momento de una partícula con precisión absoluta, marcando un límite inherente al conocimiento.",
+        "El observador no tiene ningún efecto sobre el sistema medido, garantizando la objetividad de la medición.",
+        "La realidad es completamente determinista y predecible si se conocen todas las variables iniciales."
+      ],
+      "respuesta_correcta": "No se pueden conocer simultáneamente la posición y el momento de una partícula con precisión absoluta, marcando un límite inherente al conocimiento."
+    },
+    {
+      "id": "om_07",
+      "tipo": "opcion_multiple",
+      "pregunta": "La analogía entre la 'superposición cuántica' y la psicología clínica sugiere que:",
+      "opciones": [
+        "Los pacientes tienen una identidad fija y única que el terapeuta debe descubrir mediante técnicas proyectivas.",
+        "Las personas pueden experimentar múltiples estados o identidades psicológicas que se 'colapsan' o manifiestan de manera diferente según el contexto de observación.",
+        "La terapia debe eliminar todas las contradicciones en el pensamiento del paciente para lograr una coherencia absoluta.",
+        "El comportamiento humano es 100% predecible si se tienen los datos suficientes sobre su historia de vida."
+      ],
+      "respuesta_correcta": "Las personas pueden experimentar múltiples estados o identidades psicológicas que se 'colapsan' o manifiestan de manera diferente según el contexto de observación."
+    },
+    {
+      "id": "om_08",
+      "tipo": "opcion_multiple",
+      "pregunta": "El 'problema duro' de la conciencia, formulado por David Chalmers, se refiere a:",
+      "opciones": [
+        "Cómo el cerebro procesa la información sensorial y controla el comportamiento motor.",
+        "Por qué la experiencia subjetiva se siente de una manera determinada (los qualia), y no se reduce a procesos físicos sin dejar un residuo inexplicable.",
+        "La dificultad técnica de realizar resonancias magnéticas funcionales con suficiente resolución temporal.",
+        "La imposibilidad de que la inteligencia artificial supere a los humanos en tareas de razonamiento complejo."
+      ],
+      "respuesta_correcta": "Por qué la experiencia subjetiva se siente de una manera determinada (los qualia), y no se reduce a procesos físicos sin dejar un residuo inexplicable."
+    },
+    {
+      "id": "om_09",
+      "tipo": "opcion_multiple",
+      "pregunta": "Según la teoría Orch-OR de Penrose y Hameroff, la conciencia emerge de:",
+      "opciones": [
+        "La computación clásica de las neuronas en la corteza prefrontal, similar a un algoritmo informático.",
+        "Procesos cuánticos no computables que ocurren en los microtúbulos del citoesqueleto neuronal.",
+        "La interacción exclusiva con el entorno social, sin necesidad de un sustrato biológico específico.",
+        "La acumulación de neurotransmisores en la sinapsis que genera un umbral de activación global."
+      ],
+      "respuesta_correcta": "Procesos cuánticos no computables que ocurren en los microtúbulos del citoesqueleto neuronal."
+    },
+    {
+      "id": "om_10",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la interpretación de Copenhague, extendida por Von Neumann y Wigner, se propone que:",
+      "opciones": [
+        "La función de onda colapsa independientemente de la presencia o conciencia de un observador.",
+        "La conciencia del observador es necesaria o juega un papel constitutivo en el colapso de la función de onda.",
+        "El universo es una ilusión creada por la mente colectiva, sin base en la física real.",
+        "La mecánica cuántica no tiene ninguna relación con la filosofía de la mente o la psicología."
+      ],
+      "respuesta_correcta": "La conciencia del observador es necesaria o juega un papel constitutivo en el colapso de la función de onda."
+    },
+    {
+      "id": "om_11",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un psicólogo que adopta el giro lingüístico en la práctica clínica deja de preguntar '¿qué trastorno tiene el paciente?' para preguntar:",
+      "opciones": [
+        "¿Qué desequilibrio químico está causando este comportamiento observable?",
+        "¿Cómo se experimenta y se nombra el sufrimiento en este contexto, y qué juegos del lenguaje lo mantienen?",
+        "¿Cuál es el puntaje exacto del paciente en el inventario de síntomas estandarizado?",
+        "¿Qué medicamento es el más indicado según las guías de práctica clínica del DSM-5-TR?"
+      ],
+      "respuesta_correcta": "¿Cómo se experimenta y se nombra el sufrimiento en este contexto, y qué juegos del lenguaje lo mantienen?"
+    },
+    {
+      "id": "om_12",
+      "tipo": "opcion_multiple",
+      "pregunta": "La 'transdisciplinariedad' se diferencia de la 'interdisciplinariedad' en que la primera:",
+      "opciones": [
+        "Mantiene rígidas las fronteras de cada disciplina para preservar su pureza metodológica.",
+        "Solo suma los conocimientos de diferentes áreas sin crear nada nuevo.",
+        "Trasciende los límites disciplinares para generar nuevos marcos conceptuales y metodológicos que aborden problemas complejos.",
+        "Es un método exclusivo de las ciencias exactas, no aplicable a las ciencias humanas o la psicología."
+      ],
+      "respuesta_correcta": "Trasciende los límites disciplinares para generar nuevos marcos conceptuales y metodológicos que aborden problemas complejos."
+    },
+    {
+      "id": "om_13",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el contexto del giro lingüístico, considerar el diagnóstico psiquiátrico como un 'gran relato' implica reconocer que:",
+      "opciones": [
+        "Es una verdad universal, objetiva y libre de valores culturales o históricos.",
+        "Es una construcción histórica y cultural que organiza la experiencia, pero que no debe naturalizarse ni imponerse sin considerar sus efectos en la identidad.",
+        "Debe ser eliminado por completo de la práctica clínica para evitar cualquier forma de clasificación.",
+        "Es la única forma válida y científica de entender el sufrimiento humano en todas las culturas."
+      ],
+      "respuesta_correcta": "Es una construcción histórica y cultural que organiza la experiencia, pero que no debe naturalizarse ni imponerse sin considerar sus efectos en la identidad."
+    },
+    {
+      "id": "om_14",
+      "tipo": "opcion_multiple",
+      "pregunta": "El 'entrelazamiento cuántico' sirve como metáfora en psicología para reflexionar sobre:",
+      "opciones": [
+        "La imposibilidad de que dos personas se influyan mutuamente a distancia sin contacto físico.",
+        "La interconexión profunda y no local entre sistemas (ej. la relación terapéutica o sistemas familiares), donde el cambio en una parte afecta al todo.",
+        "La necesidad de aislar al paciente de su entorno para que la terapia funcione de manera efectiva.",
+        "La separación absoluta entre la mente y el cuerpo, validando el dualismo cartesiano."
+      ],
+      "respuesta_correcta": "La interconexión profunda y no local entre sistemas (ej. la relación terapéutica o sistemas familiares), donde el cambio en una parte afecta al todo."
+    },
+    {
+      "id": "om_15",
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes afirmaciones sobre el 'colapso de la función de onda' es correcta según el material del curso?",
+      "opciones": [
+        "Ocurre cuando un sistema cuántico es aislado completamente de cualquier medición o interacción.",
+        "Es la transición de un estado de múltiples probabilidades (superposición) a un estado definido como resultado de una medición o interacción.",
+        "Demuestra que el observador es totalmente pasivo y no afecta en nada lo observado.",
+        "Es un proceso que solo ocurre en objetos macroscópicos, no en partículas subatómicas."
+      ],
+      "respuesta_correcta": "Es la transición de un estado de múltiples probabilidades (superposición) a un estado definido como resultado de una medición o interacción."
+    },
+    {
+      "id": "om_16",
+      "tipo": "opcion_multiple",
+      "pregunta": "La crítica de Rorty a la psicología como 'ciencia objetiva que descubre leyes de la conducta' se basa en la idea de que:",
+      "opciones": [
+        "El lenguaje es contingente y no existe un 'lenguaje adecuado' único para describir la realidad; la verdad es un instrumento, no un reflejo.",
+        "La psicología debe convertirse en una rama de la física cuántica para ser considerada una ciencia dura.",
+        "Los métodos cuantitativos son inherentemente inválidos y no deben usarse en ninguna investigación.",
+        "No existen patrones de comportamiento humano, solo caos absoluto e impredecible."
+      ],
+      "respuesta_correcta": "El lenguaje es contingente y no existe un 'lenguaje adecuado' único para describir la realidad; la verdad es un instrumento, no un reflejo."
+    },
+    {
+      "id": "om_17",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la terapia narrativa, la 're-escritura de la historia' busca:",
+      "opciones": [
+        "Falsificar los recuerdos del paciente para que se sienta mejor consigo mismo.",
+        "Identificar narrativas dominantes opresivas y construir historias alternativas que amplíen las posibilidades del paciente.",
+        "Aceptar pasivamente que el pasado no puede cambiarse y que el sufrimiento es inevitable.",
+        "Imponer la visión del mundo del terapeuta como la única válida y saludable."
+      ],
+      "respuesta_correcta": "Identificar narrativas dominantes opresivas y construir historias alternativas que amplíen las posibilidades del paciente."
+    },
+    {
+      "id": "om_18",
+      "tipo": "opcion_multiple",
+      "pregunta": "Un paciente dice: 'Soy un fracasado'. Desde la perspectiva de los 'parecidos de familia' de Wittgenstein, el terapeuta debería:",
+      "opciones": [
+        "Aceptar que 'fracasado' es una esencia biológica permanente e inmutable del paciente.",
+        "Buscar la definición universal y diccionarial de 'fracaso' para debatirla lógicamente.",
+        "Explorar los diferentes contextos y usos en los que el paciente aplica este término, reconociendo que no hay una esencia única, sino múltiples manifestaciones.",
+        "Ignorar el lenguaje y enfocarse exclusivamente en la conducta observable, sin explorar el significado."
+      ],
+      "respuesta_correcta": "Explorar los diferentes contextos y usos en los que el paciente aplica este término, reconociendo que no hay una esencia única, sino múltiples manifestaciones."
+    },
+    {
+      "id": "om_19",
+      "tipo": "opcion_multiple",
+      "pregunta": "La idea de que 'el terapeuta afecta la realidad psicológica del paciente; no hay observación neutral' es una implicación directa en psicología del concepto cuántico de:",
+      "opciones": [
+        "Entrelazamiento.",
+        "El observador participante y el colapso de la función de onda.",
+        "Dualidad onda-partícula.",
+        "Principio de incertidumbre."
+      ],
+      "respuesta_correcta": "El observador participante y el colapso de la función de onda."
+    },
+    {
+      "id": "om_20",
+      "tipo": "opcion_multiple",
+      "pregunta": "En un centro de salud mental comunitaria con alta prevalencia de depresión y violencia, el enfoque transdisciplinario se diferencia de una intervención clínica individual porque:",
+      "opciones": [
+        "Reconoce que los determinantes sociales forman parte constitutiva del problema y deben investigarse y modificarse junto con la intervención clínica.",
+        "Se limita a ofrecer terapia individual a cada persona afectada, sin considerar el entorno comunitario.",
+        "Sustituye el diagnóstico clínico por un informe social que elimina la necesidad de evaluar a los pacientes.",
+        "Implica que la psicología deja de ser pertinente en el abordaje de la salud mental comunitaria."
+      ],
+      "respuesta_correcta": "Reconoce que los determinantes sociales forman parte constitutiva del problema y deben investigarse y modificarse junto con la intervención clínica."
+    },
+    {
+      "id": "om_21",
+      "tipo": "opcion_multiple",
+      "pregunta": "El 'problema de la medición' en física cuántica nace del conflicto entre:",
+      "opciones": [
+        "Dos procedimientos fundamentales: la evolución determinista de la función de onda y su colapso probabilístico al ser medida.",
+        "La relatividad general y la gravedad en escalas macroscópicas.",
+        "La termodinámica y el electromagnetismo en sistemas cerrados.",
+        "La psicología conductual y el psicoanálisis en la interpretación de sueños."
+      ],
+      "respuesta_correcta": "Dos procedimientos fundamentales: la evolución determinista de la función de onda y su colapso probabilístico al ser medida."
+    },
+    {
+      "id": "om_22",
+      "tipo": "opcion_multiple",
+      "pregunta": "La 'despatologización del lenguaje cotidiano' en la práctica clínica implica:",
+      "opciones": [
+        "Dejar de usar cualquier término psicológico para no ofender al paciente.",
+        "Cuestionar la tendencia a transformar el malestar cotidiano en categorías diagnósticas rígidas, reconociendo que el lenguaje diagnóstico es solo un juego del lenguaje entre otros.",
+        "Diagnosticar a todos los pacientes con trastornos de adaptación para simplificar el tratamiento.",
+        "Usar únicamente lenguaje médico y evitar el lenguaje coloquial del paciente."
+      ],
+      "respuesta_correcta": "Cuestionar la tendencia a transformar el malestar cotidiano en categorías diagnósticas rígidas, reconociendo que el lenguaje diagnóstico es solo un juego del lenguaje entre otros."
+    },
+    {
+      "id": "om_23",
+      "tipo": "opcion_multiple",
+      "pregunta": "La teoría de la 'Mente cuántica' de David Bohm propone que:",
+      "opciones": [
+        "La conciencia es un aspecto del 'orden implicado' del universo, sugiriendo una totalidad indivisible.",
+        "El cerebro es una computadora clásica que no tiene relación alguna con la física cuántica.",
+        "La conciencia es una ilusión generada exclusivamente por el lenguaje y las construcciones sociales.",
+        "Solo los humanos tienen conciencia, mientras que los animales carecen de ella por completo."
+      ],
+      "respuesta_correcta": "La conciencia es un aspecto del 'orden implicado' del universo, sugiriendo una totalidad indivisible."
+    },
+    {
+      "id": "om_24",
+      "tipo": "opcion_multiple",
+      "pregunta": "Según el principio hologramático de Morin, ¿cómo debería interpretarse un síntoma individual en un adolescente?",
+      "opciones": [
+        "Como un fallo aislado en la regulación neuroquímica que debe corregirse farmacológicamente.",
+        "Como una manifestación que contiene y refleja la dinámica completa del sistema familiar, social y biológico del que forma parte.",
+        "Como una variable dependiente que solo puede entenderse si se aísla metodológicamente de su entorno.",
+        "Como una construcción puramente lingüística sin correlato en la realidad sistémica."
+      ],
+      "respuesta_correcta": "Como una manifestación que contiene y refleja la dinámica completa del sistema familiar, social y biológico del que forma parte."
+    },
+    {
+      "id": "om_25",
+      "tipo": "opcion_multiple",
+      "pregunta": "Desde la teoría de las estructuras disipativas de Prigogine, un proceso de cambio terapéutico exitoso se conceptualiza mejor como:",
+      "opciones": [
+        "El retorno del sistema psíquico a un estado de equilibrio homeostático y libre de tensión.",
+        "La capacidad del sistema de mantener un orden nuevo, lejos del equilibrio, mediante el intercambio continuo de información y afecto con el entorno.",
+        "La eliminación total de las fluctuaciones y el caos en la vida del paciente.",
+        "Un proceso lineal y reversible donde las causas iniciales determinan exactamente el resultado final."
+      ],
+      "respuesta_correcta": "La capacidad del sistema de mantener un orden nuevo, lejos del equilibrio, mediante el intercambio continuo de información y afecto con el entorno."
+    },
+    {
+      "id": "om_26",
+      "tipo": "opcion_multiple",
+      "pregunta": "En la morfología goetheana, el concepto de 'metamorfosis' aplicado a la psicología sugiere que:",
+      "opciones": [
+        "La personalidad es estática y debe ser clasificada en categorías diagnósticas fijas e inmutables.",
+        "La conducta y la personalidad son configuraciones que se transforman a lo largo del tiempo, pero mantienen una legalidad interna o 'forma' que las hace reconocibles.",
+        "El cambio psicológico es un proceso completamente aleatorio sin ninguna ley de formación subyacente.",
+        "Las formas biológicas no tienen ninguna relación con las configuraciones de la experiencia subjetiva."
+      ],
+      "respuesta_correcta": "La conducta y la personalidad son configuraciones que se transforman a lo largo del tiempo, pero mantienen una legalidad interna o 'forma' que las hace reconocibles."
+    },
+    {
+      "id": "om_27",
+      "tipo": "opcion_multiple",
+      "pregunta": "La noción de 'autosemejanza fractal' aplicada a la psicología clínica invita al terapeuta a observar:",
+      "opciones": [
+        "Que cada sesión de terapia es un evento único y desconectado de las demás.",
+        "Cómo los patrones de interacción que ocurren en un micro-momento de la sesión reflejan los patrones macroscópicos de la vida del paciente.",
+        "Que la conducta humana es completamente caótica y carece de cualquier patrón reconocible.",
+        "Que solo las estructuras geométricas perfectas son relevantes para el análisis psicológico."
+      ],
+      "respuesta_correcta": "Cómo los patrones de interacción que ocurren en un micro-momento de la sesión reflejan los patrones macroscópicos de la vida del paciente."
+    },
+    {
+      "id": "om_28",
+      "tipo": "opcion_multiple",
+      "pregunta": "Al analizar la producción gráfica de un paciente, ¿cuál es el riesgo principal de adoptar exclusivamente la teoría expresiva de la forma, sin el contrapeso de la teoría objetiva?",
+      "opciones": [
+        "Caer en un formalismo rígido que ignore el sufrimiento y la cualidad anímica del paciente.",
+        "La proyección subjetiva del terapeuta sin criterios de validación estructural, confundiendo la resonancia personal con la realidad del paciente.",
+        "La incapacidad de percibir cualquier cualidad anímica en el material, reduciendo el dibujo a meros datos geométricos.",
+        "La obsesión por medir estadísticamente cada trazo, perdiendo de vista la totalidad gestáltica del fenómeno."
+      ],
+      "respuesta_correcta": "La proyección subjetiva del terapeuta sin criterios de validación estructural, confundiendo la resonancia personal con la realidad del paciente."
+    },
+    {
+      "id": "om_29",
+      "tipo": "opcion_multiple",
+      "pregunta": "El 'isomorfismo psicofísico' en la teoría expresiva de la Gestalt fundamenta clínicamente que:",
+      "opciones": [
+        "La mente y el cuerpo son sustancias completamente separadas que no interactúan.",
+        "Las estructuras perceptuales y las estructuras emocionales comparten una misma lógica formal, permitiendo una comprensión inmediata y pre-reflexiva del otro.",
+        "Solo se puede acceder a la emoción del paciente a través de un razonamiento lógico deductivo prolongado.",
+        "La expresión corporal es siempre un engaño que debe ser ignorado en favor del contenido verbal."
+      ],
+      "respuesta_correcta": "Las estructuras perceptuales y las estructuras emocionales comparten una misma lógica formal, permitiendo una comprensión inmediata y pre-reflexiva del otro."
+    },
+    {
+      "id": "om_30",
+      "tipo": "opcion_multiple",
+      "pregunta": "En el análisis psicopatológico, distinguir entre 'forma' y 'contenido' permite al clínico:",
+      "opciones": [
+        "Ignorar completamente lo que dice el paciente para centrarse solo en cómo lo dice, invalidando su relato.",
+        "Describir el grado de organización, equilibrio y pregnancia de la experiencia, sin recurrir de inmediato a la interpretación simbólica del contenido.",
+        "Diagnosticar exclusivamente basándose en el tema del delirio o el objeto del miedo, sin importar la coherencia del discurso.",
+        "Sustituir el análisis morfológico por una interpretación puramente psicoanalítica del inconsciente."
+      ],
+      "respuesta_correcta": "Describir el grado de organización, equilibrio y pregnancia de la experiencia, sin recurrir de inmediato a la interpretación simbólica del contenido."
+    },
+    {
+      "id": "ab_01",
+      "tipo": "abierta",
+      "pregunta": "CASO 1 (Integración Transdisciplinaria): Un paciente de 50 años presenta un cuadro de 'burnout' severo, con síntomas depresivos, hipertensión no controlada y conflicto laboral en una empresa tóxica. Un enfoque médico tradicional solo receta antihipertensivos y antidepresivos.\n\nINSTRUCCIÓN: Diseña una propuesta de intervención transdisciplinaria para este caso. Identifica al menos tres disciplinas que deberían interactuar, explica cómo se trascenderían sus fronteras (no solo suma multidisciplinaria) y qué nuevo marco conceptual podría surgir para abordar la 'salud' de este paciente. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Identificación de al menos 3 disciplinas (ej. psicología clínica, medicina, sociología/trabajo social). 2) Explicación de la trascendencia: diálogo para crear un plan integrado donde lo biológico, psicológico y social se entiendan como un sistema único. 3) Propuesta de un nuevo marco conceptual que comprenda la salud no como ausencia de enfermedad, sino como un equilibrio dinámico en el contexto socio-laboral.",
+      "guia_respuesta": "La respuesta debe incluir: 1) Disciplinas como psicología clínica, medicina y trabajo social. 2) Explicación de que no es que cada uno haga su parte por separado (multidisciplinariedad), sino que dialogan para crear un plan integrado donde el estrés laboral se entienda como desencadenante fisiológico y emocional simultáneo. 3) Nuevo marco: comprender la salud como un equilibrio dinámico en el contexto socio-laboral del paciente, aplicando flexibilidad epistemológica y reconociendo que el síntoma es una expresión del sistema completo, no solo del individuo."
+    },
+    {
+      "id": "ab_02",
+      "tipo": "abierta",
+      "pregunta": "CASO 2 (Giro Lingüístico y Diagnóstico): Un adolescente es derivado a consulta con la etiqueta de 'Trastorno de Oposición Desafiante'. En la sesión, dice: 'Soy un problema, todos lo dicen, soy rebelde por naturaleza'.\n\nINSTRUCCIÓN: Utilizando los conceptos de Wittgenstein ('juegos del lenguaje', 'parecidos de familia') y la Terapia Narrativa (externalización), analiza cómo se ha construido la identidad de este paciente. Propón dos preguntas terapéuticas específicas que busquen 're-escribir' esta narrativa sin imponer un nuevo 'gran relato' sobre él. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Análisis de cómo la identidad se constituyó a través del 'juego del lenguaje' del diagnóstico y las etiquetas, naturalizando una esencia. 2) Aplicación de la externalización para separar al adolescente del problema. 3) Dos preguntas terapéuticas que busquen excepciones o narrativas alternativas sin imponer una nueva verdad absoluta.",
+      "guia_respuesta": "La respuesta debe analizar que la identidad del paciente se ha constituido a través del 'juego del lenguaje' del diagnóstico y las etiquetas familiares/escuelares, naturalizando una esencia ('soy rebelde por naturaleza'). La externalización separaría al adolescente del problema. Las preguntas terapéuticas deben buscar excepciones o narrativas alternativas, por ejemplo: '¿Hubo algún momento en que esa etiqueta de rebelde no describió lo que sentías?' o '¿Qué historia te gustaría construir sobre ti mismo que no incluya ser el problema?'."
+    },
+    {
+      "id": "ab_03",
+      "tipo": "abierta",
+      "pregunta": "CASO 3 (Analogía Cuántica en Clínica): Una paciente de 30 años refiere: 'En el trabajo soy segura y extrovertida, en casa con mi pareja soy sumisa y ansiosa, y con mis amigos soy completamente diferente. No sé quién soy realmente, siento que soy todas esas cosas a la vez hasta que alguien me mira'.\n\nINSTRUCCIÓN: Explica cómo los conceptos cuánticos de 'superposición de estados' y 'colapso de la función de onda por el observador' pueden servir como metáfora heurística (no literal) para comprender la experiencia de esta paciente. ¿Cómo cambiaría la postura del terapeuta al adoptar esta analogía en lugar de buscar una 'identidad verdadera y única'? (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Explicación de la 'superposición' como coexistencia de múltiples estados o facetas identitarias válidas. 2) Explicación del 'colapso por el observador' como la forma en que el contexto y la mirada del otro 'fijan' o elicitan una de esas facetas. 3) Cambio en la postura del terapeuta: abandonar la búsqueda de una 'esencia verdadera' única y validar la multiplicidad y naturaleza contextual de la identidad.",
+      "guia_respuesta": "La respuesta debe explicar que la 'superposición' refleja la coexistencia de múltiples estados o facetas identitarias que son reales y válidas. El 'colapso por el observador' ilustra cómo el contexto y la mirada del otro (jefe, pareja, amigos) 'fijan' o elicitan una de esas facetas. Al adoptar esta analogía, el terapeuta abandona la búsqueda de una 'esencia verdadera' única (visión clásica/newtoniana) y valida la multiplicidad y la naturaleza contextual/probabilística de la identidad, ayudando a la paciente a integrar sus diferentes 'estados' sin patologizar la contradicción."
+    },
+    {
+      "id": "ab_04",
+      "tipo": "abierta",
+      "pregunta": "CASO 4 (Complejidad y Autoorganización): Una familia acude a terapia porque su hija adolescente presenta cambios bruscos de humor y autolesiones. Los padres buscan que el terapeuta 'arregle' a la hija aplicando un protocolo estricto. Desde la perspectiva de la complejidad (Morin/Prigogine), el terapeuta identifica este momento como una 'bifurcación'.\n\nINSTRUCCIÓN: Explica por qué aplicar un protocolo estandarizado para 'volver al estado anterior' es incompatible con el pensamiento complejo. Describe cómo el terapeuta puede facilitar la 'autoorganización' del sistema familiar en este punto de bifurcación. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Explicación de que los sistemas complejos son irreversibles (flecha del tiempo) y no pueden 'volver' a un estado anterior idéntico. 2) Crítica al pensamiento simplificador que busca una causa única y un arreglo lineal. 3) Descripción de cómo facilitar la autoorganización: crear condiciones para que el sistema genere nuevas formas de orden y relación, acompañando la crisis como oportunidad de cambio, no como algo que suprimir.",
+      "guia_respuesta": "La respuesta debe señalar que, desde la complejidad, los sistemas son irreversibles (flecha del tiempo) y no pueden 'volver' a un estado anterior idéntico; buscar 'arreglar' linealmente es un enfoque simplificador. En un punto de 'bifurcación', el terapeuta no impone un orden externo ni aplica protocolos rígidos, sino que crea condiciones (espacio de diálogo, validación de emociones, modificación de patrones de comunicación) para que el sistema familiar pueda autoorganizarse espontáneamente hacia un nuevo patrón de relación más adaptativo y flexible."
+    },
+    {
+      "id": "ab_05",
+      "tipo": "abierta",
+      "pregunta": "CASO 5 (Teorías de la Forma): Un paciente trae un dibujo espontáneo hecho en sesión. El dibujo es caótico, con líneas superpuestas y sin figura de fondo clara.\n\nINSTRUCCIÓN: Articula un análisis de este material utilizando simultáneamente la 'teoría objetiva' (principios gestálticos) y la 'teoría expresiva' (cualidad anímica, isomorfismo). Explica por qué es clínicamente necesario sostener ambas miradas sin reducir una a la otra. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Aplicación de la teoría objetiva: descripción de la falta de diferenciación figura-fondo, baja pregnancia y ausencia de cierre como datos estructurales. 2) Aplicación de la teoría expresiva: captación de la cualidad anímica de confusión, saturación o desborde que la estructura transmite pre-reflexivamente (isomorfismo). 3) Justificación de la necesidad de ambas: evitar la proyección subjetiva desvalidada (solo expresiva) o el formalismo frío que ignore el sufrimiento (solo objetiva).",
+      "guia_respuesta": "La respuesta debe aplicar la teoría objetiva describiendo la falta de diferenciación figura-fondo y la baja pregnancia como datos estructurales observables. Simultáneamente, la teoría expresiva debe captar la cualidad anímica de confusión o desborde que esa estructura transmite pre-reflexivamente (isomorfismo). Es necesario sostener ambas para evitar el riesgo de una proyección subjetiva sin validación (solo expresiva) o un formalismo frío que ignore el tono emocional y el sufrimiento del paciente (solo objetiva)."
+    },
+    {
+      "id": "ab_06",
+      "tipo": "abierta",
+      "pregunta": "SÍNTESIS EPISTEMOLÓGICA: Compara cómo el 'pensamiento simplificador' y el 'pensamiento complejo' (Morin) abordarían el concepto de 'depresión' en un adulto mayor que ha enviudado recientemente y perdido su empleo.\n\nINSTRUCCIÓN: Explica la diferencia en la conceptualización del problema, el rol del terapeuta y el objetivo de la intervención en ambos enfoques. (Valor: 5 puntos)",
+      "criterios_evaluacion": "1) Pensamiento simplificador: aborda la depresión como una entidad discreta con causa única (ej. duelo o desequilibrio químico), buscando eliminar el síntoma de forma lineal. 2) Pensamiento complejo: aborda la depresión como un patrón emergente en un sistema multidimensional (biológico, psicológico, social, cultural), considerando la interacción y recursividad de estos niveles. 3) Rol del terapeuta y objetivo: de 'técnico que repara' a 'facilitador que acompaña la autoorganización' del sistema hacia un nuevo orden.",
+      "guia_respuesta": "El pensamiento simplificador abordaría la depresión como una entidad discreta con una causa identificable (ej. la viudez), buscando eliminar el síntoma de forma lineal y tratando al terapeuta como un experto que 'repara' al paciente. El pensamiento complejo, en cambio, entendería la depresión como un patrón emergente en un sistema multidimensional donde interactúan la pérdida del rol, la biología, las redes de apoyo y las narrativas culturales. El terapeuta no busca una causa única, sino que interviene en los patrones de interacción, acompañando la autoorganización del sistema hacia un nuevo orden que integre la pérdida, reconociendo la recursividad y el principio dialógico."
+    }
+  ],
+  "tareas": [],
+  "reglas_asignacion": []
+}
