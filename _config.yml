@@ -55,8 +55,11 @@ exclude:
   - memories/
   - recursos/Perfil de egreso/NOTAS-DESARROLLO.md
   - recursos/rubrica/evaluacion-articulos.md
+  # Casos clínicos de Taviejito: se muestran dentro de la app, no como páginas
+  - recursos/Taviejito/evento-apatia-don-pedro.md
+  - recursos/Taviejito/evento-simulacion-psicogeriatria.md
 
 # Analítica sin cookies (GoatCounter). Regístrate gratis en goatcounter.com
 # y escribe aquí tu código de sitio (por ejemplo: psychenudo).
 # Si queda vacío, no se carga ningún script.
-goatcounter: ""
+goatcounter: "psychenudo"

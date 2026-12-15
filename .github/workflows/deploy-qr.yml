@@ -2,7 +2,7 @@
 # GitHub Action: Build & Deploy Asistencia QR
 # Se activa al hacer push a main cuando cambian archivos de la app
 # 1. Compila TypeScript con Vite
-# 2. Actualiza HTMLs + assets para producción
+# 2. Copia el build a la carpeta publicada
 # 3. Hace commit automático [skip ci]
 # ============================================================
 name: Deploy QR App
@@ -11,23 +11,29 @@ on:
   push:
     branches: [main]
     paths:
-      - 'recursos/asistencia qr/src/**'
-      - 'recursos/asistencia qr/*.html'
-      - 'recursos/asistencia qr/package.json'
-      - 'recursos/asistencia qr/package-lock.json'
-      - 'recursos/asistencia qr/vite.config.ts'
-      - 'recursos/asistencia qr/tsconfig.json'
-      - 'recursos/asistencia qr/public/**'
+      - 'recursos/asistencia-qr/src/**'
+      - 'recursos/asistencia-qr/*.html'
+      - 'recursos/asistencia-qr/package.json'
+      - 'recursos/asistencia-qr/package-lock.json'
+      - 'recursos/asistencia-qr/vite.config.ts'
+      - 'recursos/asistencia-qr/tsconfig.json'
+      - 'recursos/asistencia-qr/public/**'
       - '.github/workflows/deploy-qr.yml'
+
+# Evita dos despliegues simultáneos si llegan varios pushes seguidos
+concurrency:
+  group: deploy-asistencia-qr
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+
     defaults:
       run:
-        working-directory: recursos/asistencia qr
+        working-directory: recursos/asistencia-qr
 
     steps:
       - name: Checkout repositorio
@@ -38,7 +44,7 @@ jobs:
         with:
           node-version: 20
           cache: 'npm'
-          cache-dependency-path: 'recursos/asistencia qr/package-lock.json'
+          cache-dependency-path: 'recursos/asistencia-qr/package-lock.json'
 
       - name: Instalar dependencias
         run: npm ci
@@ -46,25 +52,30 @@ jobs:
       - name: Compilar TypeScript con Vite
         run: npm run build
 
-      - name: Copiar archivos de producción a la raíz
+      - name: Copiar archivos de producción a la carpeta publicada
         run: |
           cp dist/index.html index.html
           cp dist/profesor.html profesor.html
           cp dist/alumno.html alumno.html
           rm -rf assets
-          cp -r dist/assets assets/
+          cp -r dist/assets assets
           cp dist/js/qrcode.min.js js/qrcode.min.js
 
-      - name: Forzar agregar assets (ignorados en .gitignore)
-        run: git add -f recursos/asistencia\ qr/assets/ recursos/asistencia\ qr/js/qrcode.min.js
-
+      # Los assets compilados están en .gitignore, por eso se fuerzan.
+      # El commit se hace a mano (no con la action) para poder usar `git add -f`.
       - name: Commit automático con [skip ci]
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "deploy: build assets [skip ci]"
-          file_pattern: |
-            recursos/asistencia qr/index.html
-            recursos/asistencia qr/profesor.html
-            recursos/asistencia qr/alumno.html
-            recursos/asistencia qr/assets/
-            recursos/asistencia qr/js/qrcode.min.js
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -f recursos/asistencia-qr/assets
+          git add -f recursos/asistencia-qr/js/qrcode.min.js
+          git add recursos/asistencia-qr/index.html \
+                  recursos/asistencia-qr/profesor.html \
+                  recursos/asistencia-qr/alumno.html
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el build."
+          else
+            git commit -m "deploy: build asistencia-qr [skip ci]"
+            git push
+          fi

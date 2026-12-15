@@ -56,14 +56,14 @@ title: PsycheNudo
                             <a href="https://cedulaprofesional.sep.gob.mx/" class="boton boton-secundario" target="_blank" rel="noopener noreferrer">Verificar cédula (SEP)</a>
                             {% endif %}
                             {% if colega.external_urls %}
-                            <select class="boton boton-secundario" style="cursor: pointer;" onchange="if(this.value) { window.open(this.value, '_blank', 'noopener,noreferrer'); this.value = ''; }">
+                            <select class="boton boton-secundario" style="cursor: pointer;" onchange="if(this.value) { if (window.goatcounter) { window.goatcounter.count({path: 'contacto{{ colega.url }}'}); } window.open(this.value, '_blank', 'noopener,noreferrer'); this.value = ''; }">
                                 <option value="">Contacto ▼</option>
                                 {% for url_item in colega.external_urls %}
                                 <option value="{{ url_item.url }}">{{ url_item.label }}</option>
                                 {% endfor %}
                             </select>
                             {% elsif colega.external_url %}
-                            <a href="{{ colega.external_url }}" class="boton boton-secundario" target="_blank" rel="noopener noreferrer">Contacto</a>
+                            <a href="{{ colega.external_url }}" class="boton boton-secundario" target="_blank" rel="noopener noreferrer" data-goatcounter-click="contacto{{ colega.url }}">Contacto</a>
                             {% endif %}
                         </div>
                     </article>

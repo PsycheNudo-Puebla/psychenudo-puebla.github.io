@@ -42,16 +42,19 @@ layout: default
             <script>
                 document.getElementById('sitios-personales').addEventListener('change', (e) => {
                     if (e.target.value) {
+                        if (window.goatcounter) {
+                            window.goatcounter.count({ path: 'contacto{{ page.url }}', title: 'Contacto: {{ page.nombre }}', event: true });
+                        }
                         window.open(e.target.value, '_blank', 'noopener,noreferrer');
                         e.target.value = '';
                     }
                 });
             </script>
             {% elsif page.external_url %}
-            <a href="{{ page.external_url }}" class="boton perfil-boton" target="_blank" rel="noopener noreferrer">Contacto</a>
+            <a href="{{ page.external_url }}" class="boton perfil-boton" target="_blank" rel="noopener noreferrer" data-goatcounter-click="contacto{{ page.url }}">Contacto</a>
             {% endif %}
             {% if page.url_personal %}
-            <a href="{{ page.url_personal | relative_url }}" class="boton perfil-boton">Contacto y agenda</a>
+            <a href="{{ page.url_personal | relative_url }}" class="boton perfil-boton" data-goatcounter-click="contacto{{ page.url }}">Contacto y agenda</a>
             {% endif %}
 
             <div class="perfil-navegacion" style="margin-top: 30px;">
