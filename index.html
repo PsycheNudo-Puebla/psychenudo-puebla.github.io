@@ -4,10 +4,10 @@ title: PsycheNudo
 ---
 <div class="tabs-panel">
     <div class="tabs" role="tablist" aria-label="Secciones principales">
-        <button class="tab" data-tab="mision" type="button">Misión</button>
-        <button class="tab active" data-tab="nudo" type="button">Nudo</button>
-        <button class="tab" data-tab="recursos" type="button">Recursos</button>
-        <button class="tab" data-tab="articulos" type="button">Artículos</button>
+        <button class="tab" data-tab="mision" type="button" role="tab" aria-selected="false">Misión</button>
+        <button class="tab active" data-tab="nudo" type="button" role="tab" aria-selected="true">Nudo</button>
+        <button class="tab" data-tab="recursos" type="button" role="tab" aria-selected="false">Recursos</button>
+        <button class="tab" data-tab="articulos" type="button" role="tab" aria-selected="false">Artículos</button>
     </div>
 
     <section id="mision" class="tab-content" role="tabpanel">
@@ -56,7 +56,7 @@ title: PsycheNudo
                             <a href="https://cedulaprofesional.sep.gob.mx/" class="boton boton-secundario" target="_blank" rel="noopener noreferrer">Verificar cédula (SEP)</a>
                             {% endif %}
                             {% if colega.external_urls %}
-                            <select class="boton boton-secundario" style="cursor: pointer;" onchange="if(this.value) { if (window.goatcounter) { window.goatcounter.count({path: 'contacto{{ colega.url }}'}); } window.open(this.value, '_blank', 'noopener,noreferrer'); this.value = ''; }">
+                            <select class="boton boton-secundario" style="cursor: pointer;" aria-label="Contacto de {{ colega.nombre }}" onchange="if(this.value) { if (window.goatcounter) { window.goatcounter.count({path: 'contacto{{ colega.url }}'}); } window.open(this.value, '_blank', 'noopener,noreferrer'); this.value = ''; }">
                                 <option value="">Contacto ▼</option>
                                 {% for url_item in colega.external_urls %}
                                 <option value="{{ url_item.url }}">{{ url_item.label }}</option>
@@ -303,8 +303,9 @@ title: PsycheNudo
     function activateTab(tabId, updateHash) {
         const tab = document.querySelector('.tab[data-tab="' + tabId + '"]');
         if (!tab) return;
-        tabs.forEach(btn => btn.classList.remove('active'));
+        tabs.forEach(btn => { btn.classList.remove('active'); btn.setAttribute('aria-selected', 'false'); });
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
         tabContents.forEach(content => {
             content.classList.toggle('active', content.id === tabId);
         });
