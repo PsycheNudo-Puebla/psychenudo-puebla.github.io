@@ -46,7 +46,7 @@ description: "Red de psicólogos en Puebla con cédula profesional verificable. 
                     {% for colega in colegas %}
                     <article class="tarjeta-colega">
                         <h3>{{ colega.nombre }}</h3>
-                        <p class="especialidad-colega">{{ colega.especialidad }}</p>
+                        <p class="especialidad-colega">{{ colega.especialidad }}{% if colega.ciudad %} | {{ colega.ciudad }}{% endif %}</p>
                         <p>{{ colega.content | strip_html | truncatewords: 25 }}</p>
                         <p><strong>Invitado por:</strong> {{ colega.invitado_por }}</p>
                         <p><strong>Cédula:</strong> {{ colega.cedula }}</p>

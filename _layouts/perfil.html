@@ -5,7 +5,7 @@ layout: default
 <section class="perfil-bloque">
     <div class="perfil-header">
         <h1>{{ page.nombre }}</h1>
-        <p class="especialidad">{{ page.especialidad }}</p>
+        <p class="especialidad">{{ page.especialidad }}{% if page.ciudad %} | {{ page.ciudad }}{% endif %}</p>
     </div>
 
     <div class="perfil-grid">

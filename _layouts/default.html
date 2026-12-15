@@ -3,7 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title | default: site.title }}</title>
+    {%- if page.ciudad and page.especialidad and page.nombre -%}
+        {%- assign titulo_pagina = page.nombre | append: " | " | append: page.especialidad | append: " en " | append: page.ciudad -%}
+    {%- else -%}
+        {%- assign titulo_pagina = page.title | default: site.title -%}
+    {%- endif -%}
+    <title>{{ titulo_pagina }}</title>
     {%- comment -%}
       Meta descripción automática:
       1) page.description explícita
@@ -17,7 +22,11 @@
     {%- if meta_desc == nil or meta_desc == "" -%}
         {%- if page.especialidad -%}
             {%- assign bio = page.excerpt | strip_html | normalize_whitespace | strip -%}
-            {%- assign meta_desc = page.especialidad | append: ". " | append: bio -%}
+            {%- if page.ciudad -%}
+                {%- assign meta_desc = page.especialidad | append: " en " | append: page.ciudad | append: ". " | append: bio -%}
+            {%- else -%}
+                {%- assign meta_desc = page.especialidad | append: ". " | append: bio -%}
+            {%- endif -%}
         {%- elsif page.excerpt -%}
             {%- assign meta_desc = page.excerpt | strip_html | normalize_whitespace | strip -%}
         {%- else -%}
@@ -37,7 +46,7 @@
     <meta name="description" content="{{ meta_desc | escape }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <meta property="og:description" content="{{ meta_desc | escape }}">
-    <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+    <meta property="og:title" content="{{ titulo_pagina | escape }}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ site.title | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">

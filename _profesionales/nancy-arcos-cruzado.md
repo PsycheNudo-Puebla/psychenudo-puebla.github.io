@@ -1,7 +1,8 @@
 ---
 layout: perfil
-nombre: "Nancy Arcos Cruzado"
-especialidad: "Psicología"
+nombre: "Lic. Nancy Arcos Cruzado"
+especialidad: "Psicóloga clínica"
+ciudad: "Puebla"
 invitado_por: "Equipo de PsycheNudo Puebla"
 external_url: "https://sites.google.com/view/centro-paihuen-de-atencin-psic?usp=sharing"
 cedula: "15103610"
