@@ -6,7 +6,10 @@ window.reportSystem = {
      * @param {string} playerName - Nombre del jugador
      * @param {boolean} completed - true si completó el juego, false si se rindió
      */
-    generateReport: function(playerName, completed) {
+    generateReport: async function(playerName, completed) {
+        try {
+            await cargarLibs(['/vendor/jspdf.umd.min.js']);
+        } catch (e) { /* si falla, se descarga el resumen en texto */ }
         const jsPDFConstructor = window.jspdf?.jsPDF || (window.jspdf && window.jspdf.jsPDF) || window.jsPDF;
         if (!jsPDFConstructor) {
             console.error('jsPDF no encontrado.');

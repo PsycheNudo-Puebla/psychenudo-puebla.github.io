@@ -265,6 +265,13 @@ title: PsycheNudo
     function cargarTally() {
         if (tallyCargado || window.Tally) return;
         tallyCargado = true;
+        if (!document.querySelector('link[data-tally-preconnect]')) {
+            const pre = document.createElement('link');
+            pre.rel = 'preconnect';
+            pre.href = 'https://tally.so';
+            pre.dataset.tallyPreconnect = '1';
+            document.head.appendChild(pre);
+        }
         const s = document.createElement('script');
         s.src = 'https://tally.so/widgets/embed.js';
         s.async = true;

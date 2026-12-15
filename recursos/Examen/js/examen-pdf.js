@@ -29,6 +29,9 @@ async function exportToPdf(filename) {
 
   const data = latestResultPayload;
 
+  // Descargar pdfmake solo cuando se exporta.
+  try { await cargarPdfMake(); } catch (e) { /* se usa la impresión como respaldo */ }
+
   // Si pdfMake no cargó (CDN/red bloqueada), usar la vista imprimible como respaldo.
   if (typeof pdfMake === "undefined" || !pdfMake || typeof pdfMake.createPdf !== "function") {
     const printWin = window.open("", "_blank");
@@ -1273,6 +1276,9 @@ async function exportExamAsPdf(withAnswers, includeWholeBank = false) {
     setTimeout(() => { try { printWin.print(); } catch (e) { /* el usuario imprime a mano */ } }, 600);
     return true;
   };
+
+  // Descargar pdfmake solo cuando se exporta.
+  try { await cargarPdfMake(); } catch (e) { /* se usa la impresión como respaldo */ }
 
   if (typeof pdfMake === "undefined" || !pdfMake || typeof pdfMake.createPdf !== "function") {
     if (!openPrintable()) throw new Error("El navegador bloqueó la ventana de impresión. Permite las ventanas emergentes e inténtalo de nuevo.");

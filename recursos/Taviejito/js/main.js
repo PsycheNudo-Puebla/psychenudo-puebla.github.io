@@ -639,8 +639,15 @@ window.openSaveMenu = () => {
   UI.openSaveMenu();
   NavigationSystem.showScreen(SCREENS.SAVE);
 };
-function exportPDF() {
+async function exportPDF() {
   if (!gameState.student) return;
+
+  try {
+    await cargarPdfMake();
+  } catch (e) {
+    alert('No se pudo cargar la librería para generar el PDF. Revisa tu conexión e inténtalo de nuevo.');
+    return;
+  }
 
   const correctas = gameState.history.filter(h => h.correct).length;
   const incorrectas = gameState.history.length - correctas;

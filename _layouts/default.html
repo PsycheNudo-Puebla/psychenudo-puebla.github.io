@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title | default: site.title }}</title>
+    <link rel="preload" as="image"
+          href="{{ '/assets/logo-psychenudo-450.png' | relative_url }}"
+          imagesrcset="{{ '/assets/logo-psychenudo-450.png' | relative_url }} 450w, {{ '/assets/logo-psychenudo-900.png' | relative_url }} 900w"
+          imagesizes="(max-width: 640px) 200px, 450px" fetchpriority="high">
     <link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/favicon-64.png' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
     <link rel="stylesheet" href="{{ '/css/estilos.css' | relative_url }}">

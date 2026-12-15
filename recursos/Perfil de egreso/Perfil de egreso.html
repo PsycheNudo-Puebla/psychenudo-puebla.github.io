@@ -8,11 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="format-detection" content="telephone=no">
 
-<script src="vendor/chart.umd.min.js" defer></script>
-<script src="vendor/html2canvas.min.js" defer></script>
-<script src="vendor/jspdf.umd.min.js" defer></script>
-<script src="vendor/pdfmake.min.js" defer></script>
-<script src="vendor/vfs_fonts.js" defer></script>
+<script src="/js/cargar-libs.js" defer></script>
 
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -939,18 +935,17 @@ let lineVisibility = { inicio: true, meta: true, actual: true };
 
 function ensureChartLoaded() {
   if (typeof window.Chart !== 'undefined') return Promise.resolve();
-  return new Promise(resolve => {
-    const tryLoad = () => {
-      if (typeof window.Chart !== 'undefined') return resolve();
+  // Se descarga localmente solo cuando hace falta dibujar la gráfica.
+  return cargarLibs(['/vendor/chart.umd.min.js']).catch(function () {
+    return new Promise(resolve => {
       const s = document.createElement('script');
       s.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js';
       s.async = false;
       s.onload = resolve;
       s.onerror = () => { setTimeout(resolve, 500); };
       document.head.appendChild(s);
-    };
-    tryLoad();
-    setTimeout(resolve, 2000);
+      setTimeout(resolve, 3000);
+    });
   });
 }
 
@@ -2523,6 +2518,10 @@ function buildPrintableReportForPdf(tipo) {
 
 async function generarPDFMake(tipo) {
   const isFinal = tipo === 'final';
+  // Las librerías de PDF se descargan solo al exportar.
+  try {
+    await cargarLibs(['/vendor/html2canvas.min.js', '/vendor/pdfmake.min.js', '/vendor/vfs_fonts.js']);
+  } catch (e) { /* si falla, se usa la vista imprimible de respaldo */ }
   if (typeof pdfMake === "undefined" || !pdfMake || typeof pdfMake.createPdf !== "function") {
     const printWin = window.open("", "_blank");
     if (printWin) {
@@ -2626,6 +2625,12 @@ async function generarPDFMake(tipo) {
 }
 
 async function generarPDF(captureId, baseName) {
+  try {
+    await cargarJsPDF();
+  } catch (e) {
+    alert('No se pudieron cargar las librerías para generar el PDF. Revisa tu conexión e inténtalo de nuevo.');
+    return;
+  }
   const { jsPDF } = window.jspdf;
   const elemento = document.getElementById(captureId);
   const canvas = await html2canvas(elemento, {
