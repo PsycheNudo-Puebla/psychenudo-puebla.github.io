@@ -4,6 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title | default: site.title }}</title>
+    {%- comment -%}
+      Meta descripción automática:
+      1) page.description explícita
+      2) perfil: especialidad + inicio de la biografía
+      3) extracto de la página
+      4) contenido de la página
+      5) descripción del sitio
+      Si sobra texto se recorta en ~158 caracteres cortando en palabra completa.
+    {%- endcomment -%}
+    {%- assign meta_desc = page.description | strip -%}
+    {%- if meta_desc == nil or meta_desc == "" -%}
+        {%- if page.especialidad -%}
+            {%- assign bio = page.excerpt | strip_html | normalize_whitespace | strip -%}
+            {%- assign meta_desc = page.especialidad | append: ". " | append: bio -%}
+        {%- elsif page.excerpt -%}
+            {%- assign meta_desc = page.excerpt | strip_html | normalize_whitespace | strip -%}
+        {%- else -%}
+            {%- assign meta_desc = content | strip_html | normalize_whitespace | strip -%}
+        {%- endif -%}
+    {%- endif -%}
+    {%- if meta_desc == nil or meta_desc == "" -%}
+        {%- assign meta_desc = site.description -%}
+    {%- endif -%}
+    {%- assign limite = 158 -%}
+    {%- if meta_desc.size > limite -%}
+        {%- assign recorte = meta_desc | truncate: limite -%}
+        {%- assign palabras = recorte | split: " " -%}
+        {%- assign ultima_palabra = palabras.size | minus: 1 -%}
+        {%- assign meta_desc = palabras | slice: 0, ultima_palabra | join: " " | append: "…" -%}
+    {%- endif -%}
+    <meta name="description" content="{{ meta_desc | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:description" content="{{ meta_desc | escape }}">
+    <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/assets/logo-psychenudo-900.png' | absolute_url }}">
+    <meta property="og:image:alt" content="{{ site.title | escape }}">
+    <meta property="og:locale" content="es_MX">
+    <meta name="twitter:card" content="summary">
     <link rel="preload" as="image"
           href="{{ '/assets/logo-psychenudo-450.png' | relative_url }}"
           imagesrcset="{{ '/assets/logo-psychenudo-450.png' | relative_url }} 450w, {{ '/assets/logo-psychenudo-900.png' | relative_url }} 900w"
