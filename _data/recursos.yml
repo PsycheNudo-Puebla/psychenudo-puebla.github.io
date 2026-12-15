@@ -1,0 +1,17 @@
+# Páginas estáticas de herramientas que no tienen front matter
+# (Jekyll no las ve como "pages", así que se listan aquí).
+# Si agregas una herramienta nueva, añade su ruta.
+- url: /recursos/asistencia-qr/
+- url: /recursos/cancer-salud-mental/
+- url: /recursos/conducta-alimentaria/
+- url: /recursos/efectos-psicofarmacos/
+- url: /recursos/escape-room/
+- url: /recursos/Examen/
+- url: /recursos/faro/
+- url: /recursos/gestion-de-empresa/
+- url: /recursos/Hilos/
+- url: /recursos/mmpi/
+- url: /recursos/Perfil%20de%20egreso/Perfil%20de%20egreso.html
+- url: /recursos/rubrica/
+- url: /recursos/Taviejito/
+- url: /recursos/Violencia/

@@ -20,8 +20,8 @@ collections:
     permalink: /profesionales/:name/
 
 # Static assets that must be published with the site
+# (los archivos de vendor/ se copian solos; NO incluir vendor/bundle)
 include:
-  - vendor
   - vendor/*.js
 
 # Exclude from processing
@@ -37,3 +37,26 @@ exclude:
   - recursos/asistencia-qr/.venv/
   - node_modules/
   - .bundle
+  # No publicar esquemas ni archivos internos de la app QR
+  - sql/
+  - Supabase-Asistencia.session.sql
+  - recursos/asistencia-qr/sql/
+  - recursos/asistencia-qr/DEPLOY.md
+  - recursos/asistencia-qr/deploy.ps1
+  - recursos/asistencia-qr/package.json
+  - recursos/asistencia-qr/package-lock.json
+  - recursos/asistencia-qr/tsconfig.json
+  - recursos/asistencia-qr/vite.config.ts
+  # Documentos internos: no son contenido público
+  - COMO-AGREGAR-COLABORADOR.md
+  - COMO-AGREGAR-RECURSOS.md
+  - FLUJO_TRABAJO.md
+  - generate_pages.py
+  - memories/
+  - recursos/Perfil de egreso/NOTAS-DESARROLLO.md
+  - recursos/rubrica/evaluacion-articulos.md
+
+# Analítica sin cookies (GoatCounter). Regístrate gratis en goatcounter.com
+# y escribe aquí tu código de sitio (por ejemplo: psychenudo).
+# Si queda vacío, no se carga ningún script.
+goatcounter: ""

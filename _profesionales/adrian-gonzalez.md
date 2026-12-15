@@ -17,5 +17,5 @@ Mi trabajo combina investigación aplicada y formación profesional para fortale
 
 Puedes conocer más sobre su trayectoria y proyectos en sus plataformas oficiales:
 
-*   [LinkedIn Profesional]({{ page.external_url }})
-*   [Sitio Web Personal]({{ page.url_personal | relative_url }})
+*   [LinkedIn Profesional]({{ page.external_urls[0].url }})
+*   [Sitio Web Personal]({{ page.external_urls[1].url }})

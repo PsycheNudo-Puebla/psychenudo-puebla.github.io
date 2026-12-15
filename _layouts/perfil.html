@@ -31,9 +31,9 @@ layout: default
             </div>
             {% if page.external_urls %}
             <div style="margin-top: 20px;">
-                <label for="sitios-personales" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--color-primario);">Sitios Personales</label>
+                <label for="sitios-personales" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--color-primario);">Contacto</label>
                 <select id="sitios-personales" style="width: 100%; padding: 10px; border: 1px solid var(--color-secundario); border-radius: 6px; font-size: 14px; cursor: pointer;">
-                    <option value="">-- Selecciona un sitio --</option>
+                    <option value="">Elige un contacto</option>
                     {% for url_item in page.external_urls %}
                     <option value="{{ url_item.url }}">{{ url_item.label }}</option>
                     {% endfor %}
@@ -48,10 +48,10 @@ layout: default
                 });
             </script>
             {% elsif page.external_url %}
-            <a href="{{ page.external_url }}" class="boton perfil-boton" target="_blank" rel="noopener noreferrer">Visitar Sitio Personal</a>
+            <a href="{{ page.external_url }}" class="boton perfil-boton" target="_blank" rel="noopener noreferrer">Contacto</a>
             {% endif %}
             {% if page.url_personal %}
-            <a href="{{ page.url_personal | relative_url }}" class="boton perfil-boton">Visitar Sitio Personal</a>
+            <a href="{{ page.url_personal | relative_url }}" class="boton perfil-boton">Contacto y agenda</a>
             {% endif %}
 
             <div class="perfil-navegacion" style="margin-top: 30px;">
