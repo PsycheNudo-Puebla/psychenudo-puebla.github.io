@@ -258,12 +258,33 @@ title: PsycheNudo
 </div>
 
 <script>
-    // Tally Loader
-    var d=document,w="https://tally.so/widgets/embed.js",v=function(){
-        "undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc});
-    };
-    if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){
-        var s=d.createElement("script");s.src=w;s.onload=v;s.onerror=v;d.body.appendChild(s);
+    // Carga diferida de recursos de terceros: solo se descarga Tally cuando se abre el formulario
+    const toggleFormBtn = document.getElementById('toggle-form');
+    let tallyCargado = false;
+
+    function cargarTally() {
+        if (tallyCargado || window.Tally) return;
+        tallyCargado = true;
+        const s = document.createElement('script');
+        s.src = 'https://tally.so/widgets/embed.js';
+        s.async = true;
+        s.onload = function () {
+            if (window.Tally) Tally.loadEmbeds();
+        };
+        s.onerror = function () {
+            tallyCargado = false;
+        };
+        document.body.appendChild(s);
+    }
+
+    if (toggleFormBtn) {
+        toggleFormBtn.addEventListener('click', () => {
+            const form = document.getElementById('formulario-colaboracion');
+            const isVisible = form.style.display === 'block';
+            form.style.display = isVisible ? 'none' : 'block';
+            toggleFormBtn.textContent = isVisible ? 'Mostrar Formulario de Colaboración' : 'Ocultar Formulario';
+            if (!isVisible) cargarTally();
+        });
     }
 </script>
 
@@ -329,16 +350,6 @@ title: PsycheNudo
             return link ? link.href : '';
         });
         sessionStorage.setItem('nudoProfileOrder', JSON.stringify(profileOrder));
-    }
-
-    const toggleFormBtn = document.getElementById('toggle-form');
-    if (toggleFormBtn) {
-        toggleFormBtn.addEventListener('click', () => {
-            const form = document.getElementById('formulario-colaboracion');
-            const isVisible = form.style.display === 'block';
-            form.style.display = isVisible ? 'none' : 'block';
-            toggleFormBtn.textContent = isVisible ? 'Mostrar Formulario de Colaboración' : 'Ocultar Formulario';
-        });
     }
 
     // Búsqueda y shuffle de artículos

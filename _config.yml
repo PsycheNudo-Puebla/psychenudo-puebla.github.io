@@ -34,5 +34,6 @@ exclude:
   - .jekyll-cache/
   - gemfiles/
   - recursos/asistencia-qr/node_modules/
+  - recursos/asistencia-qr/.venv/
   - node_modules/
   - .bundle

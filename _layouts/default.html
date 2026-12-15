@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title | default: site.title }}</title>
-    <link rel="icon" type="image/png" href="{{ '/assets/mi-logo.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/favicon-64.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
     <link rel="stylesheet" href="{{ '/css/estilos.css' | relative_url }}">
 </head>
 <body>
@@ -12,7 +13,11 @@
     <div class="layout-shell">
     <header class="site-header">
         <a href="{{ '/' | relative_url }}" class="logo-link">
-            <img src="{{ '/assets/logo-psychenudo.png' | relative_url }}" alt="PsycheNudo Puebla Logo" class="logo-img">
+            <img src="{{ '/assets/logo-psychenudo-450.png' | relative_url }}"
+                 srcset="{{ '/assets/logo-psychenudo-450.png' | relative_url }} 450w, {{ '/assets/logo-psychenudo-900.png' | relative_url }} 900w"
+                 sizes="(max-width: 640px) 200px, 450px"
+                 width="450" height="245"
+                 alt="PsycheNudo Puebla Logo" class="logo-img" fetchpriority="high" decoding="async">
         </a>
         <p>{{ site.description }}</p>
     </header>
@@ -28,6 +33,16 @@
         </div>
     </footer>
     </div>
+
+    <script>
+        // Cacheo local para acelerar visitas repetidas en datos móviles inestables.
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('{{ "/sw.js" | relative_url }}', { updateViaCache: 'none' })
+                    .catch(function () { /* sin efecto si el navegador no lo permite */ });
+            });
+        }
+    </script>
 
     <script>
         document.addEventListener('DOMContentLoaded', function() {
