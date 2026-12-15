@@ -63,3 +63,7 @@ exclude:
 # y escribe aquí tu código de sitio (por ejemplo: psychenudo).
 # Si queda vacío, no se carga ningún script.
 goatcounter: "psychenudo"
+
+# Efecto decorativo de nieve: se muestra solo durante diciembre
+# (según la fecha del visitante). Cambia a false para desactivarlo.
+nieve: true

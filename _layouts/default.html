@@ -123,5 +123,8 @@
         });
     </script>
     {% include analytics.html %}
+    {%- if site.nieve -%}
+    <script src="{{ '/js/nieve.js' | relative_url }}" defer></script>
+    {%- endif -%}
 </body>
 </html>
