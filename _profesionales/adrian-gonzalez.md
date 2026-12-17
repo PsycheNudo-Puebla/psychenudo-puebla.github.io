@@ -1,7 +1,7 @@
 ---
 layout: perfil
 nombre: "Mtro. Adrián González"
-especialidad: "Psicólogo Clínico · Catedrático Universitario · Innovador en Tecnología Educativa"
+especialidad: "Psicoanálisis · Catedrático Universitario · Innovador en Tecnología Educativa"
 invitado_por: "el equipo de PsycheNudo Puebla"
 cedula: "09279684"
 external_urls:
